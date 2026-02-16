@@ -1,0 +1,1001 @@
+UniqueID,ParcelID,LandUse,PropertyAddress,SaleDate,SalePrice,LegalReference,SoldAsVacant,OwnerName,OwnerAddress,Acreage,TaxDistrict,Bedrooms,Bathrooms,YearBuilt
+1,98-97-4-846.00,Townhouse,"591 Main St, Nashville",11/12/2011,423856,20111112-6070075,Y,John Smith,"710 Hill St, Nashville, TN",0.13,URBAN,4,4,2016
+2,95-60-8-799.00,Single Family,"942 Main St, Nashville",10/31/2015,581819,20151031-4183295,Y,John Smith,"362 River Rd, Nashville, TN",1.07,URBAN,1,3,2019
+3,89-86-4-591.00,Condo,"671 Main St, Nashville",06/15/2011,312715,20110615-9626444,N,Ravi Kumar,"679 Hill St, Nashville, TN",0.54,URBAN,5,4,2000
+4,83-50-5-236.00,Condo,"275 Oak Ave, Nashville",08/29/2021,112322,20210829-3823187,N,Ravi Kumar,"892 Lake View, Nashville, TN",0.63,SUBURBAN,2,3,1993
+5,76-51-1-517.00,Duplex,"465 Oak Ave, Nashville",10/27/2013,587320,20131027-7299346,Y,Anita Rao,"415 Hill St, Nashville, TN",0.4,URBAN,3,2,1984
+6,75-53-6-671.00,Single Family,"422 Pine Rd, Nashville",03/18/2021,252208,20210318-9678786,N,Anita Rao,"207 River Rd, Nashville, TN",0.41,SUBURBAN,3,1,1992
+7,69-32-5-529.00,Condo,"166 Maple Dr, Nashville",11/09/2016,424057,20161109-3277156,N,John Smith,"167 Hill St, Nashville, TN",0.98,URBAN,5,1,2014
+8,86-77-4-439.00,Condo,"963 Pine Rd, Nashville",04/16/2017,255979,20170416-4922518,N,Ravi Kumar,"684 Hill St, Nashville, TN",1.18,URBAN,3,1,2004
+9,69-96-0-883.00,Duplex,"235 Main St, Nashville",06/18/2018,217934,20180618-1981193,Y,Anita Rao,"772 River Rd, Nashville, TN",0.71,SUBURBAN,2,4,2010
+10,80-57-8-102.00,Condo,"354 Maple Dr, Nashville",03/08/2016,313852,20160308-9271018,N,John Smith,"913 River Rd, Nashville, TN",1.03,URBAN,2,1,1983
+11,50-99-5-755.00,Duplex,"419 Main St, Nashville",01/09/2013,501315,20130109-6010192,Y,Ravi Kumar,"447 River Rd, Nashville, TN",1.45,URBAN,3,1,2005
+12,64-41-6-311.00,Duplex,"250 Maple Dr, Nashville",12/24/2010,409382,20101224-8153766,Y,John Smith,"955 Lake View, Nashville, TN",1.2,SUBURBAN,4,3,2000
+13,81-84-5-508.00,Townhouse,"676 Maple Dr, Nashville",04/29/2017,121979,20170429-9231394,N,Ravi Kumar,"740 River Rd, Nashville, TN",1.05,URBAN,2,2,2002
+14,90-57-5-857.00,Condo,"515 Pine Rd, Nashville",05/24/2011,268780,20110524-4604432,Y,John Smith,"864 River Rd, Nashville, TN",1.46,SUBURBAN,3,3,2000
+15,56-11-1-504.00,Single Family,"249 Oak Ave, Nashville",02/08/2021,107304,20210208-3084355,N,Mary Lee,"734 Lake View, Nashville, TN",0.94,URBAN,4,4,2015
+16,65-18-8-455.00,Duplex,"476 Pine Rd, Nashville",09/07/2014,450182,20140907-2621046,N,Anita Rao,"994 Hill St, Nashville, TN",1.42,SUBURBAN,5,2,2011
+17,50-35-6-880.00,Condo,"713 Pine Rd, Nashville",12/25/2016,190679,20161225-7017941,N,Ravi Kumar,"850 Lake View, Nashville, TN",0.06,URBAN,5,3,1998
+18,50-52-5-791.00,Townhouse,"181 Maple Dr, Nashville",06/21/2018,309034,20180621-1996091,Y,Anita Rao,"245 Lake View, Nashville, TN",0.7,SUBURBAN,2,3,1996
+19,78-26-6-306.00,Single Family,"901 Main St, Nashville",07/19/2012,391205,20120719-3973355,Y,Anita Rao,"548 River Rd, Nashville, TN",0.96,URBAN,2,3,2008
+20,78-12-7-955.00,Townhouse,"775 Main St, Nashville",08/04/2014,496539,20140804-6387324,Y,Anita Rao,"363 River Rd, Nashville, TN",0.85,URBAN,3,3,1994
+21,79-64-5-469.00,Townhouse,"921 Pine Rd, Nashville",02/03/2018,596618,20180203-3113605,Y,Mary Lee,"747 Hill St, Nashville, TN",1.12,SUBURBAN,5,4,2017
+22,95-54-6-334.00,Townhouse,"538 Main St, Nashville",06/05/2016,174325,20160605-7048704,Y,Anita Rao,"944 Hill St, Nashville, TN",1.04,URBAN,5,2,2018
+23,55-87-4-924.00,Condo,"490 Pine Rd, Nashville",02/13/2011,609826,20110213-9317468,Y,Anita Rao,"435 Hill St, Nashville, TN",1.02,URBAN,2,4,1983
+24,63-16-7-433.00,Condo,"950 Maple Dr, Nashville",11/11/2015,381655,20151111-3125387,N,John Smith,"771 Hill St, Nashville, TN",0.13,SUBURBAN,5,3,2013
+25,90-82-7-257.00,Condo,"310 Main St, Nashville",01/07/2020,357772,20200107-1091917,N,Mary Lee,"926 Hill St, Nashville, TN",0.49,URBAN,2,1,2006
+26,69-82-5-128.00,Townhouse,"671 Main St, Nashville",09/24/2016,616706,20160924-9880121,Y,Mary Lee,"292 Lake View, Nashville, TN",1.23,SUBURBAN,1,3,2005
+27,94-16-4-693.00,Townhouse,"485 Oak Ave, Nashville",07/09/2018,388073,20180709-8851721,N,Mary Lee,"782 River Rd, Nashville, TN",1.04,URBAN,2,1,1996
+28,61-41-3-524.00,Condo,"901 Pine Rd, Nashville",03/12/2014,313902,20140312-8056705,Y,Mary Lee,"676 Lake View, Nashville, TN",0.65,URBAN,1,3,1983
+29,52-87-9-944.00,Duplex,"415 Oak Ave, Nashville",03/30/2011,403951,20110330-8933456,Y,John Smith,"200 Hill St, Nashville, TN",0.12,URBAN,5,1,1991
+30,77-12-0-177.00,Townhouse,"942 Maple Dr, Nashville",10/11/2021,596152,20211011-5532257,Y,John Smith,"907 River Rd, Nashville, TN",0.27,URBAN,1,2,2022
+31,67-22-0-285.00,Condo,"689 Oak Ave, Nashville",07/03/2021,345619,20210703-1826967,N,Mary Lee,"726 River Rd, Nashville, TN",0.23,URBAN,4,1,2002
+32,89-25-2-872.00,Duplex,"956 Oak Ave, Nashville",01/30/2010,540880,20100130-4808893,N,Ravi Kumar,"459 River Rd, Nashville, TN",1.11,URBAN,3,2,1997
+33,51-88-9-756.00,Townhouse,"648 Oak Ave, Nashville",06/22/2010,388446,20100622-5543500,Y,Ravi Kumar,"490 River Rd, Nashville, TN",0.47,URBAN,3,1,2005
+34,97-13-8-620.00,Single Family,"477 Pine Rd, Nashville",02/25/2012,557595,20120225-3265164,N,Mary Lee,"908 River Rd, Nashville, TN",0.98,SUBURBAN,2,2,1985
+35,57-54-0-534.00,Condo,"955 Oak Ave, Nashville",10/22/2014,579315,20141022-7983182,N,John Smith,"325 Lake View, Nashville, TN",0.92,URBAN,3,2,2004
+36,88-52-4-894.00,Condo,"561 Main St, Nashville",12/02/2015,454780,20151202-7200418,Y,John Smith,"597 Hill St, Nashville, TN",1.03,URBAN,4,4,2010
+37,60-58-9-841.00,Townhouse,"588 Pine Rd, Nashville",12/04/2017,130470,20171204-4210913,Y,Ravi Kumar,"393 Lake View, Nashville, TN",1.25,URBAN,1,3,2017
+38,66-42-9-522.00,Duplex,"637 Main St, Nashville",04/24/2010,631827,20100424-8238358,Y,Mary Lee,"507 Hill St, Nashville, TN",1.43,URBAN,1,1,2013
+39,77-29-1-345.00,Townhouse,"674 Pine Rd, Nashville",05/10/2010,552469,20100510-9077629,N,John Smith,"675 River Rd, Nashville, TN",0.54,SUBURBAN,5,4,2013
+40,73-11-6-672.00,Condo,"258 Maple Dr, Nashville",12/26/2019,508371,20191226-3745495,Y,John Smith,"902 Lake View, Nashville, TN",0.92,SUBURBAN,1,3,1995
+41,51-83-9-297.00,Duplex,"936 Oak Ave, Nashville",05/17/2022,114948,20220517-7951316,N,Anita Rao,"750 Hill St, Nashville, TN",1.24,SUBURBAN,2,1,1984
+42,58-21-1-584.00,Condo,"180 Maple Dr, Nashville",01/26/2020,197643,20200126-5521092,N,Mary Lee,"116 Hill St, Nashville, TN",1.11,URBAN,1,2,2009
+43,94-80-8-624.00,Townhouse,"615 Main St, Nashville",10/17/2020,108266,20201017-6568550,Y,John Smith,"612 Lake View, Nashville, TN",1.02,SUBURBAN,2,1,1986
+44,69-96-8-424.00,Duplex,"396 Pine Rd, Nashville",05/07/2019,585801,20190507-8811796,Y,Ravi Kumar,"102 Hill St, Nashville, TN",1.18,URBAN,1,3,1990
+45,71-79-1-260.00,Condo,"453 Pine Rd, Nashville",04/21/2021,550579,20210421-8382177,N,Ravi Kumar,"489 Lake View, Nashville, TN",1.16,URBAN,4,1,1993
+46,96-38-2-390.00,Duplex,"550 Oak Ave, Nashville",04/05/2021,430379,20210405-7324745,Y,Mary Lee,"386 Hill St, Nashville, TN",1.28,URBAN,5,4,1997
+47,82-78-4-365.00,Townhouse,"896 Pine Rd, Nashville",10/01/2013,547074,20131001-9129956,N,John Smith,"887 Hill St, Nashville, TN",0.62,SUBURBAN,1,3,1985
+48,79-75-4-159.00,Condo,"487 Main St, Nashville",09/11/2010,218221,20100911-9598188,Y,John Smith,"144 Lake View, Nashville, TN",0.98,URBAN,4,1,2017
+49,99-73-7-703.00,Condo,"913 Main St, Nashville",04/22/2022,418811,20220422-4322492,Y,Ravi Kumar,"468 River Rd, Nashville, TN",1.11,SUBURBAN,5,3,2002
+50,62-24-5-259.00,Duplex,"730 Main St, Nashville",10/29/2011,587122,20111029-1727360,Y,Anita Rao,"259 Lake View, Nashville, TN",1.23,SUBURBAN,4,4,1990
+51,51-55-6-532.00,Townhouse,"166 Main St, Nashville",10/07/2010,463262,20101007-4467315,N,Ravi Kumar,"374 River Rd, Nashville, TN",0.35,SUBURBAN,1,2,2004
+52,50-39-9-522.00,Single Family,"565 Pine Rd, Nashville",09/04/2019,101787,20190904-6627707,N,Anita Rao,"277 Lake View, Nashville, TN",0.71,SUBURBAN,2,4,1999
+53,51-11-4-573.00,Single Family,"559 Pine Rd, Nashville",03/05/2023,461421,20230305-7576261,Y,John Smith,"418 Lake View, Nashville, TN",0.42,URBAN,5,1,2011
+54,88-26-2-504.00,Townhouse,"429 Maple Dr, Nashville",07/22/2019,462862,20190722-1480944,N,Anita Rao,"136 Lake View, Nashville, TN",1.15,URBAN,5,3,1989
+55,74-77-6-216.00,Townhouse,"850 Pine Rd, Nashville",07/29/2018,188344,20180729-8586961,Y,Mary Lee,"516 River Rd, Nashville, TN",0.87,URBAN,5,1,2003
+56,85-44-8-434.00,Duplex,"213 Main St, Nashville",03/23/2016,281812,20160323-4126983,N,Ravi Kumar,"288 Hill St, Nashville, TN",1.4,SUBURBAN,5,2,1998
+57,71-61-8-879.00,Duplex,"141 Oak Ave, Nashville",04/14/2014,103323,20140414-2484605,N,Mary Lee,"670 River Rd, Nashville, TN",0.49,URBAN,1,4,1997
+58,89-65-3-748.00,Townhouse,"571 Oak Ave, Nashville",12/29/2010,263427,20101229-2203878,Y,Ravi Kumar,"551 Lake View, Nashville, TN",0.31,URBAN,3,3,2015
+59,91-71-6-451.00,Condo,"382 Oak Ave, Nashville",01/18/2010,360376,20100118-3911615,Y,Anita Rao,"232 River Rd, Nashville, TN",0.23,URBAN,3,4,2006
+60,74-42-0-910.00,Townhouse,"728 Pine Rd, Nashville",07/24/2023,583320,20230724-3473456,N,Ravi Kumar,"477 Hill St, Nashville, TN",0.1,URBAN,5,2,2021
+61,85-86-6-797.00,Condo,"551 Pine Rd, Nashville",09/30/2020,520977,20200930-7741280,N,Mary Lee,"425 Hill St, Nashville, TN",0.82,URBAN,4,2,2016
+62,82-70-7-639.00,Condo,"140 Main St, Nashville",05/12/2022,163104,20220512-1721024,N,Anita Rao,"353 River Rd, Nashville, TN",0.92,URBAN,1,1,1982
+63,52-28-4-377.00,Townhouse,"422 Maple Dr, Nashville",07/15/2018,343695,20180715-5602699,N,John Smith,"806 Hill St, Nashville, TN",0.69,URBAN,5,2,2022
+64,90-50-3-901.00,Condo,"289 Pine Rd, Nashville",04/14/2022,369499,20220414-1778049,N,John Smith,"926 Lake View, Nashville, TN",0.14,SUBURBAN,4,3,2019
+65,79-84-2-909.00,Single Family,"528 Oak Ave, Nashville",11/02/2017,482297,20171102-7721010,Y,John Smith,"657 River Rd, Nashville, TN",0.44,URBAN,1,3,1988
+66,50-20-5-734.00,Condo,"278 Main St, Nashville",12/17/2017,145737,20171217-2789482,N,Anita Rao,"950 Hill St, Nashville, TN",0.23,URBAN,2,1,1994
+67,80-20-3-805.00,Condo,"788 Pine Rd, Nashville",02/07/2019,234671,20190207-9063197,N,Mary Lee,"997 River Rd, Nashville, TN",1.15,URBAN,4,3,1982
+68,78-34-6-793.00,Single Family,"114 Pine Rd, Nashville",06/05/2018,359218,20180605-4800473,N,Anita Rao,"425 Lake View, Nashville, TN",1.25,SUBURBAN,2,3,2015
+69,93-70-7-300.00,Duplex,"469 Maple Dr, Nashville",12/09/2022,178586,20221209-7630924,Y,John Smith,"163 Lake View, Nashville, TN",0.77,URBAN,3,1,2013
+70,69-53-5-221.00,Single Family,"779 Oak Ave, Nashville",11/08/2011,492981,20111108-9349324,Y,Mary Lee,"724 Hill St, Nashville, TN",0.88,SUBURBAN,5,1,1992
+71,73-65-0-805.00,Single Family,"443 Oak Ave, Nashville",10/30/2018,212021,20181030-5820673,N,Ravi Kumar,"582 Lake View, Nashville, TN",0.49,SUBURBAN,3,3,1992
+72,79-15-4-863.00,Duplex,"960 Pine Rd, Nashville",04/02/2017,386320,20170402-1950598,Y,John Smith,"621 Hill St, Nashville, TN",1.27,SUBURBAN,3,4,1988
+73,58-20-6-622.00,Townhouse,"587 Main St, Nashville",01/30/2014,510582,20140130-8854366,N,Anita Rao,"969 Lake View, Nashville, TN",0.88,SUBURBAN,1,1,2016
+74,57-21-7-519.00,Condo,"954 Main St, Nashville",08/22/2015,179260,20150822-5262765,N,John Smith,"378 River Rd, Nashville, TN",0.54,SUBURBAN,5,1,2000
+75,70-83-1-524.00,Duplex,"887 Maple Dr, Nashville",03/28/2015,144451,20150328-2901269,N,Mary Lee,"788 Lake View, Nashville, TN",0.28,SUBURBAN,5,3,2007
+76,58-10-1-642.00,Condo,"537 Main St, Nashville",12/03/2013,212557,20131203-5015782,Y,Anita Rao,"685 Hill St, Nashville, TN",1.23,URBAN,5,3,2010
+77,65-29-9-874.00,Condo,"114 Oak Ave, Nashville",07/11/2019,191871,20190711-9078142,Y,Ravi Kumar,"586 Hill St, Nashville, TN",0.11,URBAN,1,3,1991
+78,59-17-4-619.00,Duplex,"225 Pine Rd, Nashville",04/19/2011,376480,20110419-8643611,Y,Anita Rao,"303 Hill St, Nashville, TN",1.39,URBAN,5,3,2000
+79,81-32-5-435.00,Duplex,"379 Oak Ave, Nashville",10/12/2011,462258,20111012-5782881,Y,John Smith,"694 River Rd, Nashville, TN",0.07,URBAN,5,1,1985
+80,63-85-4-835.00,Condo,"967 Oak Ave, Nashville",01/24/2019,498527,20190124-9381582,N,Mary Lee,"356 River Rd, Nashville, TN",0.14,SUBURBAN,2,1,2008
+81,71-67-4-670.00,Single Family,"713 Oak Ave, Nashville",06/28/2018,381639,20180628-7260655,N,Ravi Kumar,"628 River Rd, Nashville, TN",0.49,URBAN,5,1,2020
+82,72-36-2-752.00,Condo,"416 Main St, Nashville",10/31/2010,362971,20101031-8371975,Y,Ravi Kumar,"221 Lake View, Nashville, TN",0.65,URBAN,3,3,2008
+83,91-10-6-338.00,Condo,"195 Maple Dr, Nashville",02/08/2016,274943,20160208-6029963,Y,Mary Lee,"595 Lake View, Nashville, TN",0.36,SUBURBAN,5,4,2008
+84,88-11-4-736.00,Condo,"467 Pine Rd, Nashville",06/20/2022,406524,20220620-1795012,Y,Anita Rao,"841 Hill St, Nashville, TN",0.21,SUBURBAN,1,4,1987
+85,91-96-8-476.00,Single Family,"446 Oak Ave, Nashville",05/26/2016,470073,20160526-4133690,N,Ravi Kumar,"590 River Rd, Nashville, TN",0.97,URBAN,2,3,2021
+86,96-78-1-426.00,Duplex,"770 Maple Dr, Nashville",11/19/2010,290490,20101119-3498765,N,John Smith,"755 River Rd, Nashville, TN",1.37,SUBURBAN,3,3,2010
+87,58-84-0-553.00,Duplex,"646 Oak Ave, Nashville",11/14/2013,628691,20131114-2598302,Y,Ravi Kumar,"306 Hill St, Nashville, TN",1.0,SUBURBAN,4,2,1982
+88,80-76-7-580.00,Duplex,"670 Maple Dr, Nashville",11/13/2021,155927,20211113-5288637,N,Ravi Kumar,"364 Lake View, Nashville, TN",0.59,URBAN,5,4,2000
+89,89-97-7-319.00,Townhouse,"100 Main St, Nashville",04/25/2020,437886,20200425-6530102,Y,John Smith,"242 Lake View, Nashville, TN",1.2,URBAN,2,4,2000
+90,58-37-1-299.00,Single Family,"314 Oak Ave, Nashville",07/19/2016,488127,20160719-7911334,N,John Smith,"238 River Rd, Nashville, TN",1.45,SUBURBAN,2,1,1987
+91,89-98-0-168.00,Duplex,"783 Main St, Nashville",09/20/2018,513746,20180920-3608662,Y,Mary Lee,"508 River Rd, Nashville, TN",0.22,URBAN,4,1,2015
+92,82-66-6-556.00,Duplex,"435 Pine Rd, Nashville",09/08/2021,534307,20210908-8196860,N,John Smith,"161 Lake View, Nashville, TN",0.15,URBAN,2,1,2021
+93,82-96-3-909.00,Townhouse,"884 Maple Dr, Nashville",05/19/2010,329351,20100519-1207581,N,Anita Rao,"939 River Rd, Nashville, TN",0.51,URBAN,3,1,1989
+94,83-85-9-556.00,Duplex,"521 Maple Dr, Nashville",03/25/2016,383194,20160325-8175706,N,Anita Rao,"798 Lake View, Nashville, TN",0.76,SUBURBAN,3,3,1997
+95,66-36-8-218.00,Duplex,"284 Oak Ave, Nashville",03/13/2018,231096,20180313-9367299,Y,Anita Rao,"373 Lake View, Nashville, TN",0.2,SUBURBAN,3,1,1987
+96,93-10-8-459.00,Townhouse,"207 Main St, Nashville",05/30/2017,159492,20170530-2555886,N,John Smith,"360 Lake View, Nashville, TN",0.29,URBAN,1,3,2007
+97,80-85-3-198.00,Single Family,"731 Oak Ave, Nashville",11/11/2020,315026,20201111-4497548,N,Ravi Kumar,"639 Hill St, Nashville, TN",0.9,SUBURBAN,4,4,1999
+98,94-68-9-527.00,Townhouse,"534 Main St, Nashville",11/07/2011,199716,20111107-1307529,N,Ravi Kumar,"574 Hill St, Nashville, TN",0.28,URBAN,5,2,2009
+99,96-97-3-205.00,Condo,"917 Pine Rd, Nashville",11/15/2018,350055,20181115-9441539,Y,Mary Lee,"200 River Rd, Nashville, TN",1.03,SUBURBAN,1,1,2018
+100,91-12-7-950.00,Condo,"741 Pine Rd, Nashville",06/25/2021,639282,20210625-4177166,Y,Anita Rao,"203 River Rd, Nashville, TN",0.62,URBAN,2,4,2003
+101,99-93-6-410.00,Duplex,"109 Pine Rd, Nashville",08/03/2022,633499,20220803-4260274,N,Mary Lee,"393 River Rd, Nashville, TN",1.31,URBAN,3,4,2009
+102,76-89-4-729.00,Duplex,"162 Main St, Nashville",06/30/2015,286640,20150630-6329900,N,Mary Lee,"101 Hill St, Nashville, TN",0.28,URBAN,5,1,1998
+103,91-63-0-112.00,Condo,"307 Maple Dr, Nashville",10/28/2021,276664,20211028-7544662,N,Ravi Kumar,"183 Hill St, Nashville, TN",0.78,URBAN,3,4,2014
+104,79-65-8-125.00,Duplex,"378 Maple Dr, Nashville",05/23/2012,427301,20120523-4379115,N,Ravi Kumar,"106 River Rd, Nashville, TN",0.8,URBAN,2,4,1980
+105,54-45-7-785.00,Townhouse,"426 Main St, Nashville",09/15/2017,616068,20170915-8281204,Y,Anita Rao,"355 Lake View, Nashville, TN",0.78,URBAN,1,4,2000
+106,84-72-1-176.00,Condo,"440 Pine Rd, Nashville",09/19/2017,423612,20170919-3195714,N,John Smith,"136 Lake View, Nashville, TN",0.96,URBAN,1,3,2007
+107,96-11-5-132.00,Townhouse,"151 Oak Ave, Nashville",02/11/2019,471124,20190211-6407726,N,Ravi Kumar,"418 Lake View, Nashville, TN",0.11,SUBURBAN,1,1,1987
+108,64-91-6-716.00,Condo,"283 Pine Rd, Nashville",08/10/2019,323151,20190810-3433968,N,Ravi Kumar,"989 River Rd, Nashville, TN",0.86,URBAN,2,4,2013
+109,81-64-6-180.00,Townhouse,"233 Main St, Nashville",11/27/2013,437768,20131127-9315261,Y,Ravi Kumar,"845 Hill St, Nashville, TN",1.13,SUBURBAN,4,4,1990
+110,86-97-2-229.00,Single Family,"589 Maple Dr, Nashville",04/28/2011,428470,20110428-1380707,Y,Anita Rao,"854 Hill St, Nashville, TN",0.68,URBAN,3,3,1997
+111,97-82-6-826.00,Condo,"700 Oak Ave, Nashville",04/18/2012,170213,20120418-7717384,Y,Mary Lee,"680 River Rd, Nashville, TN",1.32,URBAN,2,1,2008
+112,99-50-2-927.00,Single Family,"118 Pine Rd, Nashville",10/28/2012,114336,20121028-8742370,Y,Ravi Kumar,"230 Hill St, Nashville, TN",0.08,URBAN,5,1,2013
+113,99-21-8-705.00,Duplex,"759 Main St, Nashville",06/07/2016,234084,20160607-4901767,N,John Smith,"294 River Rd, Nashville, TN",0.58,URBAN,3,4,2007
+114,73-71-6-470.00,Condo,"271 Oak Ave, Nashville",04/17/2014,298417,20140417-4931703,Y,Mary Lee,"356 River Rd, Nashville, TN",0.62,SUBURBAN,5,1,2000
+115,54-41-0-958.00,Condo,"914 Oak Ave, Nashville",01/04/2011,283823,20110104-7146688,Y,Anita Rao,"697 River Rd, Nashville, TN",0.5,URBAN,1,2,1980
+116,74-24-4-435.00,Duplex,"731 Oak Ave, Nashville",12/10/2021,101796,20211210-3523930,Y,John Smith,"961 Lake View, Nashville, TN",0.39,URBAN,1,4,1980
+117,69-28-9-265.00,Duplex,"477 Main St, Nashville",05/07/2015,327264,20150507-4986102,Y,Ravi Kumar,"319 Lake View, Nashville, TN",1.3,URBAN,2,3,2013
+118,91-93-7-883.00,Condo,"719 Pine Rd, Nashville",03/08/2012,604268,20120308-2087066,N,Anita Rao,"447 Lake View, Nashville, TN",0.61,URBAN,2,1,1980
+119,99-97-0-438.00,Townhouse,"917 Main St, Nashville",04/03/2023,520129,20230403-5211150,Y,Ravi Kumar,"753 River Rd, Nashville, TN",0.42,URBAN,1,4,1996
+120,73-68-4-406.00,Single Family,"344 Pine Rd, Nashville",05/02/2010,561594,20100502-4104828,Y,Ravi Kumar,"280 Hill St, Nashville, TN",0.77,SUBURBAN,1,4,1992
+121,98-31-1-932.00,Townhouse,"548 Maple Dr, Nashville",11/19/2021,502071,20211119-8915451,Y,Ravi Kumar,"824 Hill St, Nashville, TN",1.23,URBAN,1,3,2021
+122,72-81-3-599.00,Single Family,"813 Main St, Nashville",02/11/2017,339974,20170211-7905679,N,Mary Lee,"620 River Rd, Nashville, TN",0.67,SUBURBAN,3,2,2001
+123,55-99-1-706.00,Townhouse,"882 Pine Rd, Nashville",06/02/2011,216032,20110602-1649857,Y,Ravi Kumar,"772 Hill St, Nashville, TN",0.74,URBAN,5,2,2015
+124,62-86-7-273.00,Condo,"766 Oak Ave, Nashville",08/12/2013,404400,20130812-6256539,N,Mary Lee,"651 Lake View, Nashville, TN",0.51,URBAN,2,2,1995
+125,55-28-5-590.00,Duplex,"655 Maple Dr, Nashville",05/29/2020,222288,20200529-5330625,N,Anita Rao,"995 Lake View, Nashville, TN",0.28,SUBURBAN,5,3,2005
+126,65-10-5-123.00,Townhouse,"884 Pine Rd, Nashville",01/18/2010,267449,20100118-6568390,Y,Anita Rao,"563 Hill St, Nashville, TN",0.58,SUBURBAN,5,1,1992
+127,65-73-8-204.00,Duplex,"184 Maple Dr, Nashville",09/29/2017,265226,20170929-1889232,N,Mary Lee,"239 Lake View, Nashville, TN",0.28,SUBURBAN,1,3,2004
+128,52-84-0-509.00,Condo,"608 Maple Dr, Nashville",08/25/2012,364045,20120825-4146886,N,Ravi Kumar,"905 River Rd, Nashville, TN",1.43,SUBURBAN,3,3,1986
+129,69-51-6-700.00,Condo,"559 Oak Ave, Nashville",12/09/2016,493177,20161209-3556687,N,Mary Lee,"678 River Rd, Nashville, TN",0.77,SUBURBAN,5,1,2014
+130,70-68-2-426.00,Condo,"867 Pine Rd, Nashville",04/04/2023,195490,20230404-6418475,N,John Smith,"761 Hill St, Nashville, TN",0.43,URBAN,5,3,1984
+131,94-10-9-278.00,Condo,"935 Maple Dr, Nashville",04/08/2012,377032,20120408-6352835,Y,Mary Lee,"521 Hill St, Nashville, TN",1.41,URBAN,5,2,2014
+132,93-28-3-929.00,Duplex,"258 Main St, Nashville",03/05/2013,578157,20130305-3336210,N,Ravi Kumar,"407 River Rd, Nashville, TN",0.72,URBAN,1,1,2004
+133,94-95-3-258.00,Townhouse,"183 Oak Ave, Nashville",01/26/2012,643489,20120126-6912150,Y,Ravi Kumar,"375 River Rd, Nashville, TN",0.1,SUBURBAN,5,2,1984
+134,75-73-3-786.00,Single Family,"727 Main St, Nashville",06/26/2021,254841,20210626-7104484,N,Mary Lee,"811 Lake View, Nashville, TN",1.26,URBAN,1,2,2009
+135,70-26-2-984.00,Townhouse,"294 Maple Dr, Nashville",10/12/2011,173311,20111012-8183087,Y,Ravi Kumar,"435 Hill St, Nashville, TN",0.65,URBAN,3,2,1995
+136,68-32-4-740.00,Duplex,"989 Pine Rd, Nashville",09/29/2015,91454,20150929-4019111,Y,Mary Lee,"839 Lake View, Nashville, TN",1.43,SUBURBAN,5,4,2012
+137,88-69-7-851.00,Single Family,"355 Pine Rd, Nashville",02/10/2020,287294,20200210-6768929,N,Mary Lee,"211 Hill St, Nashville, TN",0.54,URBAN,3,1,2001
+138,50-50-2-303.00,Condo,"120 Main St, Nashville",10/09/2015,513090,20151009-4456100,Y,Mary Lee,"469 River Rd, Nashville, TN",0.27,SUBURBAN,3,2,1982
+139,85-21-2-459.00,Single Family,"905 Main St, Nashville",09/17/2017,491446,20170917-3340171,Y,John Smith,"161 River Rd, Nashville, TN",1.4,SUBURBAN,5,2,2009
+140,66-60-3-104.00,Single Family,"675 Oak Ave, Nashville",12/19/2020,532021,20201219-6692501,N,Ravi Kumar,"842 River Rd, Nashville, TN",1.37,URBAN,4,4,2005
+141,76-71-0-876.00,Single Family,"424 Main St, Nashville",09/11/2015,519091,20150911-4457435,N,John Smith,"244 River Rd, Nashville, TN",0.63,URBAN,3,3,2020
+142,87-94-0-524.00,Townhouse,"662 Pine Rd, Nashville",06/11/2016,259579,20160611-6114815,N,Ravi Kumar,"533 Lake View, Nashville, TN",0.38,URBAN,3,4,2021
+143,58-86-6-209.00,Single Family,"245 Pine Rd, Nashville",11/08/2019,512850,20191108-5957689,N,Anita Rao,"853 Lake View, Nashville, TN",0.64,URBAN,3,2,2015
+144,52-84-2-803.00,Condo,"594 Main St, Nashville",08/21/2014,257259,20140821-6093200,Y,Ravi Kumar,"649 Hill St, Nashville, TN",1.04,SUBURBAN,3,3,1986
+145,65-65-5-782.00,Single Family,"647 Main St, Nashville",08/20/2017,418083,20170820-5718867,N,Anita Rao,"958 River Rd, Nashville, TN",1.43,SUBURBAN,2,3,2005
+146,94-64-6-837.00,Single Family,"480 Main St, Nashville",11/10/2010,584351,20101110-9993073,N,Mary Lee,"691 Lake View, Nashville, TN",0.81,URBAN,2,3,1987
+147,59-72-5-838.00,Townhouse,"270 Oak Ave, Nashville",02/18/2022,348548,20220218-8538005,Y,Mary Lee,"565 Hill St, Nashville, TN",1.4,SUBURBAN,3,1,1982
+148,77-80-4-831.00,Duplex,"427 Main St, Nashville",12/27/2019,176007,20191227-8655454,N,Anita Rao,"487 Hill St, Nashville, TN",0.3,SUBURBAN,5,1,1985
+149,61-22-1-202.00,Townhouse,"730 Maple Dr, Nashville",10/27/2011,352657,20111027-4194769,N,Ravi Kumar,"578 River Rd, Nashville, TN",1.1,SUBURBAN,2,1,2009
+150,87-69-1-719.00,Townhouse,"415 Maple Dr, Nashville",05/11/2016,235581,20160511-5066342,N,Anita Rao,"769 Lake View, Nashville, TN",0.13,SUBURBAN,1,2,1998
+151,90-83-8-901.00,Duplex,"775 Pine Rd, Nashville",05/27/2022,640315,20220527-3642012,Y,John Smith,"250 Lake View, Nashville, TN",0.53,SUBURBAN,4,3,1986
+152,85-68-0-816.00,Condo,"269 Pine Rd, Nashville",10/16/2019,181317,20191016-9341318,N,Ravi Kumar,"627 River Rd, Nashville, TN",1.5,SUBURBAN,1,2,1995
+153,63-62-0-969.00,Duplex,"281 Main St, Nashville",04/07/2013,640825,20130407-9527248,N,Mary Lee,"743 River Rd, Nashville, TN",0.97,SUBURBAN,2,1,2002
+154,55-40-0-378.00,Townhouse,"330 Pine Rd, Nashville",03/12/2011,460210,20110312-4238049,N,Mary Lee,"203 River Rd, Nashville, TN",0.86,SUBURBAN,3,4,1988
+155,67-26-6-470.00,Duplex,"708 Pine Rd, Nashville",06/18/2022,644833,20220618-7369629,N,Mary Lee,"512 River Rd, Nashville, TN",0.94,URBAN,1,2,2010
+156,96-78-0-183.00,Townhouse,"310 Maple Dr, Nashville",02/29/2012,564344,20120229-1231410,N,Ravi Kumar,"554 River Rd, Nashville, TN",0.5,URBAN,2,2,1991
+157,64-63-1-546.00,Townhouse,"357 Pine Rd, Nashville",11/02/2021,405083,20211102-7980184,Y,Anita Rao,"246 River Rd, Nashville, TN",1.28,SUBURBAN,2,3,2019
+158,71-18-6-466.00,Townhouse,"643 Oak Ave, Nashville",03/08/2016,595908,20160308-9441720,Y,Ravi Kumar,"209 River Rd, Nashville, TN",0.32,SUBURBAN,5,2,2001
+159,52-33-4-794.00,Duplex,"905 Pine Rd, Nashville",03/05/2015,158870,20150305-9467476,Y,Ravi Kumar,"296 Hill St, Nashville, TN",0.48,SUBURBAN,4,1,1996
+160,95-70-8-133.00,Condo,"284 Main St, Nashville",05/20/2020,339750,20200520-3400736,Y,Anita Rao,"681 Hill St, Nashville, TN",0.3,URBAN,3,4,1996
+161,53-92-0-438.00,Duplex,"579 Oak Ave, Nashville",12/29/2021,336322,20211229-7874498,Y,Anita Rao,"460 Lake View, Nashville, TN",1.19,URBAN,4,3,1999
+162,83-49-2-760.00,Townhouse,"970 Oak Ave, Nashville",08/09/2012,188969,20120809-2640523,Y,John Smith,"877 River Rd, Nashville, TN",0.39,SUBURBAN,5,3,2012
+163,80-98-5-874.00,Single Family,"388 Pine Rd, Nashville",07/27/2017,410608,20170727-5377164,Y,Ravi Kumar,"516 River Rd, Nashville, TN",0.98,URBAN,5,1,1995
+164,98-93-7-900.00,Single Family,"857 Pine Rd, Nashville",05/03/2013,104392,20130503-3699778,N,Mary Lee,"383 River Rd, Nashville, TN",0.67,URBAN,5,2,2002
+165,75-16-2-465.00,Single Family,"472 Maple Dr, Nashville",01/24/2010,258256,20100124-3774308,N,Mary Lee,"712 Lake View, Nashville, TN",0.81,SUBURBAN,3,3,1992
+166,77-86-4-143.00,Duplex,"496 Maple Dr, Nashville",06/11/2020,135154,20200611-6588825,Y,Anita Rao,"838 Lake View, Nashville, TN",0.16,SUBURBAN,5,2,1997
+167,80-54-0-333.00,Duplex,"247 Maple Dr, Nashville",11/15/2017,533180,20171115-4758780,Y,Anita Rao,"782 Lake View, Nashville, TN",0.23,URBAN,5,4,1995
+168,98-32-6-336.00,Condo,"929 Pine Rd, Nashville",05/31/2017,179811,20170531-9510132,N,Anita Rao,"558 Hill St, Nashville, TN",0.57,SUBURBAN,1,2,1985
+169,54-82-8-268.00,Single Family,"817 Main St, Nashville",04/26/2012,552121,20120426-9506881,N,Ravi Kumar,"943 River Rd, Nashville, TN",0.46,SUBURBAN,3,4,2012
+170,97-28-9-725.00,Single Family,"305 Maple Dr, Nashville",06/26/2011,221293,20110626-7624808,Y,Anita Rao,"822 Hill St, Nashville, TN",1.13,URBAN,3,1,2009
+171,63-77-4-442.00,Condo,"407 Pine Rd, Nashville",02/24/2022,470649,20220224-9800000,Y,Mary Lee,"921 River Rd, Nashville, TN",0.33,URBAN,5,1,2012
+172,96-24-0-356.00,Townhouse,"445 Oak Ave, Nashville",05/12/2020,649438,20200512-8865924,N,Mary Lee,"237 River Rd, Nashville, TN",0.42,URBAN,4,4,2014
+173,96-40-4-975.00,Single Family,"741 Pine Rd, Nashville",06/17/2018,365039,20180617-4234367,Y,Mary Lee,"781 Lake View, Nashville, TN",0.13,SUBURBAN,5,3,2018
+174,64-36-4-398.00,Duplex,"537 Pine Rd, Nashville",02/22/2016,576064,20160222-9233854,Y,John Smith,"869 River Rd, Nashville, TN",1.48,URBAN,3,3,2021
+175,85-57-7-100.00,Single Family,"166 Oak Ave, Nashville",06/13/2010,638213,20100613-9947760,Y,Anita Rao,"167 Lake View, Nashville, TN",0.62,URBAN,3,3,1986
+176,71-35-6-813.00,Single Family,"775 Pine Rd, Nashville",01/14/2010,415461,20100114-9230436,Y,John Smith,"952 Hill St, Nashville, TN",0.54,SUBURBAN,2,4,1981
+177,89-97-6-700.00,Townhouse,"440 Maple Dr, Nashville",02/29/2012,275875,20120229-2462745,N,Anita Rao,"987 Lake View, Nashville, TN",0.36,URBAN,2,1,2010
+178,98-11-3-670.00,Condo,"301 Main St, Nashville",09/09/2023,373025,20230909-7652727,Y,Ravi Kumar,"632 River Rd, Nashville, TN",0.45,SUBURBAN,3,3,2009
+179,74-77-8-620.00,Townhouse,"583 Maple Dr, Nashville",12/08/2013,104506,20131208-9171349,Y,Mary Lee,"301 Hill St, Nashville, TN",1.3,SUBURBAN,3,4,2003
+180,51-86-3-440.00,Townhouse,"324 Oak Ave, Nashville",03/15/2021,509935,20210315-3145088,Y,John Smith,"749 River Rd, Nashville, TN",1.47,URBAN,3,3,1994
+181,97-95-8-595.00,Duplex,"959 Maple Dr, Nashville",06/16/2021,590955,20210616-9648917,Y,Mary Lee,"420 Hill St, Nashville, TN",1.13,SUBURBAN,1,3,1989
+182,60-79-0-633.00,Single Family,"421 Oak Ave, Nashville",12/01/2010,251579,20101201-8108047,N,Ravi Kumar,"718 Lake View, Nashville, TN",1.3,SUBURBAN,2,2,2020
+183,56-38-0-525.00,Single Family,"751 Maple Dr, Nashville",09/12/2012,514386,20120912-2882947,N,Mary Lee,"701 Hill St, Nashville, TN",1.4,URBAN,4,2,1993
+184,77-86-8-294.00,Townhouse,"517 Pine Rd, Nashville",06/17/2017,224424,20170617-7703768,Y,Ravi Kumar,"746 Hill St, Nashville, TN",0.63,SUBURBAN,5,4,1991
+185,77-91-1-489.00,Condo,"759 Oak Ave, Nashville",04/11/2021,236602,20210411-4451672,N,Mary Lee,"998 Lake View, Nashville, TN",0.34,URBAN,1,4,1997
+186,58-15-9-139.00,Townhouse,"283 Pine Rd, Nashville",03/31/2010,552059,20100331-3856445,N,Mary Lee,"332 Hill St, Nashville, TN",0.72,SUBURBAN,4,4,1986
+187,55-84-1-248.00,Duplex,"146 Maple Dr, Nashville",06/30/2014,462053,20140630-8753648,N,Anita Rao,"878 River Rd, Nashville, TN",0.18,SUBURBAN,5,3,2004
+188,58-65-5-616.00,Duplex,"296 Pine Rd, Nashville",01/08/2019,510790,20190108-1574691,Y,John Smith,"707 Lake View, Nashville, TN",0.97,SUBURBAN,3,4,2001
+189,60-78-8-486.00,Townhouse,"861 Pine Rd, Nashville",07/11/2010,440635,20100711-9870607,Y,Ravi Kumar,"249 Lake View, Nashville, TN",0.81,SUBURBAN,5,2,2013
+190,69-99-6-864.00,Duplex,"284 Maple Dr, Nashville",02/09/2021,447752,20210209-2327386,N,Anita Rao,"304 Hill St, Nashville, TN",0.37,SUBURBAN,5,1,2020
+191,61-77-0-472.00,Duplex,"304 Maple Dr, Nashville",04/09/2019,209705,20190409-3101737,N,Mary Lee,"265 Hill St, Nashville, TN",1.15,URBAN,5,1,2000
+192,84-41-1-476.00,Condo,"827 Maple Dr, Nashville",04/01/2019,354183,20190401-4137405,N,Mary Lee,"972 River Rd, Nashville, TN",1.4,URBAN,5,2,1988
+193,82-74-0-634.00,Duplex,"556 Main St, Nashville",02/15/2023,637041,20230215-9277716,N,Mary Lee,"819 River Rd, Nashville, TN",0.4,URBAN,4,4,1990
+194,73-78-8-874.00,Duplex,"731 Oak Ave, Nashville",03/21/2010,325946,20100321-9809025,Y,John Smith,"452 Hill St, Nashville, TN",0.9,URBAN,5,4,2002
+195,53-61-4-682.00,Townhouse,"923 Oak Ave, Nashville",10/14/2019,335332,20191014-4080480,Y,Ravi Kumar,"872 Hill St, Nashville, TN",0.69,URBAN,1,1,1980
+196,77-63-6-819.00,Duplex,"682 Oak Ave, Nashville",07/04/2020,397188,20200704-7979311,N,Mary Lee,"743 River Rd, Nashville, TN",0.74,SUBURBAN,2,1,1983
+197,74-54-4-119.00,Duplex,"223 Oak Ave, Nashville",06/30/2016,83585,20160630-2189923,N,Mary Lee,"742 River Rd, Nashville, TN",0.46,URBAN,5,3,2010
+198,90-40-0-812.00,Condo,"540 Pine Rd, Nashville",06/05/2010,282973,20100605-3395089,N,Mary Lee,"862 Hill St, Nashville, TN",0.86,URBAN,5,1,2021
+199,80-92-7-813.00,Townhouse,"321 Oak Ave, Nashville",12/12/2020,512860,20201212-7642202,N,John Smith,"106 River Rd, Nashville, TN",0.81,SUBURBAN,5,2,1983
+200,97-68-6-221.00,Condo,"546 Main St, Nashville",06/14/2019,287157,20190614-5647481,N,Mary Lee,"379 Hill St, Nashville, TN",0.19,URBAN,4,4,1991
+201,69-93-2-334.00,Single Family,"215 Main St, Nashville",03/21/2010,503478,20100321-3946643,N,John Smith,"392 River Rd, Nashville, TN",0.87,URBAN,4,4,1984
+202,67-87-7-955.00,Townhouse,"564 Main St, Nashville",09/11/2010,242105,20100911-6214035,Y,Anita Rao,"111 River Rd, Nashville, TN",0.23,SUBURBAN,4,2,2009
+203,67-28-2-222.00,Single Family,"691 Main St, Nashville",03/29/2016,248992,20160329-3217923,N,Mary Lee,"648 Hill St, Nashville, TN",0.7,URBAN,2,3,2003
+204,72-95-4-645.00,Duplex,"870 Pine Rd, Nashville",06/18/2023,543154,20230618-1677422,N,Mary Lee,"794 River Rd, Nashville, TN",0.19,URBAN,3,2,2014
+205,55-64-6-793.00,Condo,"948 Maple Dr, Nashville",05/08/2018,619032,20180508-2256555,Y,Ravi Kumar,"751 Lake View, Nashville, TN",0.84,SUBURBAN,4,2,2013
+206,57-97-9-282.00,Duplex,"527 Main St, Nashville",03/07/2019,620916,20190307-4849190,Y,John Smith,"888 Lake View, Nashville, TN",0.56,SUBURBAN,5,4,2017
+207,97-84-6-121.00,Single Family,"508 Pine Rd, Nashville",03/20/2010,352405,20100320-3298398,Y,John Smith,"293 River Rd, Nashville, TN",0.93,URBAN,3,3,2008
+208,71-70-7-370.00,Condo,"427 Maple Dr, Nashville",05/16/2011,341676,20110516-4062679,N,Anita Rao,"873 River Rd, Nashville, TN",1.47,URBAN,3,4,1985
+209,70-65-5-554.00,Townhouse,"859 Oak Ave, Nashville",07/04/2012,404689,20120704-3384938,Y,John Smith,"772 Hill St, Nashville, TN",0.88,SUBURBAN,4,1,1991
+210,78-24-5-230.00,Condo,"668 Oak Ave, Nashville",09/17/2014,432065,20140917-2708302,Y,Mary Lee,"821 Lake View, Nashville, TN",1.35,URBAN,1,2,1991
+211,83-92-1-814.00,Duplex,"744 Main St, Nashville",09/10/2016,152871,20160910-3712745,Y,John Smith,"251 River Rd, Nashville, TN",0.35,SUBURBAN,4,4,1993
+212,84-59-9-541.00,Condo,"712 Pine Rd, Nashville",07/10/2021,355046,20210710-4018427,Y,Anita Rao,"885 River Rd, Nashville, TN",0.09,URBAN,5,1,1989
+213,88-30-9-713.00,Single Family,"899 Oak Ave, Nashville",01/24/2023,462419,20230124-6747622,Y,Ravi Kumar,"794 River Rd, Nashville, TN",1.19,URBAN,1,2,1995
+214,75-89-4-349.00,Single Family,"234 Pine Rd, Nashville",01/15/2017,253472,20170115-7246284,Y,John Smith,"231 Lake View, Nashville, TN",0.19,SUBURBAN,4,3,2004
+215,63-76-6-583.00,Condo,"271 Oak Ave, Nashville",06/28/2013,214204,20130628-7985696,Y,Ravi Kumar,"319 Lake View, Nashville, TN",0.15,URBAN,1,2,1980
+216,77-20-5-323.00,Duplex,"311 Main St, Nashville",05/15/2021,264446,20210515-6518674,N,John Smith,"353 River Rd, Nashville, TN",0.63,SUBURBAN,1,2,2004
+217,90-12-1-539.00,Duplex,"694 Main St, Nashville",09/27/2016,447342,20160927-8204800,Y,Mary Lee,"803 River Rd, Nashville, TN",1.48,URBAN,5,4,1994
+218,57-78-8-746.00,Duplex,"863 Oak Ave, Nashville",09/07/2013,264017,20130907-4471809,N,Anita Rao,"496 Lake View, Nashville, TN",0.7,URBAN,2,2,1983
+219,84-52-9-876.00,Townhouse,"258 Oak Ave, Nashville",08/30/2023,251355,20230830-2482767,Y,Mary Lee,"620 Lake View, Nashville, TN",0.61,SUBURBAN,5,3,2007
+220,59-32-6-996.00,Condo,"369 Pine Rd, Nashville",05/27/2014,285562,20140527-7084747,N,Anita Rao,"565 Lake View, Nashville, TN",1.45,SUBURBAN,4,1,1991
+221,91-97-4-211.00,Townhouse,"197 Oak Ave, Nashville",05/27/2013,209603,20130527-3272482,N,Anita Rao,"441 River Rd, Nashville, TN",1.29,URBAN,2,2,1983
+222,73-11-4-386.00,Townhouse,"344 Maple Dr, Nashville",11/11/2014,97841,20141111-1195041,Y,Anita Rao,"436 Hill St, Nashville, TN",1.02,SUBURBAN,2,3,2014
+223,88-46-9-333.00,Single Family,"254 Pine Rd, Nashville",04/17/2022,111866,20220417-9913016,N,Mary Lee,"133 Lake View, Nashville, TN",1.07,URBAN,1,1,1982
+224,91-35-6-550.00,Single Family,"921 Oak Ave, Nashville",06/28/2022,119410,20220628-2900950,Y,John Smith,"742 River Rd, Nashville, TN",0.64,SUBURBAN,5,1,2001
+225,73-65-4-259.00,Duplex,"398 Oak Ave, Nashville",04/09/2014,486624,20140409-9156190,N,John Smith,"223 Hill St, Nashville, TN",1.36,URBAN,4,3,2011
+226,98-15-4-993.00,Single Family,"421 Maple Dr, Nashville",03/01/2015,154409,20150301-5561753,Y,John Smith,"708 Lake View, Nashville, TN",0.38,SUBURBAN,3,4,2006
+227,57-89-4-777.00,Single Family,"415 Pine Rd, Nashville",10/09/2021,543745,20211009-5289939,N,Anita Rao,"254 Hill St, Nashville, TN",1.04,URBAN,1,2,2003
+228,51-59-0-785.00,Duplex,"602 Pine Rd, Nashville",10/12/2010,463444,20101012-9267392,N,John Smith,"927 Lake View, Nashville, TN",0.06,URBAN,5,2,1980
+229,51-63-0-911.00,Townhouse,"391 Pine Rd, Nashville",12/28/2017,447053,20171228-7457119,Y,John Smith,"526 Lake View, Nashville, TN",0.45,SUBURBAN,3,4,1993
+230,70-86-0-377.00,Townhouse,"455 Oak Ave, Nashville",08/05/2020,371044,20200805-3064252,Y,Ravi Kumar,"725 Hill St, Nashville, TN",1.35,URBAN,4,4,1998
+231,97-15-6-156.00,Single Family,"142 Maple Dr, Nashville",09/02/2019,270374,20190902-6575031,Y,Ravi Kumar,"902 River Rd, Nashville, TN",0.45,URBAN,5,4,2022
+232,80-73-3-211.00,Townhouse,"317 Oak Ave, Nashville",01/05/2010,486068,20100105-9471404,N,Mary Lee,"118 Hill St, Nashville, TN",0.98,URBAN,2,1,1990
+233,73-64-3-319.00,Townhouse,"557 Pine Rd, Nashville",02/18/2014,617238,20140218-8251610,Y,Anita Rao,"939 Hill St, Nashville, TN",1.43,SUBURBAN,4,1,2002
+234,79-76-5-562.00,Single Family,"316 Maple Dr, Nashville",07/29/2012,324302,20120729-7935211,N,Anita Rao,"747 River Rd, Nashville, TN",1.02,URBAN,5,2,1993
+235,96-98-7-467.00,Townhouse,"100 Main St, Nashville",09/25/2014,107212,20140925-2778254,N,Ravi Kumar,"636 Lake View, Nashville, TN",1.27,SUBURBAN,1,3,2018
+236,61-58-5-260.00,Townhouse,"680 Main St, Nashville",05/29/2013,511475,20130529-1810802,Y,John Smith,"407 Lake View, Nashville, TN",1.05,URBAN,3,4,1996
+237,66-72-7-241.00,Duplex,"806 Main St, Nashville",04/23/2023,539546,20230423-6249272,N,Ravi Kumar,"162 River Rd, Nashville, TN",0.6,URBAN,4,3,2011
+238,65-65-5-255.00,Townhouse,"689 Main St, Nashville",10/10/2015,453251,20151010-3944632,Y,Mary Lee,"990 River Rd, Nashville, TN",1.22,URBAN,3,4,1984
+239,76-84-9-849.00,Townhouse,"690 Pine Rd, Nashville",07/06/2023,395948,20230706-3379309,N,Mary Lee,"747 Lake View, Nashville, TN",0.6,URBAN,1,4,1984
+240,92-50-9-123.00,Condo,"561 Pine Rd, Nashville",03/17/2012,347324,20120317-7168978,N,Mary Lee,"199 River Rd, Nashville, TN",0.45,URBAN,1,3,2022
+241,87-94-9-772.00,Townhouse,"467 Oak Ave, Nashville",03/26/2011,117518,20110326-5656212,Y,Ravi Kumar,"716 River Rd, Nashville, TN",0.84,URBAN,1,3,2009
+242,63-65-6-211.00,Duplex,"195 Maple Dr, Nashville",09/02/2013,326288,20130902-7470208,N,Ravi Kumar,"901 Hill St, Nashville, TN",0.19,SUBURBAN,4,3,1999
+243,62-82-9-300.00,Townhouse,"636 Maple Dr, Nashville",01/31/2020,388374,20200131-4549454,N,Mary Lee,"389 River Rd, Nashville, TN",1.45,SUBURBAN,1,4,1993
+244,68-14-9-199.00,Single Family,"234 Main St, Nashville",12/17/2014,454619,20141217-8111930,Y,Anita Rao,"494 River Rd, Nashville, TN",0.05,URBAN,4,3,1993
+245,71-58-6-764.00,Duplex,"530 Pine Rd, Nashville",03/06/2015,322563,20150306-1444607,N,Ravi Kumar,"312 Lake View, Nashville, TN",0.84,URBAN,3,3,1981
+246,84-25-3-890.00,Duplex,"641 Pine Rd, Nashville",06/11/2011,388012,20110611-8062603,N,Anita Rao,"423 Hill St, Nashville, TN",1.35,SUBURBAN,2,1,1999
+247,59-98-8-959.00,Condo,"368 Oak Ave, Nashville",03/31/2019,436116,20190331-3782963,N,John Smith,"950 Lake View, Nashville, TN",0.54,URBAN,3,2,2010
+248,61-24-6-728.00,Duplex,"621 Pine Rd, Nashville",05/09/2015,95519,20150509-8672323,Y,Ravi Kumar,"563 River Rd, Nashville, TN",1.1,SUBURBAN,2,2,2003
+249,51-36-1-506.00,Single Family,"285 Oak Ave, Nashville",12/11/2011,374977,20111211-5683446,Y,John Smith,"975 Lake View, Nashville, TN",0.29,URBAN,1,4,2008
+250,67-99-0-323.00,Single Family,"797 Oak Ave, Nashville",12/06/2020,607187,20201206-6377866,N,Mary Lee,"179 Hill St, Nashville, TN",1.13,URBAN,4,1,2005
+251,50-75-0-822.00,Duplex,"821 Maple Dr, Nashville",07/17/2019,376806,20190717-7973800,N,Ravi Kumar,"960 Lake View, Nashville, TN",0.08,SUBURBAN,2,1,1992
+252,58-56-9-517.00,Single Family,"295 Maple Dr, Nashville",04/27/2018,458222,20180427-1267537,Y,Ravi Kumar,"189 Lake View, Nashville, TN",1.21,URBAN,1,4,2003
+253,92-62-8-666.00,Townhouse,"178 Pine Rd, Nashville",11/07/2015,464098,20151107-1136753,N,John Smith,"345 Lake View, Nashville, TN",0.07,URBAN,4,1,1985
+254,64-67-1-181.00,Townhouse,"480 Oak Ave, Nashville",09/25/2019,443882,20190925-5939867,N,Mary Lee,"614 Lake View, Nashville, TN",0.15,URBAN,1,1,2019
+255,98-94-1-378.00,Duplex,"239 Pine Rd, Nashville",10/09/2013,308040,20131009-6776505,N,Mary Lee,"901 River Rd, Nashville, TN",0.43,SUBURBAN,5,1,2008
+256,87-70-8-232.00,Townhouse,"927 Maple Dr, Nashville",09/22/2016,137033,20160922-7752637,Y,John Smith,"593 Hill St, Nashville, TN",0.55,URBAN,4,1,1999
+257,85-37-6-573.00,Duplex,"645 Pine Rd, Nashville",03/03/2020,364044,20200303-3962963,Y,Anita Rao,"773 River Rd, Nashville, TN",1.22,SUBURBAN,1,4,1981
+258,60-29-8-758.00,Single Family,"997 Oak Ave, Nashville",06/30/2010,473403,20100630-5955438,Y,Mary Lee,"354 Hill St, Nashville, TN",0.35,SUBURBAN,3,4,2003
+259,57-44-9-742.00,Condo,"694 Pine Rd, Nashville",03/28/2011,161941,20110328-4803881,Y,Mary Lee,"294 Hill St, Nashville, TN",0.96,SUBURBAN,3,2,2014
+260,88-61-1-194.00,Duplex,"330 Pine Rd, Nashville",03/04/2023,534281,20230304-9274382,Y,Mary Lee,"976 Lake View, Nashville, TN",0.96,URBAN,2,3,1996
+261,67-89-3-224.00,Duplex,"234 Oak Ave, Nashville",03/04/2016,141548,20160304-5648581,N,Anita Rao,"825 River Rd, Nashville, TN",1.29,SUBURBAN,3,1,1980
+262,56-60-1-972.00,Condo,"965 Maple Dr, Nashville",08/15/2011,530544,20110815-9668247,N,John Smith,"278 Hill St, Nashville, TN",0.72,SUBURBAN,4,3,1998
+263,56-17-2-373.00,Duplex,"402 Pine Rd, Nashville",01/17/2019,479407,20190117-9241208,Y,Anita Rao,"284 River Rd, Nashville, TN",1.31,URBAN,1,2,1997
+264,95-16-8-863.00,Duplex,"282 Main St, Nashville",06/03/2011,286954,20110603-3222501,Y,Mary Lee,"862 Hill St, Nashville, TN",1.32,SUBURBAN,4,4,2021
+265,57-97-7-762.00,Duplex,"706 Pine Rd, Nashville",12/05/2016,278031,20161205-4317232,Y,John Smith,"439 River Rd, Nashville, TN",0.09,URBAN,4,4,1981
+266,62-22-0-528.00,Townhouse,"566 Pine Rd, Nashville",11/09/2014,209533,20141109-4133976,Y,John Smith,"481 Hill St, Nashville, TN",1.06,URBAN,1,3,1981
+267,62-66-1-652.00,Condo,"200 Pine Rd, Nashville",12/31/2012,425196,20121231-2733282,Y,Anita Rao,"865 Lake View, Nashville, TN",0.18,SUBURBAN,5,3,2021
+268,69-90-1-434.00,Duplex,"159 Main St, Nashville",12/08/2016,212348,20161208-3406543,N,Mary Lee,"433 Lake View, Nashville, TN",0.15,SUBURBAN,2,3,2010
+269,95-10-8-131.00,Townhouse,"603 Oak Ave, Nashville",02/19/2012,396092,20120219-8273387,Y,John Smith,"810 Lake View, Nashville, TN",1.07,SUBURBAN,2,3,1993
+270,79-21-3-627.00,Duplex,"264 Oak Ave, Nashville",05/29/2011,184747,20110529-9302036,N,Mary Lee,"225 Lake View, Nashville, TN",0.31,URBAN,2,1,2021
+271,91-60-1-327.00,Condo,"467 Maple Dr, Nashville",08/03/2020,120008,20200803-2608464,Y,Anita Rao,"397 River Rd, Nashville, TN",0.81,SUBURBAN,2,3,1995
+272,70-96-2-583.00,Duplex,"559 Maple Dr, Nashville",05/12/2010,214825,20100512-8178723,Y,Anita Rao,"193 Hill St, Nashville, TN",0.76,SUBURBAN,2,1,2005
+273,70-57-7-988.00,Condo,"985 Pine Rd, Nashville",03/20/2016,459543,20160320-1673314,N,Mary Lee,"956 Lake View, Nashville, TN",0.6,SUBURBAN,1,4,1986
+274,99-26-8-522.00,Single Family,"538 Oak Ave, Nashville",02/28/2015,522985,20150228-5964128,N,Anita Rao,"924 Lake View, Nashville, TN",0.49,URBAN,1,3,1980
+275,71-81-9-128.00,Townhouse,"248 Maple Dr, Nashville",02/21/2015,646492,20150221-4154952,Y,John Smith,"234 Hill St, Nashville, TN",0.16,URBAN,5,4,2007
+276,64-83-0-929.00,Townhouse,"875 Pine Rd, Nashville",08/27/2012,147328,20120827-3916972,Y,Anita Rao,"818 Hill St, Nashville, TN",0.34,SUBURBAN,2,3,1995
+277,91-59-4-977.00,Duplex,"834 Maple Dr, Nashville",02/20/2017,230187,20170220-4894435,Y,Ravi Kumar,"471 Lake View, Nashville, TN",0.19,URBAN,2,2,2022
+278,50-88-7-749.00,Condo,"896 Pine Rd, Nashville",05/04/2023,550028,20230504-1117555,N,Mary Lee,"775 Lake View, Nashville, TN",0.23,URBAN,5,4,1986
+279,88-42-1-512.00,Townhouse,"229 Pine Rd, Nashville",07/21/2018,288137,20180721-1365320,Y,Mary Lee,"512 Hill St, Nashville, TN",0.43,SUBURBAN,4,1,1997
+280,52-53-0-347.00,Duplex,"497 Maple Dr, Nashville",07/08/2022,164541,20220708-2346427,Y,Anita Rao,"307 River Rd, Nashville, TN",0.39,URBAN,3,1,1982
+281,95-98-7-231.00,Townhouse,"969 Main St, Nashville",05/14/2011,247074,20110514-6852503,N,Ravi Kumar,"602 River Rd, Nashville, TN",1.4,SUBURBAN,5,3,2019
+282,71-58-9-782.00,Condo,"451 Maple Dr, Nashville",05/06/2010,590346,20100506-2310922,N,Anita Rao,"121 Hill St, Nashville, TN",0.06,SUBURBAN,5,2,2008
+283,83-36-5-121.00,Condo,"195 Pine Rd, Nashville",04/26/2020,552837,20200426-2313392,Y,John Smith,"898 Hill St, Nashville, TN",0.77,SUBURBAN,1,4,2020
+284,93-59-1-142.00,Duplex,"540 Pine Rd, Nashville",01/28/2018,229628,20180128-9408656,N,Ravi Kumar,"407 River Rd, Nashville, TN",0.48,SUBURBAN,1,4,1992
+285,94-40-1-983.00,Townhouse,"631 Maple Dr, Nashville",02/21/2010,271050,20100221-5902074,N,John Smith,"515 Lake View, Nashville, TN",0.45,URBAN,2,1,1997
+286,77-88-4-149.00,Single Family,"622 Main St, Nashville",04/26/2011,259650,20110426-7680270,Y,John Smith,"600 River Rd, Nashville, TN",1.39,SUBURBAN,2,1,2011
+287,72-14-8-115.00,Single Family,"551 Oak Ave, Nashville",03/24/2016,290182,20160324-7930935,Y,Mary Lee,"269 Lake View, Nashville, TN",0.25,URBAN,4,1,2012
+288,61-87-6-642.00,Townhouse,"623 Main St, Nashville",08/01/2023,484648,20230801-3096655,Y,Anita Rao,"500 Lake View, Nashville, TN",1.48,SUBURBAN,5,4,2001
+289,75-83-4-737.00,Single Family,"666 Pine Rd, Nashville",04/23/2010,447889,20100423-1438064,N,John Smith,"315 Hill St, Nashville, TN",0.51,URBAN,1,4,1995
+290,63-76-2-142.00,Duplex,"780 Maple Dr, Nashville",07/24/2022,98093,20220724-3206776,N,John Smith,"485 Lake View, Nashville, TN",0.81,SUBURBAN,4,2,2010
+291,69-88-3-412.00,Single Family,"792 Oak Ave, Nashville",05/04/2020,300509,20200504-1729361,N,John Smith,"435 Lake View, Nashville, TN",1.23,SUBURBAN,2,2,1989
+292,95-28-7-729.00,Condo,"781 Main St, Nashville",09/18/2021,314764,20210918-8558161,Y,Anita Rao,"523 Lake View, Nashville, TN",0.64,SUBURBAN,1,3,2020
+293,62-91-9-222.00,Condo,"601 Pine Rd, Nashville",08/02/2015,646626,20150802-7694727,N,Ravi Kumar,"364 Lake View, Nashville, TN",1.18,SUBURBAN,5,3,2000
+294,75-87-8-369.00,Single Family,"775 Pine Rd, Nashville",01/05/2010,215844,20100105-5581921,N,John Smith,"676 River Rd, Nashville, TN",0.09,SUBURBAN,3,1,1990
+295,79-41-9-821.00,Duplex,"824 Maple Dr, Nashville",01/30/2022,523579,20220130-9020181,N,Mary Lee,"854 Lake View, Nashville, TN",0.21,SUBURBAN,4,2,2006
+296,66-16-2-375.00,Townhouse,"594 Main St, Nashville",06/12/2010,595325,20100612-1340658,N,Anita Rao,"594 Hill St, Nashville, TN",0.95,URBAN,2,1,1980
+297,62-33-3-976.00,Duplex,"748 Main St, Nashville",01/03/2019,173271,20190103-2045082,N,Anita Rao,"871 River Rd, Nashville, TN",1.12,SUBURBAN,5,1,2020
+298,60-59-6-369.00,Single Family,"576 Main St, Nashville",03/27/2017,501729,20170327-7732986,N,Anita Rao,"382 River Rd, Nashville, TN",0.46,SUBURBAN,4,3,2006
+299,84-76-3-600.00,Duplex,"983 Oak Ave, Nashville",10/27/2022,135057,20221027-9564794,Y,John Smith,"882 River Rd, Nashville, TN",1.28,URBAN,2,1,2018
+300,78-57-1-196.00,Townhouse,"627 Main St, Nashville",08/04/2015,358065,20150804-8128299,N,Ravi Kumar,"606 Hill St, Nashville, TN",0.93,SUBURBAN,1,2,1986
+301,73-17-7-939.00,Duplex,"272 Main St, Nashville",06/24/2018,609499,20180624-9868224,Y,Anita Rao,"820 River Rd, Nashville, TN",0.6,SUBURBAN,3,2,1997
+302,90-52-4-798.00,Single Family,"224 Main St, Nashville",12/01/2012,122118,20121201-8513085,Y,John Smith,"485 Hill St, Nashville, TN",1.08,SUBURBAN,1,3,1997
+303,57-48-3-407.00,Duplex,"364 Pine Rd, Nashville",10/24/2013,409321,20131024-2866145,N,Anita Rao,"909 River Rd, Nashville, TN",0.71,SUBURBAN,2,2,1984
+304,93-69-1-731.00,Condo,"750 Pine Rd, Nashville",05/07/2012,85019,20120507-3129755,N,Anita Rao,"650 River Rd, Nashville, TN",0.7,SUBURBAN,4,3,2003
+305,88-49-8-245.00,Condo,"177 Maple Dr, Nashville",09/24/2022,344339,20220924-1139473,N,Anita Rao,"235 Hill St, Nashville, TN",1.25,URBAN,2,1,2009
+306,61-47-2-906.00,Single Family,"983 Main St, Nashville",06/08/2022,601071,20220608-1322514,N,John Smith,"343 Lake View, Nashville, TN",0.5,URBAN,5,3,2008
+307,71-94-3-384.00,Single Family,"399 Pine Rd, Nashville",06/14/2020,436250,20200614-7574716,Y,Ravi Kumar,"850 Lake View, Nashville, TN",0.57,URBAN,2,1,2003
+308,86-47-1-122.00,Condo,"143 Main St, Nashville",01/12/2016,229548,20160112-9396048,N,Anita Rao,"851 River Rd, Nashville, TN",1.15,URBAN,3,3,2004
+309,79-82-7-577.00,Duplex,"115 Oak Ave, Nashville",01/06/2010,497868,20100106-4501286,Y,Mary Lee,"153 River Rd, Nashville, TN",1.17,URBAN,3,2,2000
+310,90-87-9-950.00,Single Family,"562 Maple Dr, Nashville",06/16/2020,635802,20200616-8976817,N,Anita Rao,"327 River Rd, Nashville, TN",0.15,URBAN,4,2,2018
+311,91-21-1-895.00,Townhouse,"793 Main St, Nashville",06/01/2021,101053,20210601-4393686,N,Mary Lee,"937 Hill St, Nashville, TN",0.06,URBAN,1,1,2006
+312,99-76-6-187.00,Single Family,"632 Pine Rd, Nashville",05/28/2012,190076,20120528-6341375,Y,Anita Rao,"908 Hill St, Nashville, TN",0.41,URBAN,2,3,1980
+313,74-67-0-663.00,Single Family,"839 Maple Dr, Nashville",03/29/2017,94480,20170329-6999673,N,John Smith,"450 Hill St, Nashville, TN",0.2,URBAN,2,1,1993
+314,76-47-4-322.00,Single Family,"759 Oak Ave, Nashville",04/12/2020,226973,20200412-7695345,N,Anita Rao,"297 River Rd, Nashville, TN",1.38,SUBURBAN,5,3,2002
+315,57-99-0-268.00,Condo,"145 Oak Ave, Nashville",10/01/2019,328700,20191001-1078583,N,John Smith,"227 River Rd, Nashville, TN",0.15,URBAN,2,3,1984
+316,68-87-0-260.00,Condo,"610 Main St, Nashville",01/16/2022,497749,20220116-1332735,Y,Ravi Kumar,"985 River Rd, Nashville, TN",0.16,URBAN,1,1,1995
+317,99-65-2-505.00,Condo,"586 Maple Dr, Nashville",02/06/2011,647311,20110206-7260284,Y,Anita Rao,"460 River Rd, Nashville, TN",0.69,SUBURBAN,4,1,2020
+318,95-67-7-292.00,Townhouse,"540 Pine Rd, Nashville",12/20/2019,459389,20191220-3526178,Y,Ravi Kumar,"662 River Rd, Nashville, TN",0.26,SUBURBAN,1,2,2008
+319,67-62-0-350.00,Single Family,"648 Maple Dr, Nashville",07/22/2013,456114,20130722-8454529,N,Anita Rao,"877 Hill St, Nashville, TN",0.27,SUBURBAN,4,3,1989
+320,71-56-5-340.00,Single Family,"823 Oak Ave, Nashville",07/04/2018,516833,20180704-6644976,N,Ravi Kumar,"419 Lake View, Nashville, TN",1.32,SUBURBAN,4,2,2003
+321,71-29-1-274.00,Single Family,"682 Maple Dr, Nashville",04/25/2014,481079,20140425-4210058,Y,Mary Lee,"350 Lake View, Nashville, TN",0.34,URBAN,4,1,2009
+322,70-37-3-856.00,Condo,"231 Maple Dr, Nashville",10/01/2020,178049,20201001-9010457,N,Anita Rao,"100 River Rd, Nashville, TN",0.37,URBAN,2,1,2005
+323,77-79-3-833.00,Single Family,"627 Maple Dr, Nashville",01/29/2018,372223,20180129-7555775,Y,Mary Lee,"616 Lake View, Nashville, TN",0.57,SUBURBAN,4,4,1994
+324,95-77-1-322.00,Townhouse,"188 Maple Dr, Nashville",05/29/2013,360491,20130529-3326542,N,Mary Lee,"332 Lake View, Nashville, TN",0.15,SUBURBAN,1,3,1996
+325,92-23-0-985.00,Townhouse,"289 Pine Rd, Nashville",12/02/2015,585148,20151202-6296380,Y,Anita Rao,"381 River Rd, Nashville, TN",1.3,SUBURBAN,5,3,2014
+326,76-62-8-739.00,Single Family,"637 Maple Dr, Nashville",06/15/2011,119782,20110615-9581365,N,Ravi Kumar,"596 Lake View, Nashville, TN",0.71,SUBURBAN,3,1,1986
+327,61-79-4-821.00,Townhouse,"440 Main St, Nashville",02/19/2021,222031,20210219-5379922,Y,John Smith,"913 Lake View, Nashville, TN",0.46,SUBURBAN,5,1,1991
+328,86-38-3-670.00,Townhouse,"319 Main St, Nashville",12/05/2019,506804,20191205-8642935,N,Anita Rao,"464 River Rd, Nashville, TN",0.7,SUBURBAN,4,3,2004
+329,70-36-7-728.00,Townhouse,"999 Oak Ave, Nashville",07/14/2021,244929,20210714-2001782,N,Mary Lee,"637 Hill St, Nashville, TN",1.46,SUBURBAN,4,2,1986
+330,82-89-7-653.00,Single Family,"225 Main St, Nashville",11/10/2020,602215,20201110-4035532,N,Ravi Kumar,"365 Hill St, Nashville, TN",0.21,URBAN,5,4,2003
+331,99-50-3-931.00,Duplex,"271 Main St, Nashville",11/01/2020,366472,20201101-2724505,Y,Ravi Kumar,"850 River Rd, Nashville, TN",0.36,URBAN,4,2,2015
+332,86-28-7-419.00,Single Family,"441 Maple Dr, Nashville",09/19/2017,412682,20170919-6706705,N,John Smith,"311 Hill St, Nashville, TN",0.53,URBAN,3,1,2001
+333,78-48-7-967.00,Single Family,"744 Maple Dr, Nashville",08/26/2020,369834,20200826-4179022,N,Mary Lee,"453 River Rd, Nashville, TN",1.06,URBAN,2,3,1986
+334,71-90-8-626.00,Single Family,"664 Main St, Nashville",11/23/2018,414139,20181123-6683942,N,Mary Lee,"333 Hill St, Nashville, TN",0.78,SUBURBAN,1,1,1993
+335,53-94-5-631.00,Duplex,"403 Oak Ave, Nashville",07/19/2022,96302,20220719-7131000,N,Anita Rao,"905 River Rd, Nashville, TN",0.94,URBAN,2,4,1982
+336,59-16-8-114.00,Duplex,"111 Pine Rd, Nashville",01/19/2010,526804,20100119-8556973,N,John Smith,"753 River Rd, Nashville, TN",1.45,SUBURBAN,4,3,1997
+337,93-27-0-931.00,Townhouse,"180 Pine Rd, Nashville",11/25/2013,356695,20131125-2890727,N,Ravi Kumar,"557 Hill St, Nashville, TN",0.11,SUBURBAN,1,4,1987
+338,53-84-0-242.00,Townhouse,"149 Pine Rd, Nashville",10/19/2011,136628,20111019-3242774,Y,Ravi Kumar,"495 River Rd, Nashville, TN",0.5,URBAN,5,3,1993
+339,75-60-8-383.00,Townhouse,"651 Maple Dr, Nashville",01/18/2020,447266,20200118-2230858,Y,Mary Lee,"573 River Rd, Nashville, TN",1.11,URBAN,5,3,1990
+340,54-48-1-211.00,Single Family,"861 Main St, Nashville",12/14/2017,221041,20171214-3065830,Y,Anita Rao,"777 Hill St, Nashville, TN",1.1,SUBURBAN,5,2,2017
+341,71-65-0-330.00,Duplex,"928 Pine Rd, Nashville",04/29/2017,608532,20170429-4209423,N,Mary Lee,"738 Lake View, Nashville, TN",1.24,SUBURBAN,5,3,2000
+342,53-79-7-639.00,Condo,"676 Oak Ave, Nashville",07/20/2010,414005,20100720-6402771,Y,John Smith,"447 Lake View, Nashville, TN",0.56,SUBURBAN,4,4,1992
+343,72-16-6-662.00,Single Family,"966 Oak Ave, Nashville",04/28/2022,251415,20220428-2755403,N,Anita Rao,"932 Lake View, Nashville, TN",1.27,SUBURBAN,5,2,2007
+344,98-49-6-511.00,Single Family,"912 Oak Ave, Nashville",12/08/2014,149994,20141208-7680506,Y,Ravi Kumar,"169 Hill St, Nashville, TN",0.85,URBAN,5,2,1988
+345,73-63-5-920.00,Condo,"103 Main St, Nashville",11/16/2020,530795,20201116-2677101,Y,John Smith,"518 River Rd, Nashville, TN",0.37,SUBURBAN,5,4,2018
+346,52-39-3-901.00,Condo,"625 Pine Rd, Nashville",04/09/2011,607566,20110409-6457873,Y,Mary Lee,"524 Lake View, Nashville, TN",0.34,SUBURBAN,3,4,2007
+347,77-39-4-803.00,Townhouse,"222 Pine Rd, Nashville",05/04/2013,413416,20130504-5098891,Y,Mary Lee,"780 Hill St, Nashville, TN",1.49,SUBURBAN,5,4,2003
+348,89-69-2-221.00,Single Family,"451 Oak Ave, Nashville",01/18/2013,244272,20130118-5133972,N,John Smith,"968 Lake View, Nashville, TN",1.31,SUBURBAN,3,1,2009
+349,81-87-5-411.00,Townhouse,"879 Maple Dr, Nashville",03/15/2012,610266,20120315-8959398,Y,Mary Lee,"893 River Rd, Nashville, TN",1.2,URBAN,5,2,1989
+350,52-50-3-751.00,Duplex,"127 Pine Rd, Nashville",12/21/2017,396924,20171221-9229271,Y,Ravi Kumar,"674 Hill St, Nashville, TN",0.32,URBAN,3,2,2002
+351,85-20-8-615.00,Condo,"278 Oak Ave, Nashville",01/13/2018,336596,20180113-2394414,N,Anita Rao,"692 River Rd, Nashville, TN",0.3,SUBURBAN,4,3,1984
+352,53-29-8-272.00,Townhouse,"471 Maple Dr, Nashville",12/06/2012,469526,20121206-6801903,Y,Ravi Kumar,"673 River Rd, Nashville, TN",0.21,SUBURBAN,4,3,2003
+353,86-60-2-991.00,Condo,"786 Maple Dr, Nashville",02/13/2022,239708,20220213-4798999,Y,John Smith,"711 River Rd, Nashville, TN",1.04,SUBURBAN,3,4,2001
+354,98-54-4-316.00,Townhouse,"874 Maple Dr, Nashville",03/05/2014,91875,20140305-6340748,N,John Smith,"831 River Rd, Nashville, TN",0.83,SUBURBAN,3,4,2008
+355,97-18-9-405.00,Duplex,"677 Oak Ave, Nashville",10/27/2012,396844,20121027-3065762,Y,Ravi Kumar,"347 River Rd, Nashville, TN",0.2,URBAN,3,2,1989
+356,90-43-6-422.00,Single Family,"318 Pine Rd, Nashville",09/15/2016,601276,20160915-1314843,N,Mary Lee,"568 River Rd, Nashville, TN",0.82,URBAN,5,4,2020
+357,70-20-0-512.00,Single Family,"851 Main St, Nashville",12/31/2014,119293,20141231-1784848,Y,Mary Lee,"934 Hill St, Nashville, TN",0.29,SUBURBAN,2,2,2021
+358,65-83-2-855.00,Duplex,"604 Pine Rd, Nashville",09/16/2021,285697,20210916-8065246,Y,Anita Rao,"827 Lake View, Nashville, TN",1.22,SUBURBAN,1,2,1981
+359,76-53-4-406.00,Condo,"174 Maple Dr, Nashville",07/20/2012,644429,20120720-6212887,N,Ravi Kumar,"724 Hill St, Nashville, TN",0.33,URBAN,2,2,1987
+360,71-78-1-210.00,Townhouse,"500 Oak Ave, Nashville",07/24/2019,569402,20190724-8098850,Y,Mary Lee,"630 Hill St, Nashville, TN",0.3,SUBURBAN,2,4,2018
+361,88-59-0-467.00,Duplex,"310 Oak Ave, Nashville",04/24/2019,185644,20190424-5242137,N,Ravi Kumar,"895 River Rd, Nashville, TN",0.47,URBAN,2,3,2016
+362,66-64-8-954.00,Duplex,"212 Pine Rd, Nashville",10/21/2019,640213,20191021-2285495,N,Anita Rao,"463 Hill St, Nashville, TN",0.67,SUBURBAN,4,1,2009
+363,57-12-9-320.00,Condo,"254 Main St, Nashville",02/22/2023,474173,20230222-9197361,Y,Ravi Kumar,"771 River Rd, Nashville, TN",1.13,SUBURBAN,4,3,2000
+364,93-89-5-729.00,Duplex,"440 Pine Rd, Nashville",06/22/2012,474424,20120622-1095328,N,Mary Lee,"270 Hill St, Nashville, TN",0.38,SUBURBAN,3,4,2016
+365,87-75-3-116.00,Condo,"971 Maple Dr, Nashville",07/26/2018,80553,20180726-6566158,N,Ravi Kumar,"302 River Rd, Nashville, TN",0.63,URBAN,2,2,2000
+366,82-79-5-272.00,Duplex,"678 Maple Dr, Nashville",04/14/2014,304721,20140414-2486557,Y,John Smith,"310 Lake View, Nashville, TN",1.21,SUBURBAN,4,2,1996
+367,86-12-3-210.00,Single Family,"585 Main St, Nashville",12/07/2020,644248,20201207-5541667,N,Anita Rao,"799 River Rd, Nashville, TN",0.83,SUBURBAN,4,3,1994
+368,51-70-8-311.00,Single Family,"718 Maple Dr, Nashville",02/24/2018,470260,20180224-3425750,N,Anita Rao,"751 Hill St, Nashville, TN",0.39,URBAN,5,2,1981
+369,84-89-1-110.00,Condo,"337 Pine Rd, Nashville",03/04/2012,281464,20120304-2240581,Y,John Smith,"768 River Rd, Nashville, TN",0.34,URBAN,3,2,2020
+370,65-49-5-667.00,Single Family,"391 Oak Ave, Nashville",06/11/2016,432587,20160611-7373129,N,John Smith,"917 Hill St, Nashville, TN",0.56,SUBURBAN,4,4,1982
+371,87-66-9-703.00,Townhouse,"353 Maple Dr, Nashville",11/22/2013,177402,20131122-6750634,Y,Mary Lee,"387 River Rd, Nashville, TN",1.01,URBAN,5,4,2012
+372,53-84-1-891.00,Townhouse,"697 Pine Rd, Nashville",10/29/2011,443892,20111029-9263096,Y,Mary Lee,"330 River Rd, Nashville, TN",1.03,URBAN,1,1,1999
+373,78-83-3-550.00,Townhouse,"381 Pine Rd, Nashville",01/16/2017,136278,20170116-4022031,Y,Anita Rao,"129 River Rd, Nashville, TN",0.66,URBAN,4,1,2003
+374,96-76-2-110.00,Condo,"239 Pine Rd, Nashville",05/02/2015,584691,20150502-2377119,Y,Mary Lee,"538 Hill St, Nashville, TN",0.88,SUBURBAN,2,4,1999
+375,66-18-2-262.00,Duplex,"478 Oak Ave, Nashville",01/13/2021,240008,20210113-5511016,Y,John Smith,"508 River Rd, Nashville, TN",0.94,URBAN,5,3,1985
+376,54-96-4-267.00,Condo,"780 Oak Ave, Nashville",04/26/2019,605553,20190426-4307015,Y,John Smith,"830 Lake View, Nashville, TN",0.25,URBAN,3,4,2004
+377,84-82-3-986.00,Townhouse,"427 Oak Ave, Nashville",03/26/2014,209987,20140326-2056577,Y,Mary Lee,"951 Hill St, Nashville, TN",0.96,URBAN,3,1,1997
+378,68-34-2-361.00,Duplex,"303 Oak Ave, Nashville",02/10/2017,500424,20170210-7923555,Y,John Smith,"123 River Rd, Nashville, TN",0.9,SUBURBAN,1,1,1995
+379,85-23-0-397.00,Single Family,"683 Pine Rd, Nashville",01/28/2015,481486,20150128-9840523,N,Anita Rao,"701 Hill St, Nashville, TN",1.33,SUBURBAN,5,4,1982
+380,74-87-6-178.00,Duplex,"360 Maple Dr, Nashville",07/11/2021,274521,20210711-5369637,Y,Ravi Kumar,"874 River Rd, Nashville, TN",0.43,SUBURBAN,1,2,2014
+381,53-33-2-384.00,Duplex,"742 Main St, Nashville",02/01/2022,340608,20220201-4260187,N,Anita Rao,"903 River Rd, Nashville, TN",0.3,URBAN,2,1,2012
+382,71-43-3-705.00,Duplex,"496 Oak Ave, Nashville",05/04/2013,533312,20130504-4136198,Y,Mary Lee,"647 Lake View, Nashville, TN",0.76,SUBURBAN,1,1,2008
+383,78-77-5-435.00,Condo,"461 Oak Ave, Nashville",08/22/2013,256310,20130822-9451651,Y,Ravi Kumar,"143 Lake View, Nashville, TN",0.77,URBAN,5,4,2017
+384,52-67-2-466.00,Duplex,"767 Pine Rd, Nashville",10/13/2021,350247,20211013-6060676,Y,Mary Lee,"527 River Rd, Nashville, TN",0.64,SUBURBAN,2,2,1991
+385,66-57-4-447.00,Townhouse,"592 Main St, Nashville",09/17/2016,195003,20160917-7214715,Y,John Smith,"829 Hill St, Nashville, TN",0.74,URBAN,5,2,2015
+386,71-78-5-127.00,Single Family,"244 Main St, Nashville",01/04/2020,463220,20200104-2747465,Y,Ravi Kumar,"204 River Rd, Nashville, TN",1.36,SUBURBAN,3,2,1996
+387,63-10-0-792.00,Townhouse,"860 Oak Ave, Nashville",02/10/2014,556788,20140210-1076733,Y,Anita Rao,"359 Hill St, Nashville, TN",0.78,URBAN,1,3,2005
+388,78-32-4-647.00,Townhouse,"676 Main St, Nashville",01/11/2018,388659,20180111-3875652,N,Anita Rao,"761 Lake View, Nashville, TN",0.84,SUBURBAN,1,2,2010
+389,68-40-5-301.00,Condo,"137 Maple Dr, Nashville",06/21/2013,246989,20130621-9350152,Y,Ravi Kumar,"494 Hill St, Nashville, TN",1.15,URBAN,3,3,1982
+390,76-43-2-174.00,Townhouse,"261 Oak Ave, Nashville",01/03/2013,361801,20130103-8997278,N,Mary Lee,"613 Lake View, Nashville, TN",1.05,URBAN,5,4,2004
+391,54-96-0-269.00,Townhouse,"318 Maple Dr, Nashville",12/03/2011,418105,20111203-7886933,Y,Ravi Kumar,"369 River Rd, Nashville, TN",1.08,URBAN,3,3,2015
+392,75-24-8-156.00,Condo,"709 Maple Dr, Nashville",03/19/2019,547313,20190319-6085659,Y,Anita Rao,"263 Hill St, Nashville, TN",0.48,URBAN,5,3,2013
+393,93-27-2-630.00,Condo,"740 Pine Rd, Nashville",09/10/2020,613122,20200910-1373795,N,Anita Rao,"377 River Rd, Nashville, TN",0.69,URBAN,4,3,2010
+394,99-90-7-463.00,Duplex,"456 Maple Dr, Nashville",02/22/2023,224252,20230222-4936851,Y,Anita Rao,"984 Hill St, Nashville, TN",1.04,URBAN,4,3,2012
+395,70-10-4-235.00,Single Family,"426 Oak Ave, Nashville",03/28/2019,580624,20190328-1826075,Y,Mary Lee,"254 Lake View, Nashville, TN",1.06,SUBURBAN,4,1,2014
+396,73-23-6-988.00,Condo,"400 Main St, Nashville",05/11/2012,563294,20120511-4823697,Y,John Smith,"713 Hill St, Nashville, TN",0.95,SUBURBAN,3,1,1995
+397,71-48-1-147.00,Single Family,"265 Maple Dr, Nashville",06/20/2021,470223,20210620-4399036,Y,Ravi Kumar,"165 Hill St, Nashville, TN",0.71,URBAN,1,1,2014
+398,83-12-9-257.00,Duplex,"131 Oak Ave, Nashville",02/19/2018,254607,20180219-9670810,N,Anita Rao,"150 River Rd, Nashville, TN",0.7,SUBURBAN,3,4,2010
+399,75-83-9-426.00,Condo,"272 Oak Ave, Nashville",08/27/2021,631940,20210827-4600760,N,Mary Lee,"263 River Rd, Nashville, TN",1.4,SUBURBAN,3,2,1982
+400,68-56-9-960.00,Townhouse,"150 Maple Dr, Nashville",02/04/2017,123896,20170204-7864189,Y,Ravi Kumar,"587 River Rd, Nashville, TN",0.88,URBAN,5,1,1984
+401,84-34-4-965.00,Single Family,"686 Pine Rd, Nashville",01/25/2011,349698,20110125-9406647,N,John Smith,"768 Lake View, Nashville, TN",1.06,URBAN,3,1,2019
+402,63-52-8-190.00,Duplex,"979 Main St, Nashville",08/24/2016,464728,20160824-5275786,N,Anita Rao,"870 River Rd, Nashville, TN",0.68,SUBURBAN,3,4,1997
+403,78-71-0-254.00,Townhouse,"764 Oak Ave, Nashville",10/02/2015,521463,20151002-3564552,N,Anita Rao,"230 Lake View, Nashville, TN",0.96,URBAN,2,4,1989
+404,76-35-4-224.00,Single Family,"590 Oak Ave, Nashville",02/04/2018,310262,20180204-9260393,N,Anita Rao,"966 Hill St, Nashville, TN",1.05,URBAN,5,1,2008
+405,65-49-2-662.00,Single Family,"810 Maple Dr, Nashville",11/17/2013,631608,20131117-9320855,Y,Ravi Kumar,"987 River Rd, Nashville, TN",0.83,URBAN,5,3,1981
+406,88-78-1-165.00,Single Family,"453 Maple Dr, Nashville",05/01/2021,332714,20210501-8367219,Y,John Smith,"659 River Rd, Nashville, TN",0.3,SUBURBAN,3,4,2002
+407,68-15-3-188.00,Duplex,"701 Main St, Nashville",12/16/2017,504355,20171216-3867520,N,Mary Lee,"814 River Rd, Nashville, TN",0.18,SUBURBAN,5,1,1987
+408,56-64-0-130.00,Duplex,"342 Pine Rd, Nashville",07/17/2017,335235,20170717-5967679,N,Ravi Kumar,"277 River Rd, Nashville, TN",0.89,URBAN,1,3,2002
+409,59-42-4-536.00,Duplex,"975 Main St, Nashville",08/15/2019,255138,20190815-1532140,N,Ravi Kumar,"156 Lake View, Nashville, TN",1.17,SUBURBAN,3,2,1988
+410,96-88-8-840.00,Duplex,"655 Main St, Nashville",05/08/2015,263933,20150508-3854938,N,Mary Lee,"612 River Rd, Nashville, TN",0.9,URBAN,2,1,1992
+411,59-39-7-487.00,Condo,"536 Maple Dr, Nashville",03/09/2020,240811,20200309-2001937,Y,Anita Rao,"296 River Rd, Nashville, TN",1.18,SUBURBAN,2,3,1986
+412,51-33-8-599.00,Duplex,"332 Maple Dr, Nashville",07/19/2021,223717,20210719-7398488,Y,Anita Rao,"967 River Rd, Nashville, TN",0.4,SUBURBAN,1,2,1994
+413,66-19-5-371.00,Townhouse,"911 Oak Ave, Nashville",02/07/2018,208465,20180207-9377013,N,Anita Rao,"556 Lake View, Nashville, TN",1.16,SUBURBAN,5,3,2003
+414,59-34-6-525.00,Townhouse,"108 Oak Ave, Nashville",03/22/2018,328728,20180322-4594106,N,John Smith,"498 Lake View, Nashville, TN",0.27,URBAN,4,3,1991
+415,62-31-6-651.00,Single Family,"843 Main St, Nashville",01/23/2012,278516,20120123-2365195,Y,John Smith,"406 Lake View, Nashville, TN",0.17,URBAN,2,4,2010
+416,92-65-2-183.00,Single Family,"976 Pine Rd, Nashville",10/04/2017,630618,20171004-8341155,N,Anita Rao,"162 Hill St, Nashville, TN",0.85,SUBURBAN,4,4,2013
+417,62-17-9-560.00,Single Family,"919 Pine Rd, Nashville",01/21/2023,373081,20230121-2594164,Y,Mary Lee,"913 River Rd, Nashville, TN",1.32,SUBURBAN,5,3,1998
+418,80-62-4-734.00,Townhouse,"944 Maple Dr, Nashville",11/12/2017,205942,20171112-1288409,Y,Mary Lee,"237 Lake View, Nashville, TN",0.62,SUBURBAN,5,1,2004
+419,51-76-1-775.00,Townhouse,"340 Main St, Nashville",12/20/2013,645953,20131220-7437472,N,Mary Lee,"943 Lake View, Nashville, TN",1.12,SUBURBAN,5,1,1986
+420,77-11-8-174.00,Townhouse,"992 Main St, Nashville",08/30/2015,279408,20150830-1479225,N,Ravi Kumar,"825 River Rd, Nashville, TN",0.53,SUBURBAN,4,3,1981
+421,54-33-2-731.00,Condo,"858 Oak Ave, Nashville",04/01/2015,547661,20150401-7426689,Y,Ravi Kumar,"299 River Rd, Nashville, TN",0.29,URBAN,1,3,2016
+422,85-55-4-425.00,Duplex,"804 Oak Ave, Nashville",01/02/2013,292559,20130102-2181207,N,John Smith,"233 River Rd, Nashville, TN",0.08,SUBURBAN,1,4,2009
+423,83-81-0-889.00,Single Family,"497 Maple Dr, Nashville",12/19/2011,532251,20111219-1758513,N,Anita Rao,"699 River Rd, Nashville, TN",1.09,URBAN,2,4,2005
+424,81-30-8-250.00,Condo,"572 Main St, Nashville",10/29/2013,259977,20131029-6809529,N,Mary Lee,"588 River Rd, Nashville, TN",0.63,SUBURBAN,5,4,2001
+425,92-67-1-531.00,Duplex,"579 Pine Rd, Nashville",01/20/2017,136084,20170120-7956799,N,Ravi Kumar,"399 River Rd, Nashville, TN",0.28,URBAN,2,3,1982
+426,52-34-6-284.00,Single Family,"336 Oak Ave, Nashville",05/06/2013,469398,20130506-1708278,N,Anita Rao,"909 River Rd, Nashville, TN",0.93,SUBURBAN,3,1,1992
+427,84-29-2-791.00,Condo,"625 Maple Dr, Nashville",02/01/2022,591973,20220201-9557055,N,Mary Lee,"567 Hill St, Nashville, TN",0.47,SUBURBAN,5,3,2019
+428,58-17-3-563.00,Duplex,"785 Maple Dr, Nashville",10/27/2019,183295,20191027-5752623,N,Anita Rao,"570 Hill St, Nashville, TN",0.48,URBAN,3,2,1982
+429,79-30-1-495.00,Condo,"491 Main St, Nashville",05/25/2013,515875,20130525-6636598,N,Ravi Kumar,"999 Hill St, Nashville, TN",1.17,URBAN,4,4,2019
+430,59-71-1-464.00,Condo,"532 Maple Dr, Nashville",01/11/2022,306473,20220111-2660541,N,Anita Rao,"216 Hill St, Nashville, TN",1.26,SUBURBAN,3,4,2021
+431,57-90-9-830.00,Duplex,"881 Main St, Nashville",05/17/2010,115304,20100517-5188806,N,Ravi Kumar,"765 River Rd, Nashville, TN",0.06,SUBURBAN,2,3,2007
+432,89-34-5-630.00,Condo,"869 Oak Ave, Nashville",03/23/2014,527955,20140323-7988328,Y,Anita Rao,"112 Hill St, Nashville, TN",0.47,URBAN,4,2,2013
+433,85-98-3-790.00,Condo,"556 Main St, Nashville",10/11/2011,538816,20111011-4631605,Y,Anita Rao,"428 Lake View, Nashville, TN",0.15,SUBURBAN,3,4,2003
+434,91-37-4-965.00,Townhouse,"743 Main St, Nashville",09/25/2018,494077,20180925-4540406,Y,Mary Lee,"830 Hill St, Nashville, TN",0.61,URBAN,5,1,2017
+435,69-94-9-834.00,Townhouse,"922 Main St, Nashville",11/09/2010,539253,20101109-3248082,N,John Smith,"724 Lake View, Nashville, TN",1.03,SUBURBAN,4,1,1983
+436,73-63-4-247.00,Townhouse,"814 Main St, Nashville",09/24/2014,83010,20140924-4550897,N,Mary Lee,"418 Lake View, Nashville, TN",0.54,URBAN,4,3,2015
+437,94-81-0-802.00,Duplex,"134 Oak Ave, Nashville",03/17/2021,278708,20210317-3325914,N,Anita Rao,"979 River Rd, Nashville, TN",0.35,SUBURBAN,2,2,2010
+438,97-48-2-534.00,Duplex,"416 Pine Rd, Nashville",05/08/2021,383888,20210508-7109653,N,Mary Lee,"110 Lake View, Nashville, TN",0.65,SUBURBAN,2,4,1995
+439,74-83-6-829.00,Townhouse,"213 Oak Ave, Nashville",10/24/2012,574690,20121024-3984514,Y,John Smith,"126 Lake View, Nashville, TN",1.08,URBAN,5,4,1983
+440,82-40-2-532.00,Townhouse,"633 Main St, Nashville",08/18/2023,124413,20230818-9996883,Y,Ravi Kumar,"746 Hill St, Nashville, TN",0.11,SUBURBAN,4,2,2008
+441,97-85-5-715.00,Single Family,"938 Pine Rd, Nashville",10/24/2017,412450,20171024-6539497,N,Ravi Kumar,"529 Hill St, Nashville, TN",0.8,SUBURBAN,2,3,1988
+442,68-12-6-289.00,Condo,"964 Pine Rd, Nashville",12/25/2020,340575,20201225-6228578,N,Ravi Kumar,"280 River Rd, Nashville, TN",0.26,SUBURBAN,4,4,2013
+443,68-72-8-692.00,Duplex,"886 Oak Ave, Nashville",01/05/2017,401866,20170105-7880693,Y,Ravi Kumar,"864 River Rd, Nashville, TN",0.15,SUBURBAN,2,3,2016
+444,60-81-4-108.00,Single Family,"858 Oak Ave, Nashville",06/26/2017,118822,20170626-7513261,N,Ravi Kumar,"194 Hill St, Nashville, TN",1.35,SUBURBAN,4,3,1981
+445,61-38-1-593.00,Single Family,"954 Oak Ave, Nashville",04/30/2012,366911,20120430-8379183,N,Anita Rao,"669 Lake View, Nashville, TN",0.39,SUBURBAN,4,4,1995
+446,94-65-9-824.00,Condo,"145 Maple Dr, Nashville",01/13/2018,249222,20180113-7746054,Y,Anita Rao,"877 Lake View, Nashville, TN",0.66,SUBURBAN,4,1,2022
+447,83-92-0-759.00,Single Family,"401 Main St, Nashville",07/08/2012,195022,20120708-7923585,N,Anita Rao,"686 Lake View, Nashville, TN",1.0,URBAN,1,4,2020
+448,93-85-6-409.00,Townhouse,"410 Main St, Nashville",06/19/2012,353352,20120619-2897680,Y,Ravi Kumar,"553 Hill St, Nashville, TN",1.35,URBAN,2,3,1991
+449,80-61-8-637.00,Condo,"358 Oak Ave, Nashville",04/03/2015,587756,20150403-7558440,Y,Anita Rao,"505 Hill St, Nashville, TN",0.18,SUBURBAN,3,1,2013
+450,59-98-4-874.00,Duplex,"372 Main St, Nashville",07/07/2018,577884,20180707-7496488,Y,Anita Rao,"259 Lake View, Nashville, TN",0.22,SUBURBAN,5,4,1980
+451,58-50-4-136.00,Townhouse,"644 Pine Rd, Nashville",07/15/2014,265749,20140715-7379479,N,John Smith,"936 Hill St, Nashville, TN",0.6,SUBURBAN,2,1,2016
+452,79-81-4-731.00,Condo,"549 Main St, Nashville",04/11/2010,591356,20100411-3148724,N,Anita Rao,"869 Lake View, Nashville, TN",1.22,URBAN,1,4,2016
+453,88-80-6-142.00,Townhouse,"371 Maple Dr, Nashville",02/27/2014,254459,20140227-1057517,Y,Ravi Kumar,"900 Lake View, Nashville, TN",0.37,SUBURBAN,4,4,2017
+454,87-47-5-996.00,Condo,"332 Pine Rd, Nashville",04/18/2019,208047,20190418-5776400,N,Ravi Kumar,"373 River Rd, Nashville, TN",0.4,SUBURBAN,1,1,1992
+455,50-67-4-193.00,Condo,"933 Pine Rd, Nashville",07/17/2012,497016,20120717-9828800,N,Ravi Kumar,"617 Hill St, Nashville, TN",1.44,URBAN,5,3,2002
+456,94-71-5-748.00,Duplex,"977 Maple Dr, Nashville",11/18/2014,441965,20141118-3213030,N,Anita Rao,"122 Hill St, Nashville, TN",0.85,SUBURBAN,3,2,2007
+457,80-50-7-251.00,Duplex,"181 Oak Ave, Nashville",06/02/2021,561045,20210602-7076571,Y,Mary Lee,"945 Lake View, Nashville, TN",1.34,SUBURBAN,5,1,1991
+458,89-61-3-152.00,Duplex,"849 Maple Dr, Nashville",06/29/2013,589298,20130629-4365027,N,Mary Lee,"809 Hill St, Nashville, TN",1.07,SUBURBAN,5,2,2009
+459,69-38-5-387.00,Condo,"177 Maple Dr, Nashville",10/23/2020,332577,20201023-7259361,N,Anita Rao,"616 River Rd, Nashville, TN",0.86,URBAN,5,1,2006
+460,73-76-1-510.00,Townhouse,"471 Main St, Nashville",08/31/2022,539941,20220831-6719336,Y,Ravi Kumar,"734 Lake View, Nashville, TN",0.69,SUBURBAN,1,2,1984
+461,63-89-4-593.00,Duplex,"307 Main St, Nashville",04/01/2012,599643,20120401-9363976,N,Ravi Kumar,"947 Hill St, Nashville, TN",0.34,SUBURBAN,3,1,1987
+462,57-52-2-776.00,Single Family,"659 Main St, Nashville",08/04/2020,612111,20200804-9217287,N,Ravi Kumar,"137 Lake View, Nashville, TN",0.31,URBAN,3,3,2017
+463,86-13-1-368.00,Duplex,"476 Main St, Nashville",09/02/2018,515941,20180902-9123458,Y,Anita Rao,"375 River Rd, Nashville, TN",1.5,SUBURBAN,3,3,1999
+464,61-24-2-786.00,Duplex,"825 Oak Ave, Nashville",12/23/2018,267548,20181223-5952881,Y,John Smith,"594 Lake View, Nashville, TN",0.69,SUBURBAN,2,2,1996
+465,50-75-2-120.00,Duplex,"482 Maple Dr, Nashville",05/20/2020,151777,20200520-1570074,Y,John Smith,"126 Lake View, Nashville, TN",0.37,SUBURBAN,2,2,2007
+466,82-23-0-284.00,Condo,"770 Maple Dr, Nashville",12/03/2010,159801,20101203-5512896,Y,Mary Lee,"741 Lake View, Nashville, TN",0.95,SUBURBAN,1,2,2009
+467,61-76-6-234.00,Duplex,"345 Maple Dr, Nashville",07/23/2018,524096,20180723-5211693,Y,Mary Lee,"128 Hill St, Nashville, TN",1.38,URBAN,3,4,2016
+468,82-21-6-698.00,Duplex,"778 Pine Rd, Nashville",06/25/2011,602685,20110625-1157408,N,Mary Lee,"924 Lake View, Nashville, TN",1.28,URBAN,5,4,1993
+469,52-58-4-824.00,Single Family,"338 Pine Rd, Nashville",10/12/2013,181192,20131012-2373224,N,John Smith,"821 River Rd, Nashville, TN",0.09,SUBURBAN,2,1,1987
+470,90-50-7-960.00,Townhouse,"769 Pine Rd, Nashville",04/16/2012,245559,20120416-2581223,Y,Mary Lee,"686 River Rd, Nashville, TN",0.56,SUBURBAN,5,1,1997
+471,73-94-0-465.00,Duplex,"168 Maple Dr, Nashville",11/17/2020,105069,20201117-4353958,Y,Ravi Kumar,"849 Lake View, Nashville, TN",1.41,SUBURBAN,1,4,2005
+472,54-78-3-302.00,Condo,"695 Main St, Nashville",09/24/2014,91835,20140924-3584724,Y,Mary Lee,"910 River Rd, Nashville, TN",0.28,SUBURBAN,1,2,2008
+473,51-56-5-315.00,Townhouse,"459 Oak Ave, Nashville",11/02/2018,421420,20181102-6593231,Y,Mary Lee,"600 Hill St, Nashville, TN",1.31,URBAN,5,3,2015
+474,96-14-7-206.00,Townhouse,"426 Main St, Nashville",04/22/2014,209031,20140422-2160006,Y,John Smith,"313 Lake View, Nashville, TN",0.57,SUBURBAN,2,4,2007
+475,66-27-6-383.00,Townhouse,"167 Maple Dr, Nashville",02/01/2010,420168,20100201-1700973,Y,Anita Rao,"249 River Rd, Nashville, TN",0.4,URBAN,1,2,1992
+476,63-10-0-186.00,Single Family,"243 Oak Ave, Nashville",12/02/2014,290337,20141202-3757425,Y,John Smith,"847 River Rd, Nashville, TN",0.17,SUBURBAN,4,3,1996
+477,95-37-8-311.00,Single Family,"985 Maple Dr, Nashville",06/21/2020,632379,20200621-3372861,Y,John Smith,"300 River Rd, Nashville, TN",0.65,URBAN,2,3,1982
+478,77-46-0-209.00,Condo,"872 Maple Dr, Nashville",04/05/2010,485130,20100405-8726836,N,John Smith,"297 Lake View, Nashville, TN",1.29,URBAN,3,3,1981
+479,65-74-7-767.00,Single Family,"641 Maple Dr, Nashville",04/01/2018,413143,20180401-4597728,N,Ravi Kumar,"366 Lake View, Nashville, TN",1.25,URBAN,2,1,2014
+480,68-34-2-431.00,Condo,"357 Pine Rd, Nashville",02/15/2018,455525,20180215-1587285,N,John Smith,"131 River Rd, Nashville, TN",0.37,URBAN,3,2,2016
+481,74-27-3-667.00,Single Family,"828 Pine Rd, Nashville",11/12/2011,311345,20111112-9183732,Y,Anita Rao,"332 Lake View, Nashville, TN",0.19,URBAN,4,2,2005
+482,76-44-7-507.00,Condo,"412 Maple Dr, Nashville",05/10/2022,389420,20220510-8619514,Y,John Smith,"214 Hill St, Nashville, TN",0.54,SUBURBAN,2,1,1988
+483,67-71-1-988.00,Duplex,"525 Oak Ave, Nashville",03/27/2011,356138,20110327-2717867,N,Mary Lee,"646 Lake View, Nashville, TN",1.5,URBAN,1,4,2022
+484,65-38-1-456.00,Townhouse,"814 Oak Ave, Nashville",04/21/2017,173111,20170421-6854357,Y,Mary Lee,"879 Hill St, Nashville, TN",0.25,SUBURBAN,2,2,1994
+485,73-24-8-277.00,Condo,"627 Main St, Nashville",09/04/2020,576096,20200904-1235872,N,Ravi Kumar,"416 Hill St, Nashville, TN",0.13,URBAN,2,3,2018
+486,87-16-9-425.00,Townhouse,"551 Maple Dr, Nashville",06/27/2011,383916,20110627-8056430,Y,John Smith,"561 Hill St, Nashville, TN",1.09,SUBURBAN,3,2,1996
+487,88-33-3-100.00,Townhouse,"921 Main St, Nashville",11/15/2014,398976,20141115-8626224,N,Anita Rao,"145 River Rd, Nashville, TN",1.01,SUBURBAN,4,2,2007
+488,50-42-3-891.00,Condo,"165 Pine Rd, Nashville",08/04/2012,167224,20120804-7669961,Y,John Smith,"135 Hill St, Nashville, TN",0.09,URBAN,5,2,1980
+489,86-77-5-899.00,Duplex,"830 Pine Rd, Nashville",10/07/2012,517695,20121007-4786712,Y,John Smith,"237 Lake View, Nashville, TN",0.22,URBAN,3,1,1985
+490,63-63-1-874.00,Townhouse,"313 Pine Rd, Nashville",06/30/2015,161528,20150630-5959925,Y,John Smith,"833 Hill St, Nashville, TN",0.48,URBAN,4,2,1997
+491,88-64-6-844.00,Duplex,"904 Pine Rd, Nashville",05/03/2013,142774,20130503-3890090,N,Mary Lee,"274 Hill St, Nashville, TN",0.17,SUBURBAN,4,3,2006
+492,70-54-2-395.00,Single Family,"492 Main St, Nashville",03/30/2016,375128,20160330-9679427,N,Anita Rao,"637 River Rd, Nashville, TN",1.11,URBAN,2,4,2009
+493,73-93-2-679.00,Single Family,"892 Main St, Nashville",08/03/2015,522948,20150803-2202136,N,Anita Rao,"911 Lake View, Nashville, TN",1.37,URBAN,3,2,2020
+494,99-17-9-940.00,Condo,"459 Maple Dr, Nashville",02/19/2014,550353,20140219-2528069,Y,John Smith,"357 Lake View, Nashville, TN",0.94,SUBURBAN,5,2,1983
+495,51-67-1-924.00,Townhouse,"342 Pine Rd, Nashville",03/23/2015,324465,20150323-1337421,N,Anita Rao,"257 Lake View, Nashville, TN",0.82,URBAN,2,2,2008
+496,90-52-0-832.00,Single Family,"467 Oak Ave, Nashville",10/13/2013,266810,20131013-3151139,Y,Ravi Kumar,"331 Lake View, Nashville, TN",0.17,SUBURBAN,2,3,2016
+497,69-88-8-845.00,Condo,"991 Maple Dr, Nashville",03/14/2016,177926,20160314-3335344,Y,John Smith,"952 River Rd, Nashville, TN",0.23,SUBURBAN,2,1,2008
+498,70-30-4-132.00,Single Family,"813 Main St, Nashville",05/03/2011,263908,20110503-6077031,N,Ravi Kumar,"794 Lake View, Nashville, TN",1.38,SUBURBAN,2,3,2022
+499,77-44-0-967.00,Condo,"620 Oak Ave, Nashville",12/02/2014,461304,20141202-9196893,N,Ravi Kumar,"985 Lake View, Nashville, TN",0.97,SUBURBAN,4,4,1983
+500,56-75-8-344.00,Townhouse,"843 Pine Rd, Nashville",07/06/2021,613019,20210706-8249374,N,Anita Rao,"748 Hill St, Nashville, TN",1.4,SUBURBAN,5,2,2003
+501,90-47-5-231.00,Townhouse,"382 Maple Dr, Nashville",11/15/2019,114088,20191115-5047064,Y,John Smith,"336 Hill St, Nashville, TN",1.37,URBAN,2,2,1991
+502,79-74-9-258.00,Single Family,"241 Maple Dr, Nashville",10/07/2011,347639,20111007-6731994,Y,Anita Rao,"972 Lake View, Nashville, TN",0.8,SUBURBAN,5,1,2004
+503,67-51-1-869.00,Duplex,"409 Pine Rd, Nashville",08/10/2020,375305,20200810-2463840,Y,Mary Lee,"413 Hill St, Nashville, TN",1.42,URBAN,2,2,2014
+504,85-37-2-434.00,Condo,"488 Pine Rd, Nashville",05/17/2011,355017,20110517-8847304,N,John Smith,"660 Lake View, Nashville, TN",1.13,URBAN,5,4,1982
+505,72-11-5-826.00,Condo,"313 Maple Dr, Nashville",05/13/2011,434123,20110513-1126752,Y,Ravi Kumar,"809 River Rd, Nashville, TN",1.45,URBAN,5,4,1992
+506,74-95-6-153.00,Townhouse,"486 Main St, Nashville",06/17/2023,474782,20230617-4035753,N,Mary Lee,"134 Hill St, Nashville, TN",0.56,SUBURBAN,2,4,1982
+507,62-66-8-596.00,Condo,"628 Maple Dr, Nashville",03/27/2022,481901,20220327-2469408,N,Anita Rao,"755 River Rd, Nashville, TN",1.28,SUBURBAN,5,3,1987
+508,83-34-1-457.00,Townhouse,"361 Oak Ave, Nashville",03/04/2013,592779,20130304-4555537,Y,Anita Rao,"123 Hill St, Nashville, TN",0.45,URBAN,3,1,2005
+509,71-88-2-413.00,Single Family,"109 Pine Rd, Nashville",02/18/2017,126646,20170218-9254455,N,Mary Lee,"538 River Rd, Nashville, TN",1.48,SUBURBAN,1,2,2021
+510,56-42-0-531.00,Condo,"427 Maple Dr, Nashville",04/15/2022,189432,20220415-1169295,Y,Ravi Kumar,"868 Lake View, Nashville, TN",0.97,URBAN,5,4,1989
+511,75-36-2-553.00,Townhouse,"685 Maple Dr, Nashville",02/08/2010,443235,20100208-2980999,N,Ravi Kumar,"519 River Rd, Nashville, TN",1.18,URBAN,4,1,1991
+512,54-19-9-606.00,Condo,"973 Oak Ave, Nashville",12/13/2015,254137,20151213-4174039,N,Ravi Kumar,"789 River Rd, Nashville, TN",1.09,SUBURBAN,5,1,2003
+513,79-51-6-127.00,Duplex,"762 Maple Dr, Nashville",11/15/2010,123975,20101115-1168810,Y,Ravi Kumar,"997 River Rd, Nashville, TN",1.04,SUBURBAN,3,2,1989
+514,55-85-7-791.00,Townhouse,"323 Pine Rd, Nashville",12/29/2016,249995,20161229-8552426,N,Anita Rao,"520 Hill St, Nashville, TN",1.29,SUBURBAN,2,2,1990
+515,83-52-5-593.00,Duplex,"715 Oak Ave, Nashville",07/20/2020,635236,20200720-5046794,N,Mary Lee,"871 Lake View, Nashville, TN",0.63,URBAN,4,1,2015
+516,85-63-0-558.00,Duplex,"602 Main St, Nashville",06/16/2012,390293,20120616-3654712,N,Anita Rao,"875 Lake View, Nashville, TN",0.42,SUBURBAN,4,2,2012
+517,51-37-0-405.00,Single Family,"504 Pine Rd, Nashville",02/22/2010,178350,20100222-9195437,Y,Ravi Kumar,"279 Hill St, Nashville, TN",1.33,URBAN,1,3,2017
+518,65-43-4-803.00,Single Family,"382 Maple Dr, Nashville",09/22/2012,349157,20120922-4103326,Y,Anita Rao,"613 River Rd, Nashville, TN",0.45,URBAN,3,4,1987
+519,61-68-7-578.00,Condo,"323 Pine Rd, Nashville",05/11/2016,310979,20160511-5186683,N,John Smith,"726 Hill St, Nashville, TN",1.27,URBAN,1,3,2011
+520,74-97-7-216.00,Single Family,"738 Pine Rd, Nashville",09/14/2021,463840,20210914-8656248,N,Anita Rao,"231 Lake View, Nashville, TN",1.36,SUBURBAN,2,3,1987
+521,90-14-7-576.00,Condo,"242 Maple Dr, Nashville",03/13/2019,402240,20190313-6222343,Y,Mary Lee,"813 Lake View, Nashville, TN",0.14,URBAN,1,3,2002
+522,74-91-5-685.00,Duplex,"351 Oak Ave, Nashville",10/06/2018,99911,20181006-3022263,N,Mary Lee,"267 Hill St, Nashville, TN",1.09,URBAN,1,1,2018
+523,93-65-4-852.00,Single Family,"837 Oak Ave, Nashville",11/18/2015,359461,20151118-6183276,Y,Ravi Kumar,"979 Lake View, Nashville, TN",1.05,URBAN,5,4,1993
+524,61-47-4-468.00,Townhouse,"774 Pine Rd, Nashville",09/04/2017,161389,20170904-5145778,N,Mary Lee,"170 Lake View, Nashville, TN",1.14,SUBURBAN,2,3,1983
+525,93-36-3-279.00,Townhouse,"522 Maple Dr, Nashville",01/09/2017,421319,20170109-2067497,N,Ravi Kumar,"640 Lake View, Nashville, TN",1.42,SUBURBAN,3,4,1993
+526,71-65-4-516.00,Single Family,"668 Oak Ave, Nashville",01/05/2022,490624,20220105-6790945,N,Ravi Kumar,"313 River Rd, Nashville, TN",0.33,URBAN,2,4,1981
+527,71-76-0-888.00,Condo,"150 Pine Rd, Nashville",04/01/2023,610555,20230401-3457302,N,Anita Rao,"793 River Rd, Nashville, TN",0.92,URBAN,5,3,1985
+528,90-22-5-929.00,Townhouse,"304 Pine Rd, Nashville",05/10/2022,455837,20220510-5370877,N,Mary Lee,"981 Lake View, Nashville, TN",0.29,SUBURBAN,4,3,2004
+529,95-53-8-886.00,Townhouse,"212 Maple Dr, Nashville",05/21/2018,599826,20180521-1023617,Y,Anita Rao,"957 Hill St, Nashville, TN",0.41,SUBURBAN,2,2,1981
+530,80-23-7-527.00,Townhouse,"168 Main St, Nashville",02/21/2020,273315,20200221-9596642,Y,John Smith,"808 Hill St, Nashville, TN",0.59,URBAN,4,1,1986
+531,85-43-3-456.00,Duplex,"435 Pine Rd, Nashville",10/09/2011,322603,20111009-8775178,Y,Mary Lee,"765 Hill St, Nashville, TN",1.25,SUBURBAN,4,2,2010
+532,86-45-4-167.00,Single Family,"316 Oak Ave, Nashville",03/21/2018,390175,20180321-4584110,Y,Ravi Kumar,"279 River Rd, Nashville, TN",0.55,SUBURBAN,5,2,1993
+533,73-50-9-621.00,Condo,"341 Pine Rd, Nashville",08/31/2016,445009,20160831-5395949,Y,Mary Lee,"304 Lake View, Nashville, TN",0.86,URBAN,4,1,2016
+534,56-11-2-464.00,Duplex,"582 Maple Dr, Nashville",07/08/2016,243472,20160708-5682830,N,Anita Rao,"944 River Rd, Nashville, TN",1.22,SUBURBAN,3,2,2012
+535,54-17-4-346.00,Single Family,"299 Oak Ave, Nashville",11/02/2016,101538,20161102-8422324,Y,Anita Rao,"121 River Rd, Nashville, TN",0.98,URBAN,1,4,2001
+536,64-32-5-687.00,Single Family,"359 Pine Rd, Nashville",12/02/2016,327797,20161202-5201954,N,Mary Lee,"347 Hill St, Nashville, TN",0.7,SUBURBAN,1,3,2022
+537,91-62-6-107.00,Duplex,"633 Maple Dr, Nashville",07/04/2018,543473,20180704-2132057,Y,John Smith,"100 Hill St, Nashville, TN",0.49,SUBURBAN,2,3,1994
+538,99-28-9-608.00,Single Family,"429 Pine Rd, Nashville",01/18/2016,509277,20160118-9845157,N,John Smith,"383 Lake View, Nashville, TN",1.47,URBAN,5,4,1985
+539,74-44-4-270.00,Duplex,"175 Maple Dr, Nashville",01/08/2023,383994,20230108-6177783,N,Ravi Kumar,"825 River Rd, Nashville, TN",0.08,URBAN,5,3,2003
+540,91-79-5-412.00,Townhouse,"495 Oak Ave, Nashville",07/23/2018,610851,20180723-6129986,N,Mary Lee,"519 River Rd, Nashville, TN",1.32,URBAN,3,1,1983
+541,68-12-9-167.00,Duplex,"906 Maple Dr, Nashville",06/23/2018,356340,20180623-8963687,Y,John Smith,"462 River Rd, Nashville, TN",0.66,SUBURBAN,1,2,2013
+542,72-18-4-322.00,Townhouse,"577 Maple Dr, Nashville",07/12/2018,505467,20180712-1671509,Y,Ravi Kumar,"180 River Rd, Nashville, TN",1.14,SUBURBAN,2,3,2020
+543,58-17-2-495.00,Duplex,"542 Main St, Nashville",01/21/2019,264602,20190121-6859889,N,Ravi Kumar,"819 Hill St, Nashville, TN",0.73,URBAN,3,3,1997
+544,65-75-5-488.00,Townhouse,"280 Oak Ave, Nashville",06/29/2023,538069,20230629-4720454,Y,Mary Lee,"733 River Rd, Nashville, TN",1.07,URBAN,2,3,1987
+545,97-99-2-854.00,Single Family,"561 Pine Rd, Nashville",08/23/2015,306903,20150823-1644451,N,Anita Rao,"226 Hill St, Nashville, TN",0.23,SUBURBAN,3,2,2021
+546,54-74-7-871.00,Condo,"393 Oak Ave, Nashville",03/22/2017,184564,20170322-7515864,N,John Smith,"674 Hill St, Nashville, TN",0.72,URBAN,5,1,2015
+547,96-14-4-127.00,Condo,"763 Main St, Nashville",03/13/2018,114505,20180313-2471783,Y,Ravi Kumar,"771 Lake View, Nashville, TN",0.67,URBAN,5,2,2019
+548,87-27-1-678.00,Townhouse,"481 Main St, Nashville",01/07/2022,452069,20220107-8412145,N,Anita Rao,"623 River Rd, Nashville, TN",0.21,SUBURBAN,1,1,2009
+549,61-56-0-141.00,Single Family,"146 Main St, Nashville",03/02/2010,329496,20100302-9104293,N,John Smith,"337 Lake View, Nashville, TN",1.08,URBAN,1,2,2000
+550,50-14-4-367.00,Single Family,"342 Maple Dr, Nashville",02/24/2013,145575,20130224-4560118,Y,Anita Rao,"258 River Rd, Nashville, TN",1.13,SUBURBAN,1,4,1987
+551,58-75-6-360.00,Condo,"881 Pine Rd, Nashville",09/19/2014,406852,20140919-1621073,N,Ravi Kumar,"787 River Rd, Nashville, TN",0.54,SUBURBAN,5,1,1999
+552,51-69-8-966.00,Duplex,"484 Maple Dr, Nashville",05/27/2020,192782,20200527-5933400,N,Mary Lee,"220 Lake View, Nashville, TN",0.94,URBAN,2,3,1989
+553,68-80-6-926.00,Single Family,"490 Maple Dr, Nashville",02/17/2012,212720,20120217-2120355,Y,Ravi Kumar,"254 Lake View, Nashville, TN",0.62,URBAN,3,1,2022
+554,75-49-4-325.00,Single Family,"120 Main St, Nashville",09/28/2017,382162,20170928-4084818,Y,Mary Lee,"799 Lake View, Nashville, TN",1.26,SUBURBAN,5,3,2020
+555,55-91-2-742.00,Single Family,"887 Oak Ave, Nashville",05/21/2021,206735,20210521-7588770,N,Mary Lee,"819 Lake View, Nashville, TN",0.41,SUBURBAN,5,1,1983
+556,63-25-1-576.00,Condo,"967 Main St, Nashville",01/23/2015,171287,20150123-8649761,Y,Anita Rao,"894 River Rd, Nashville, TN",1.04,SUBURBAN,3,1,2002
+557,96-95-7-759.00,Condo,"978 Pine Rd, Nashville",07/25/2018,648618,20180725-6365977,N,Ravi Kumar,"988 River Rd, Nashville, TN",0.7,SUBURBAN,4,1,2016
+558,70-36-5-138.00,Townhouse,"572 Pine Rd, Nashville",03/17/2022,216981,20220317-5901525,Y,Ravi Kumar,"222 River Rd, Nashville, TN",1.15,SUBURBAN,1,2,2012
+559,76-31-8-844.00,Duplex,"197 Main St, Nashville",07/18/2022,358346,20220718-8972723,N,John Smith,"970 River Rd, Nashville, TN",1.07,SUBURBAN,2,4,2004
+560,80-61-3-801.00,Single Family,"922 Maple Dr, Nashville",05/16/2023,386518,20230516-7837252,N,Mary Lee,"637 Hill St, Nashville, TN",0.62,URBAN,2,3,2008
+561,57-22-0-663.00,Single Family,"554 Oak Ave, Nashville",03/21/2015,369117,20150321-7211625,N,John Smith,"110 Lake View, Nashville, TN",1.33,URBAN,5,2,1980
+562,65-55-5-581.00,Townhouse,"578 Oak Ave, Nashville",06/14/2021,332173,20210614-5848507,Y,John Smith,"915 Lake View, Nashville, TN",0.84,URBAN,5,2,1994
+563,79-22-6-355.00,Condo,"276 Main St, Nashville",06/16/2016,301441,20160616-1447884,Y,John Smith,"251 Hill St, Nashville, TN",1.46,URBAN,3,4,2006
+564,90-69-4-301.00,Duplex,"868 Oak Ave, Nashville",05/24/2020,276651,20200524-8512577,Y,Mary Lee,"658 River Rd, Nashville, TN",0.92,URBAN,3,2,1988
+565,60-50-5-638.00,Single Family,"292 Oak Ave, Nashville",09/23/2020,289105,20200923-9066034,Y,Ravi Kumar,"172 River Rd, Nashville, TN",1.24,SUBURBAN,2,1,1993
+566,94-56-4-662.00,Duplex,"629 Maple Dr, Nashville",01/20/2015,466494,20150120-7089617,Y,John Smith,"506 Lake View, Nashville, TN",1.15,URBAN,3,2,2014
+567,87-12-0-827.00,Condo,"155 Main St, Nashville",03/01/2019,326558,20190301-2238410,N,Mary Lee,"546 Hill St, Nashville, TN",0.56,URBAN,3,3,1983
+568,71-22-0-571.00,Single Family,"725 Oak Ave, Nashville",06/12/2019,486810,20190612-7015497,N,Mary Lee,"821 Lake View, Nashville, TN",0.99,SUBURBAN,5,3,2014
+569,54-67-9-793.00,Duplex,"200 Oak Ave, Nashville",12/11/2022,114722,20221211-8492972,Y,Ravi Kumar,"173 River Rd, Nashville, TN",0.46,SUBURBAN,4,2,2010
+570,94-77-9-850.00,Single Family,"777 Pine Rd, Nashville",07/17/2012,266553,20120717-7907731,N,Anita Rao,"644 Lake View, Nashville, TN",1.4,URBAN,5,2,1994
+571,70-11-0-954.00,Condo,"150 Main St, Nashville",05/17/2012,208431,20120517-7711557,Y,John Smith,"374 Lake View, Nashville, TN",1.45,URBAN,4,4,2018
+572,75-66-0-563.00,Single Family,"513 Oak Ave, Nashville",09/08/2013,361292,20130908-9862048,Y,John Smith,"614 Hill St, Nashville, TN",0.72,SUBURBAN,4,2,1989
+573,73-42-6-582.00,Condo,"959 Pine Rd, Nashville",02/23/2019,187552,20190223-9666398,Y,John Smith,"808 Lake View, Nashville, TN",1.28,URBAN,4,3,2015
+574,90-10-8-759.00,Duplex,"845 Oak Ave, Nashville",05/09/2022,460983,20220509-7583670,N,Mary Lee,"463 Hill St, Nashville, TN",0.97,SUBURBAN,5,2,1999
+575,82-54-5-826.00,Duplex,"597 Oak Ave, Nashville",12/02/2017,513201,20171202-3592455,Y,John Smith,"923 Lake View, Nashville, TN",1.44,URBAN,4,1,1998
+576,90-92-1-361.00,Duplex,"704 Oak Ave, Nashville",02/05/2013,424436,20130205-8015572,Y,Mary Lee,"195 River Rd, Nashville, TN",0.08,URBAN,5,1,1980
+577,88-80-1-590.00,Duplex,"846 Pine Rd, Nashville",09/06/2012,305039,20120906-1566676,N,John Smith,"114 Lake View, Nashville, TN",0.67,SUBURBAN,4,2,2007
+578,74-89-9-869.00,Single Family,"121 Pine Rd, Nashville",01/11/2019,108574,20190111-8695795,Y,Mary Lee,"921 Lake View, Nashville, TN",1.33,SUBURBAN,2,1,1993
+579,79-52-6-656.00,Condo,"241 Oak Ave, Nashville",04/09/2018,139065,20180409-4745934,N,Anita Rao,"753 River Rd, Nashville, TN",0.29,URBAN,5,4,2008
+580,88-45-6-688.00,Townhouse,"125 Main St, Nashville",02/28/2014,422526,20140228-8459601,N,Anita Rao,"634 River Rd, Nashville, TN",1.48,SUBURBAN,5,3,2021
+581,66-54-7-293.00,Duplex,"287 Oak Ave, Nashville",11/20/2011,349057,20111120-8602238,Y,Mary Lee,"253 Hill St, Nashville, TN",1.37,URBAN,5,4,2017
+582,81-93-4-617.00,Single Family,"801 Oak Ave, Nashville",11/02/2019,252666,20191102-1416156,N,Ravi Kumar,"569 Lake View, Nashville, TN",0.99,SUBURBAN,4,3,2010
+583,89-80-9-353.00,Townhouse,"106 Oak Ave, Nashville",11/26/2022,96061,20221126-6701925,Y,Mary Lee,"475 Lake View, Nashville, TN",1.44,SUBURBAN,5,4,2012
+584,81-22-7-400.00,Condo,"612 Pine Rd, Nashville",06/01/2010,385686,20100601-5455037,N,John Smith,"280 Hill St, Nashville, TN",0.26,URBAN,4,4,2005
+585,66-12-4-261.00,Townhouse,"883 Pine Rd, Nashville",12/29/2013,164751,20131229-3262489,N,Mary Lee,"293 Lake View, Nashville, TN",0.57,URBAN,1,4,1986
+586,72-70-2-229.00,Duplex,"538 Pine Rd, Nashville",03/14/2017,602961,20170314-6172525,N,Mary Lee,"619 River Rd, Nashville, TN",0.82,SUBURBAN,3,3,1988
+587,52-26-5-101.00,Duplex,"543 Main St, Nashville",09/03/2016,242182,20160903-9088495,N,John Smith,"482 River Rd, Nashville, TN",0.47,SUBURBAN,5,4,1986
+588,51-98-2-770.00,Duplex,"684 Main St, Nashville",02/26/2022,291579,20220226-7650405,N,Ravi Kumar,"758 River Rd, Nashville, TN",0.36,URBAN,2,2,1992
+589,72-82-0-304.00,Townhouse,"989 Pine Rd, Nashville",05/05/2023,485291,20230505-4042359,N,Mary Lee,"679 River Rd, Nashville, TN",0.25,URBAN,3,4,1983
+590,86-61-7-119.00,Duplex,"393 Pine Rd, Nashville",07/07/2018,428352,20180707-5403292,Y,John Smith,"953 Hill St, Nashville, TN",1.1,SUBURBAN,4,3,1980
+591,78-40-5-784.00,Condo,"484 Pine Rd, Nashville",10/02/2013,128302,20131002-2626263,Y,Ravi Kumar,"917 River Rd, Nashville, TN",0.53,URBAN,2,4,2016
+592,91-36-9-493.00,Condo,"621 Main St, Nashville",01/18/2017,129156,20170118-6708374,Y,Mary Lee,"795 Hill St, Nashville, TN",0.57,SUBURBAN,4,3,2020
+593,50-76-6-742.00,Condo,"962 Main St, Nashville",12/10/2010,558177,20101210-6122977,N,Mary Lee,"615 Lake View, Nashville, TN",0.45,URBAN,4,4,2010
+594,60-87-1-945.00,Single Family,"140 Main St, Nashville",01/26/2017,609322,20170126-1989466,Y,Anita Rao,"852 River Rd, Nashville, TN",0.25,SUBURBAN,3,4,2018
+595,56-42-1-457.00,Single Family,"698 Main St, Nashville",06/20/2016,266317,20160620-7908675,Y,Mary Lee,"838 River Rd, Nashville, TN",1.17,SUBURBAN,4,2,1988
+596,76-64-6-221.00,Single Family,"694 Pine Rd, Nashville",09/11/2021,557150,20210911-3324050,Y,John Smith,"575 Lake View, Nashville, TN",1.11,SUBURBAN,1,3,2000
+597,59-23-5-943.00,Townhouse,"351 Main St, Nashville",09/07/2016,609479,20160907-9495003,N,Mary Lee,"669 Lake View, Nashville, TN",0.94,URBAN,5,4,2001
+598,70-38-8-198.00,Townhouse,"342 Main St, Nashville",02/01/2010,218649,20100201-6128346,N,Ravi Kumar,"335 River Rd, Nashville, TN",0.54,URBAN,3,3,2018
+599,62-63-5-800.00,Duplex,"346 Maple Dr, Nashville",04/26/2022,190519,20220426-7044883,Y,John Smith,"743 Lake View, Nashville, TN",0.35,URBAN,4,1,2003
+600,60-28-2-784.00,Condo,"665 Main St, Nashville",02/10/2011,486029,20110210-8595145,N,John Smith,"321 Lake View, Nashville, TN",1.17,SUBURBAN,5,3,2010
+601,65-43-1-666.00,Condo,"164 Main St, Nashville",10/19/2022,524420,20221019-1165463,Y,Anita Rao,"619 Hill St, Nashville, TN",0.91,URBAN,3,3,2001
+602,97-63-8-596.00,Condo,"664 Main St, Nashville",11/08/2014,130973,20141108-4818291,Y,Ravi Kumar,"952 River Rd, Nashville, TN",0.66,SUBURBAN,3,3,1992
+603,66-34-0-834.00,Duplex,"255 Main St, Nashville",06/22/2010,274750,20100622-1917393,Y,Ravi Kumar,"974 River Rd, Nashville, TN",0.61,SUBURBAN,1,3,1987
+604,83-85-5-587.00,Single Family,"547 Main St, Nashville",06/29/2019,276251,20190629-9988200,Y,Anita Rao,"617 Lake View, Nashville, TN",1.05,SUBURBAN,2,1,2007
+605,77-68-9-969.00,Townhouse,"922 Maple Dr, Nashville",07/31/2018,288094,20180731-7299942,N,Ravi Kumar,"138 River Rd, Nashville, TN",1.16,URBAN,5,4,2009
+606,82-79-7-114.00,Condo,"378 Oak Ave, Nashville",01/27/2023,598507,20230127-9806735,Y,Mary Lee,"675 Lake View, Nashville, TN",0.18,SUBURBAN,4,4,2005
+607,66-85-8-680.00,Duplex,"730 Oak Ave, Nashville",02/13/2020,308629,20200213-2385521,Y,John Smith,"359 Lake View, Nashville, TN",1.42,SUBURBAN,2,3,2003
+608,70-49-6-674.00,Single Family,"887 Main St, Nashville",11/09/2020,102881,20201109-5675960,N,John Smith,"265 Hill St, Nashville, TN",1.33,SUBURBAN,5,3,1980
+609,93-38-0-756.00,Condo,"379 Maple Dr, Nashville",09/16/2022,233043,20220916-2857191,N,Mary Lee,"706 Lake View, Nashville, TN",1.41,URBAN,2,4,1984
+610,73-49-1-479.00,Single Family,"899 Maple Dr, Nashville",08/15/2017,104416,20170815-6879488,N,John Smith,"885 River Rd, Nashville, TN",0.85,SUBURBAN,5,2,1986
+611,96-98-6-158.00,Single Family,"262 Main St, Nashville",08/15/2011,452607,20110815-6198787,Y,Anita Rao,"343 Lake View, Nashville, TN",0.22,URBAN,1,2,1981
+612,77-96-6-486.00,Townhouse,"619 Pine Rd, Nashville",08/07/2013,366345,20130807-9590047,Y,Anita Rao,"995 Lake View, Nashville, TN",0.96,URBAN,5,4,2016
+613,92-58-3-293.00,Condo,"941 Main St, Nashville",11/21/2015,573730,20151121-8364710,N,Mary Lee,"668 Hill St, Nashville, TN",1.25,SUBURBAN,4,1,1993
+614,50-30-0-430.00,Single Family,"829 Main St, Nashville",08/05/2023,301493,20230805-1684850,N,John Smith,"829 Hill St, Nashville, TN",0.65,URBAN,2,3,1991
+615,61-18-6-210.00,Single Family,"295 Pine Rd, Nashville",01/17/2015,497059,20150117-6730144,N,Anita Rao,"157 Lake View, Nashville, TN",1.31,SUBURBAN,2,2,1997
+616,72-21-4-706.00,Condo,"493 Pine Rd, Nashville",03/30/2010,136446,20100330-9465280,Y,Ravi Kumar,"530 Lake View, Nashville, TN",0.56,SUBURBAN,5,1,1982
+617,51-50-6-847.00,Duplex,"331 Main St, Nashville",09/20/2021,603399,20210920-3052642,N,Anita Rao,"443 Hill St, Nashville, TN",0.51,SUBURBAN,3,1,1997
+618,60-50-1-650.00,Single Family,"903 Maple Dr, Nashville",04/04/2019,609554,20190404-5341236,Y,Anita Rao,"675 Lake View, Nashville, TN",0.35,URBAN,5,1,1980
+619,59-37-9-656.00,Duplex,"281 Main St, Nashville",04/11/2017,170587,20170411-7555134,Y,Anita Rao,"823 Lake View, Nashville, TN",1.31,URBAN,5,2,2003
+620,55-57-3-947.00,Townhouse,"898 Pine Rd, Nashville",08/10/2020,402186,20200810-3138156,Y,Anita Rao,"932 River Rd, Nashville, TN",1.06,SUBURBAN,3,2,2017
+621,55-48-4-358.00,Duplex,"270 Pine Rd, Nashville",08/04/2023,187220,20230804-7955906,N,John Smith,"634 River Rd, Nashville, TN",0.75,URBAN,1,3,1980
+622,81-60-0-400.00,Single Family,"668 Maple Dr, Nashville",07/18/2014,316243,20140718-8879681,N,Ravi Kumar,"151 Lake View, Nashville, TN",0.47,SUBURBAN,3,4,1993
+623,98-85-7-420.00,Single Family,"487 Pine Rd, Nashville",04/19/2013,319142,20130419-7963999,N,John Smith,"979 Lake View, Nashville, TN",1.35,SUBURBAN,4,1,1980
+624,50-13-2-631.00,Duplex,"619 Pine Rd, Nashville",05/24/2016,520964,20160524-7396178,Y,Mary Lee,"375 Lake View, Nashville, TN",0.47,URBAN,2,4,2017
+625,66-69-2-102.00,Duplex,"515 Maple Dr, Nashville",06/27/2016,596461,20160627-7350208,Y,Mary Lee,"340 Lake View, Nashville, TN",0.27,URBAN,2,2,1991
+626,92-79-0-335.00,Condo,"437 Oak Ave, Nashville",03/20/2019,516237,20190320-4088365,N,Mary Lee,"468 Lake View, Nashville, TN",0.68,SUBURBAN,1,4,2010
+627,95-81-5-911.00,Duplex,"109 Oak Ave, Nashville",12/06/2018,627002,20181206-4851722,N,John Smith,"906 Lake View, Nashville, TN",1.07,URBAN,3,4,1993
+628,63-87-4-260.00,Condo,"555 Oak Ave, Nashville",11/30/2014,542660,20141130-9205299,N,Mary Lee,"881 Lake View, Nashville, TN",0.93,URBAN,2,2,2017
+629,94-52-6-461.00,Single Family,"279 Maple Dr, Nashville",02/27/2018,238784,20180227-7977195,Y,Ravi Kumar,"613 Hill St, Nashville, TN",0.38,SUBURBAN,5,2,2016
+630,62-10-6-845.00,Townhouse,"558 Maple Dr, Nashville",10/15/2022,418864,20221015-3307486,Y,John Smith,"283 Hill St, Nashville, TN",0.16,URBAN,2,2,2018
+631,99-38-8-858.00,Duplex,"514 Pine Rd, Nashville",02/26/2015,131079,20150226-8967924,N,John Smith,"490 Lake View, Nashville, TN",0.97,URBAN,4,2,1980
+632,98-96-9-436.00,Duplex,"793 Pine Rd, Nashville",01/28/2015,635319,20150128-6853496,Y,Mary Lee,"629 Hill St, Nashville, TN",1.48,URBAN,5,4,1985
+633,97-44-9-191.00,Duplex,"906 Main St, Nashville",05/28/2017,376843,20170528-2394105,Y,John Smith,"175 Lake View, Nashville, TN",0.67,URBAN,2,1,2007
+634,85-38-2-533.00,Townhouse,"105 Maple Dr, Nashville",11/30/2016,218447,20161130-9500111,N,Ravi Kumar,"721 Lake View, Nashville, TN",1.13,URBAN,2,3,2017
+635,58-99-9-685.00,Townhouse,"390 Pine Rd, Nashville",05/03/2019,347357,20190503-6850321,N,Anita Rao,"355 Hill St, Nashville, TN",1.19,URBAN,1,3,1981
+636,69-97-9-457.00,Condo,"920 Main St, Nashville",11/29/2015,285979,20151129-1943739,Y,Anita Rao,"164 River Rd, Nashville, TN",0.83,SUBURBAN,1,1,2005
+637,75-36-2-841.00,Condo,"741 Oak Ave, Nashville",07/17/2010,499921,20100717-9632346,N,Ravi Kumar,"880 Hill St, Nashville, TN",0.45,URBAN,4,4,2000
+638,79-32-5-352.00,Townhouse,"884 Pine Rd, Nashville",05/09/2023,486632,20230509-8883200,Y,Ravi Kumar,"595 Lake View, Nashville, TN",0.81,URBAN,3,2,1980
+639,76-67-2-411.00,Single Family,"429 Main St, Nashville",02/27/2023,95422,20230227-1469422,N,Ravi Kumar,"599 Hill St, Nashville, TN",1.05,SUBURBAN,2,1,1983
+640,80-95-3-520.00,Condo,"416 Pine Rd, Nashville",01/28/2020,263115,20200128-7733989,Y,Anita Rao,"530 Hill St, Nashville, TN",1.11,SUBURBAN,1,2,2021
+641,51-32-2-651.00,Single Family,"532 Oak Ave, Nashville",10/16/2011,192336,20111016-4300791,N,Anita Rao,"348 Hill St, Nashville, TN",1.03,SUBURBAN,4,2,1990
+642,83-55-4-282.00,Townhouse,"821 Oak Ave, Nashville",02/03/2022,319041,20220203-5226634,Y,John Smith,"558 River Rd, Nashville, TN",0.91,URBAN,4,2,2019
+643,88-86-6-976.00,Townhouse,"233 Maple Dr, Nashville",11/18/2010,276955,20101118-9227340,N,Ravi Kumar,"616 Hill St, Nashville, TN",1.04,URBAN,5,4,2017
+644,65-54-2-667.00,Single Family,"212 Maple Dr, Nashville",05/13/2017,225749,20170513-2858998,Y,Ravi Kumar,"775 Lake View, Nashville, TN",1.11,SUBURBAN,1,3,1993
+645,86-91-5-694.00,Duplex,"225 Pine Rd, Nashville",08/19/2013,161425,20130819-5044681,N,Ravi Kumar,"934 Hill St, Nashville, TN",0.06,SUBURBAN,3,3,2017
+646,81-81-1-709.00,Condo,"998 Main St, Nashville",09/01/2010,159464,20100901-8123827,N,Ravi Kumar,"889 Lake View, Nashville, TN",0.88,URBAN,1,4,1998
+647,79-61-7-362.00,Townhouse,"164 Main St, Nashville",08/02/2010,136284,20100802-2947807,N,John Smith,"698 Hill St, Nashville, TN",0.2,SUBURBAN,3,2,2008
+648,52-57-8-163.00,Single Family,"112 Maple Dr, Nashville",11/27/2017,442442,20171127-4217723,Y,Mary Lee,"852 Lake View, Nashville, TN",0.75,SUBURBAN,4,1,2005
+649,61-38-2-106.00,Townhouse,"126 Pine Rd, Nashville",05/31/2017,563340,20170531-5304822,N,Mary Lee,"359 Hill St, Nashville, TN",1.03,SUBURBAN,2,2,2005
+650,66-66-0-153.00,Townhouse,"763 Pine Rd, Nashville",03/07/2012,499002,20120307-8031142,N,Anita Rao,"511 Lake View, Nashville, TN",0.44,SUBURBAN,5,3,1993
+651,70-31-0-231.00,Duplex,"624 Pine Rd, Nashville",10/16/2016,372956,20161016-9880754,Y,John Smith,"419 Hill St, Nashville, TN",1.03,URBAN,5,3,1986
+652,99-44-9-184.00,Single Family,"495 Oak Ave, Nashville",11/05/2013,429167,20131105-5883560,Y,John Smith,"281 Lake View, Nashville, TN",0.05,SUBURBAN,3,4,1996
+653,50-75-6-482.00,Duplex,"118 Main St, Nashville",05/16/2014,631996,20140516-2120894,N,Mary Lee,"404 River Rd, Nashville, TN",1.47,URBAN,4,3,1992
+654,70-24-6-468.00,Duplex,"405 Pine Rd, Nashville",04/27/2020,257472,20200427-5938810,N,John Smith,"822 Lake View, Nashville, TN",0.38,SUBURBAN,5,3,1980
+655,86-86-0-233.00,Single Family,"801 Oak Ave, Nashville",10/26/2011,469010,20111026-5167388,N,Anita Rao,"956 Lake View, Nashville, TN",1.23,URBAN,3,4,2004
+656,88-43-6-403.00,Single Family,"963 Maple Dr, Nashville",08/28/2018,494556,20180828-1254265,N,Anita Rao,"835 Lake View, Nashville, TN",0.24,URBAN,4,1,2012
+657,76-16-2-759.00,Townhouse,"765 Oak Ave, Nashville",05/28/2013,457268,20130528-2354724,N,Mary Lee,"665 Hill St, Nashville, TN",0.1,URBAN,2,4,2019
+658,94-23-4-724.00,Townhouse,"978 Maple Dr, Nashville",03/10/2014,178507,20140310-2263489,Y,Mary Lee,"451 River Rd, Nashville, TN",1.4,URBAN,4,2,2007
+659,69-61-4-509.00,Single Family,"346 Main St, Nashville",06/13/2013,409594,20130613-5048505,Y,Anita Rao,"446 Hill St, Nashville, TN",0.42,SUBURBAN,2,2,2015
+660,99-94-4-668.00,Condo,"935 Main St, Nashville",10/04/2022,106452,20221004-8627562,Y,Anita Rao,"647 Lake View, Nashville, TN",0.51,SUBURBAN,1,4,1989
+661,93-10-5-217.00,Duplex,"440 Main St, Nashville",06/06/2020,519540,20200606-5515405,N,Mary Lee,"581 Hill St, Nashville, TN",0.96,SUBURBAN,2,4,2005
+662,75-71-1-787.00,Duplex,"877 Pine Rd, Nashville",01/25/2014,554546,20140125-9237621,N,Anita Rao,"563 Lake View, Nashville, TN",0.24,URBAN,4,4,1981
+663,75-99-1-975.00,Townhouse,"894 Pine Rd, Nashville",10/23/2022,542468,20221023-7771039,Y,Anita Rao,"824 Lake View, Nashville, TN",0.39,URBAN,5,3,2017
+664,80-52-1-597.00,Condo,"508 Maple Dr, Nashville",07/25/2021,246528,20210725-9918836,Y,John Smith,"150 Lake View, Nashville, TN",1.4,SUBURBAN,2,1,2008
+665,91-24-7-586.00,Single Family,"504 Pine Rd, Nashville",03/26/2017,320106,20170326-3571429,N,Anita Rao,"759 River Rd, Nashville, TN",0.46,URBAN,2,4,1996
+666,88-14-2-919.00,Condo,"408 Pine Rd, Nashville",12/05/2022,346532,20221205-9723305,N,Anita Rao,"283 Lake View, Nashville, TN",0.64,URBAN,3,2,1993
+667,55-67-1-563.00,Townhouse,"193 Main St, Nashville",07/14/2016,180357,20160714-4998549,Y,John Smith,"643 Lake View, Nashville, TN",1.27,URBAN,3,3,1988
+668,71-83-7-644.00,Single Family,"436 Pine Rd, Nashville",03/16/2021,530456,20210316-2310310,Y,John Smith,"575 Lake View, Nashville, TN",1.11,URBAN,1,1,2020
+669,96-47-8-153.00,Single Family,"782 Main St, Nashville",11/08/2016,268102,20161108-7871707,Y,John Smith,"806 River Rd, Nashville, TN",0.59,SUBURBAN,5,1,2006
+670,89-16-9-507.00,Duplex,"275 Main St, Nashville",07/08/2017,545734,20170708-1265090,Y,Ravi Kumar,"627 Hill St, Nashville, TN",0.44,URBAN,5,1,2019
+671,72-80-0-103.00,Single Family,"349 Main St, Nashville",10/06/2012,591594,20121006-6391422,N,Mary Lee,"800 Lake View, Nashville, TN",0.46,URBAN,2,4,1992
+672,71-41-1-848.00,Duplex,"712 Main St, Nashville",11/14/2016,393204,20161114-3062681,Y,John Smith,"619 Hill St, Nashville, TN",0.49,URBAN,5,3,2014
+673,70-14-3-939.00,Condo,"561 Pine Rd, Nashville",05/26/2016,212797,20160526-4392685,Y,Mary Lee,"699 Hill St, Nashville, TN",0.18,URBAN,5,1,2005
+674,85-69-3-402.00,Townhouse,"465 Maple Dr, Nashville",04/30/2019,424289,20190430-8454365,N,Ravi Kumar,"318 Hill St, Nashville, TN",1.19,URBAN,4,4,2009
+675,94-31-4-768.00,Townhouse,"802 Pine Rd, Nashville",12/29/2010,111855,20101229-2481927,Y,John Smith,"502 River Rd, Nashville, TN",0.74,SUBURBAN,5,2,2022
+676,94-71-6-848.00,Single Family,"958 Maple Dr, Nashville",03/31/2015,182406,20150331-2365869,N,Mary Lee,"589 Lake View, Nashville, TN",1.27,SUBURBAN,5,2,2013
+677,91-27-3-152.00,Duplex,"981 Oak Ave, Nashville",12/27/2013,228545,20131227-8632895,Y,John Smith,"650 Lake View, Nashville, TN",1.11,URBAN,5,4,2020
+678,66-84-9-103.00,Duplex,"502 Maple Dr, Nashville",08/25/2021,174591,20210825-6952455,Y,Ravi Kumar,"580 River Rd, Nashville, TN",0.94,URBAN,5,1,2010
+679,91-38-3-415.00,Townhouse,"332 Main St, Nashville",03/14/2014,284815,20140314-6582795,N,Ravi Kumar,"505 Hill St, Nashville, TN",0.27,URBAN,4,3,1981
+680,71-75-3-201.00,Duplex,"721 Maple Dr, Nashville",06/19/2019,110028,20190619-3450103,N,Ravi Kumar,"375 Lake View, Nashville, TN",0.82,SUBURBAN,3,4,1988
+681,69-22-7-618.00,Duplex,"323 Pine Rd, Nashville",02/22/2012,277003,20120222-2766213,N,Anita Rao,"194 River Rd, Nashville, TN",0.56,SUBURBAN,3,1,1995
+682,52-82-8-963.00,Condo,"897 Oak Ave, Nashville",03/04/2011,410293,20110304-1059318,N,Anita Rao,"128 Hill St, Nashville, TN",0.59,URBAN,5,4,2013
+683,79-82-7-155.00,Single Family,"244 Maple Dr, Nashville",05/11/2011,451457,20110511-8299495,N,Anita Rao,"564 Lake View, Nashville, TN",0.45,URBAN,1,3,2020
+684,54-87-3-801.00,Townhouse,"563 Maple Dr, Nashville",05/25/2013,86158,20130525-8261379,N,John Smith,"930 River Rd, Nashville, TN",0.59,URBAN,5,3,1990
+685,69-42-4-529.00,Duplex,"703 Oak Ave, Nashville",08/25/2015,275090,20150825-4501260,N,Mary Lee,"227 River Rd, Nashville, TN",0.58,URBAN,3,4,2007
+686,89-57-0-502.00,Condo,"845 Pine Rd, Nashville",04/18/2021,477415,20210418-4607166,N,Mary Lee,"860 Hill St, Nashville, TN",0.47,URBAN,1,1,1980
+687,50-68-8-145.00,Duplex,"311 Maple Dr, Nashville",04/23/2010,456999,20100423-4428658,Y,Anita Rao,"973 River Rd, Nashville, TN",0.76,SUBURBAN,4,1,1994
+688,78-36-0-258.00,Single Family,"281 Maple Dr, Nashville",07/03/2016,250404,20160703-2587821,Y,Anita Rao,"558 River Rd, Nashville, TN",0.06,URBAN,3,1,2003
+689,81-68-2-544.00,Condo,"304 Maple Dr, Nashville",07/26/2014,105054,20140726-6674647,N,Ravi Kumar,"677 Hill St, Nashville, TN",0.45,SUBURBAN,5,2,2015
+690,79-48-4-664.00,Duplex,"441 Pine Rd, Nashville",08/11/2014,452596,20140811-8096994,Y,John Smith,"196 River Rd, Nashville, TN",1.19,SUBURBAN,4,4,1994
+691,71-77-0-534.00,Duplex,"686 Maple Dr, Nashville",08/01/2021,281201,20210801-4468847,N,Mary Lee,"200 Hill St, Nashville, TN",0.57,URBAN,5,2,1999
+692,88-60-8-525.00,Condo,"202 Main St, Nashville",12/20/2010,142741,20101220-5541889,Y,Anita Rao,"854 Hill St, Nashville, TN",0.96,SUBURBAN,2,3,2013
+693,77-35-9-141.00,Condo,"827 Main St, Nashville",12/17/2010,575370,20101217-5647552,Y,Ravi Kumar,"446 Hill St, Nashville, TN",0.85,URBAN,4,2,1983
+694,63-67-8-222.00,Townhouse,"723 Pine Rd, Nashville",07/10/2019,153855,20190710-2074103,Y,John Smith,"931 Hill St, Nashville, TN",0.14,SUBURBAN,1,2,1994
+695,94-76-3-502.00,Condo,"958 Main St, Nashville",04/15/2010,641749,20100415-3032748,Y,Ravi Kumar,"488 River Rd, Nashville, TN",0.94,SUBURBAN,3,3,2004
+696,98-60-9-235.00,Duplex,"367 Main St, Nashville",12/08/2012,413652,20121208-4414584,N,John Smith,"219 River Rd, Nashville, TN",0.91,SUBURBAN,1,1,1991
+697,83-85-8-973.00,Townhouse,"409 Pine Rd, Nashville",03/11/2013,147773,20130311-3072939,N,Ravi Kumar,"333 Hill St, Nashville, TN",0.5,SUBURBAN,1,1,1990
+698,52-15-0-759.00,Duplex,"490 Main St, Nashville",09/29/2010,579616,20100929-8708645,Y,Ravi Kumar,"379 River Rd, Nashville, TN",0.91,SUBURBAN,3,1,1996
+699,66-95-0-516.00,Condo,"939 Main St, Nashville",05/31/2022,454389,20220531-3902154,Y,John Smith,"279 Lake View, Nashville, TN",1.42,SUBURBAN,2,2,1990
+700,76-56-6-878.00,Single Family,"121 Pine Rd, Nashville",11/23/2011,232806,20111123-4742494,Y,Mary Lee,"791 Hill St, Nashville, TN",1.0,SUBURBAN,1,2,2014
+701,69-33-9-988.00,Townhouse,"231 Oak Ave, Nashville",09/01/2021,252860,20210901-3673666,N,John Smith,"799 Hill St, Nashville, TN",0.53,URBAN,5,1,2006
+702,97-85-4-813.00,Condo,"663 Oak Ave, Nashville",05/29/2019,123252,20190529-4167157,Y,Anita Rao,"797 Hill St, Nashville, TN",0.55,SUBURBAN,1,3,2012
+703,57-29-2-857.00,Townhouse,"759 Oak Ave, Nashville",07/16/2021,438232,20210716-3769147,N,Mary Lee,"439 Hill St, Nashville, TN",1.15,SUBURBAN,1,1,1993
+704,60-14-9-622.00,Townhouse,"949 Oak Ave, Nashville",11/29/2010,180393,20101129-8281215,Y,Anita Rao,"812 Hill St, Nashville, TN",0.42,URBAN,4,4,1983
+705,95-50-5-153.00,Single Family,"306 Pine Rd, Nashville",02/29/2012,220418,20120229-4494848,N,Anita Rao,"492 River Rd, Nashville, TN",1.16,URBAN,1,2,1999
+706,63-91-5-547.00,Condo,"721 Pine Rd, Nashville",11/13/2020,157938,20201113-2549081,Y,John Smith,"681 River Rd, Nashville, TN",0.42,URBAN,5,4,1993
+707,54-52-6-619.00,Single Family,"358 Maple Dr, Nashville",08/26/2018,635643,20180826-3439674,N,Anita Rao,"905 Lake View, Nashville, TN",0.76,SUBURBAN,2,3,2022
+708,71-37-0-953.00,Townhouse,"618 Maple Dr, Nashville",02/08/2015,309812,20150208-3434250,N,Mary Lee,"235 Lake View, Nashville, TN",0.14,SUBURBAN,3,2,2021
+709,72-20-6-563.00,Condo,"674 Maple Dr, Nashville",07/29/2020,606020,20200729-7763337,Y,Ravi Kumar,"225 Lake View, Nashville, TN",1.48,URBAN,2,1,2007
+710,94-59-8-754.00,Townhouse,"571 Maple Dr, Nashville",02/04/2014,453899,20140204-6233274,N,John Smith,"922 River Rd, Nashville, TN",0.48,SUBURBAN,1,3,1984
+711,56-34-6-932.00,Condo,"758 Maple Dr, Nashville",07/17/2011,273902,20110717-5190303,N,Anita Rao,"536 Lake View, Nashville, TN",1.47,URBAN,5,4,1988
+712,95-98-6-574.00,Single Family,"102 Main St, Nashville",04/03/2023,208364,20230403-4906246,Y,Ravi Kumar,"299 River Rd, Nashville, TN",0.28,SUBURBAN,2,3,1985
+713,62-97-9-416.00,Single Family,"849 Pine Rd, Nashville",02/08/2010,415225,20100208-9595985,Y,Mary Lee,"557 River Rd, Nashville, TN",0.58,SUBURBAN,1,2,2000
+714,55-80-7-864.00,Duplex,"106 Maple Dr, Nashville",05/27/2023,129237,20230527-4005567,Y,Anita Rao,"492 River Rd, Nashville, TN",0.85,URBAN,4,4,2013
+715,95-31-1-788.00,Single Family,"386 Maple Dr, Nashville",09/07/2017,538483,20170907-6642985,N,Mary Lee,"233 Hill St, Nashville, TN",0.99,URBAN,3,3,2005
+716,66-65-9-967.00,Duplex,"431 Pine Rd, Nashville",11/16/2013,180046,20131116-6317899,Y,Ravi Kumar,"253 Hill St, Nashville, TN",0.24,SUBURBAN,5,3,1985
+717,93-61-6-974.00,Duplex,"947 Main St, Nashville",04/18/2011,516689,20110418-7395153,Y,Ravi Kumar,"842 River Rd, Nashville, TN",1.48,SUBURBAN,4,1,1990
+718,60-94-6-720.00,Condo,"673 Oak Ave, Nashville",10/26/2011,531716,20111026-9270352,N,Anita Rao,"174 River Rd, Nashville, TN",0.17,SUBURBAN,4,3,2016
+719,84-21-6-824.00,Single Family,"756 Main St, Nashville",07/06/2021,481274,20210706-4215494,Y,Anita Rao,"688 Hill St, Nashville, TN",0.95,URBAN,3,1,1985
+720,72-22-6-735.00,Single Family,"201 Pine Rd, Nashville",05/30/2019,393158,20190530-3582220,Y,Ravi Kumar,"943 River Rd, Nashville, TN",1.27,URBAN,2,2,2002
+721,67-73-4-686.00,Condo,"119 Pine Rd, Nashville",05/13/2021,381991,20210513-4433030,N,John Smith,"259 River Rd, Nashville, TN",1.1,SUBURBAN,2,1,1987
+722,54-53-5-304.00,Single Family,"122 Oak Ave, Nashville",06/16/2015,106752,20150616-3871179,Y,Anita Rao,"448 Lake View, Nashville, TN",1.18,SUBURBAN,4,3,2015
+723,71-86-9-771.00,Condo,"846 Main St, Nashville",09/20/2015,462361,20150920-6264635,Y,John Smith,"925 River Rd, Nashville, TN",0.95,URBAN,1,2,2012
+724,77-93-9-391.00,Condo,"907 Pine Rd, Nashville",01/25/2010,521099,20100125-2179576,Y,John Smith,"116 Lake View, Nashville, TN",0.98,URBAN,5,1,2001
+725,92-78-2-494.00,Condo,"956 Oak Ave, Nashville",06/02/2022,569217,20220602-2530987,Y,Mary Lee,"162 River Rd, Nashville, TN",0.66,URBAN,2,3,1998
+726,95-99-9-200.00,Townhouse,"859 Pine Rd, Nashville",02/20/2018,198932,20180220-6054517,N,John Smith,"174 Lake View, Nashville, TN",1.45,URBAN,3,2,2010
+727,54-69-8-477.00,Single Family,"243 Pine Rd, Nashville",03/13/2023,645943,20230313-7685323,Y,Ravi Kumar,"900 Lake View, Nashville, TN",1.31,SUBURBAN,3,3,1982
+728,64-50-2-886.00,Condo,"700 Pine Rd, Nashville",02/21/2010,316951,20100221-2871977,Y,John Smith,"931 Lake View, Nashville, TN",0.1,SUBURBAN,3,4,1988
+729,74-76-6-779.00,Duplex,"451 Pine Rd, Nashville",02/17/2022,396771,20220217-2455112,Y,Mary Lee,"672 Lake View, Nashville, TN",0.95,SUBURBAN,2,4,1983
+730,78-43-6-412.00,Condo,"243 Maple Dr, Nashville",05/12/2018,567685,20180512-7649725,N,John Smith,"460 Lake View, Nashville, TN",0.16,URBAN,1,2,2017
+731,59-66-2-717.00,Townhouse,"520 Pine Rd, Nashville",08/13/2012,290933,20120813-7620689,N,Mary Lee,"318 Lake View, Nashville, TN",0.26,SUBURBAN,2,1,2009
+732,72-25-2-698.00,Duplex,"858 Main St, Nashville",02/03/2020,344326,20200203-5372176,N,Mary Lee,"644 Lake View, Nashville, TN",0.39,SUBURBAN,4,1,1986
+733,78-56-5-592.00,Townhouse,"214 Main St, Nashville",09/17/2019,419874,20190917-2771194,N,John Smith,"677 Lake View, Nashville, TN",0.44,SUBURBAN,3,3,2009
+734,59-65-0-242.00,Duplex,"575 Oak Ave, Nashville",04/30/2021,312269,20210430-7365241,Y,John Smith,"792 Hill St, Nashville, TN",0.14,SUBURBAN,5,2,1984
+735,65-96-8-842.00,Townhouse,"654 Maple Dr, Nashville",10/12/2011,213878,20111012-5871098,N,Mary Lee,"275 River Rd, Nashville, TN",0.26,SUBURBAN,5,1,1989
+736,65-88-7-361.00,Townhouse,"510 Oak Ave, Nashville",10/07/2018,383676,20181007-4474699,N,Ravi Kumar,"278 Lake View, Nashville, TN",1.02,SUBURBAN,2,4,2018
+737,63-16-7-946.00,Duplex,"434 Oak Ave, Nashville",06/19/2015,386592,20150619-6337405,N,Anita Rao,"466 Lake View, Nashville, TN",0.31,URBAN,5,1,1986
+738,91-55-3-848.00,Single Family,"522 Oak Ave, Nashville",08/07/2012,619071,20120807-1857378,Y,John Smith,"588 Lake View, Nashville, TN",0.58,SUBURBAN,2,3,1997
+739,89-40-9-701.00,Condo,"633 Pine Rd, Nashville",01/11/2013,424066,20130111-4978058,Y,John Smith,"107 River Rd, Nashville, TN",0.89,URBAN,5,2,2006
+740,89-82-5-330.00,Condo,"388 Maple Dr, Nashville",09/18/2010,116643,20100918-1034097,N,Anita Rao,"699 Lake View, Nashville, TN",0.52,URBAN,5,4,2014
+741,76-95-0-972.00,Condo,"933 Maple Dr, Nashville",10/07/2022,612056,20221007-3535486,N,Mary Lee,"966 Lake View, Nashville, TN",0.47,URBAN,1,1,2011
+742,55-83-7-767.00,Condo,"740 Main St, Nashville",03/20/2012,472959,20120320-7533960,N,Anita Rao,"917 Hill St, Nashville, TN",0.46,URBAN,4,2,2019
+743,62-57-3-167.00,Single Family,"883 Oak Ave, Nashville",10/01/2014,356242,20141001-5084132,Y,John Smith,"707 Lake View, Nashville, TN",0.58,SUBURBAN,3,4,1988
+744,69-67-3-884.00,Duplex,"978 Main St, Nashville",12/14/2018,462562,20181214-5029432,N,Anita Rao,"837 River Rd, Nashville, TN",1.36,URBAN,5,3,1993
+745,57-13-9-457.00,Duplex,"616 Pine Rd, Nashville",06/12/2012,385529,20120612-9149058,Y,Anita Rao,"112 Lake View, Nashville, TN",1.24,SUBURBAN,1,2,1999
+746,88-81-3-438.00,Condo,"233 Main St, Nashville",10/03/2016,466201,20161003-8463941,Y,John Smith,"731 Hill St, Nashville, TN",0.97,SUBURBAN,2,3,1990
+747,83-80-5-588.00,Single Family,"838 Maple Dr, Nashville",08/22/2012,133235,20120822-8393781,N,John Smith,"206 Hill St, Nashville, TN",0.95,URBAN,2,3,2014
+748,79-55-8-599.00,Single Family,"242 Maple Dr, Nashville",12/16/2019,360215,20191216-7505204,Y,Ravi Kumar,"302 Lake View, Nashville, TN",0.77,URBAN,3,2,2021
+749,51-28-0-218.00,Townhouse,"254 Oak Ave, Nashville",08/28/2020,438221,20200828-4726670,Y,John Smith,"945 River Rd, Nashville, TN",0.35,SUBURBAN,3,2,2002
+750,67-74-2-157.00,Duplex,"793 Oak Ave, Nashville",05/14/2018,549774,20180514-4290116,N,Ravi Kumar,"251 Hill St, Nashville, TN",0.69,SUBURBAN,4,3,2002
+751,90-49-1-893.00,Duplex,"948 Maple Dr, Nashville",11/29/2018,308724,20181129-8132130,Y,Mary Lee,"462 River Rd, Nashville, TN",0.07,SUBURBAN,3,2,2000
+752,82-81-9-272.00,Duplex,"342 Main St, Nashville",06/30/2021,268319,20210630-2086216,Y,John Smith,"257 Lake View, Nashville, TN",1.37,URBAN,2,1,1985
+753,93-82-9-187.00,Condo,"214 Pine Rd, Nashville",07/17/2016,443586,20160717-8999219,Y,Ravi Kumar,"660 Hill St, Nashville, TN",0.1,SUBURBAN,4,2,2012
+754,72-87-3-289.00,Single Family,"159 Main St, Nashville",12/20/2017,131718,20171220-8445502,Y,Anita Rao,"833 River Rd, Nashville, TN",0.67,SUBURBAN,5,1,1989
+755,72-56-5-527.00,Single Family,"115 Pine Rd, Nashville",05/26/2016,93179,20160526-4735152,N,Ravi Kumar,"503 River Rd, Nashville, TN",0.16,URBAN,4,1,1980
+756,61-81-9-983.00,Duplex,"486 Main St, Nashville",07/23/2018,327226,20180723-1279332,Y,Ravi Kumar,"384 Lake View, Nashville, TN",0.85,URBAN,3,1,2014
+757,64-19-0-257.00,Townhouse,"249 Main St, Nashville",03/10/2012,209165,20120310-8860713,Y,Mary Lee,"927 River Rd, Nashville, TN",0.72,SUBURBAN,2,2,2015
+758,53-80-0-418.00,Single Family,"246 Maple Dr, Nashville",01/10/2017,563541,20170110-1337331,N,John Smith,"403 Hill St, Nashville, TN",0.33,SUBURBAN,4,3,1980
+759,54-43-1-343.00,Condo,"723 Maple Dr, Nashville",12/23/2022,583606,20221223-9863280,Y,Ravi Kumar,"489 River Rd, Nashville, TN",0.53,URBAN,5,3,2022
+760,71-87-3-240.00,Single Family,"522 Maple Dr, Nashville",06/27/2012,117005,20120627-7295339,N,Anita Rao,"796 River Rd, Nashville, TN",0.44,URBAN,1,1,2012
+761,91-88-8-749.00,Duplex,"413 Maple Dr, Nashville",01/04/2018,300099,20180104-1272400,Y,Anita Rao,"451 Lake View, Nashville, TN",0.78,SUBURBAN,1,3,2022
+762,79-76-3-577.00,Duplex,"878 Main St, Nashville",01/28/2017,261318,20170128-3490151,Y,Mary Lee,"756 Hill St, Nashville, TN",0.11,SUBURBAN,1,1,1991
+763,68-32-3-452.00,Duplex,"361 Pine Rd, Nashville",10/31/2020,224560,20201031-9997765,Y,John Smith,"127 Lake View, Nashville, TN",1.25,SUBURBAN,4,4,2002
+764,63-88-2-549.00,Condo,"984 Pine Rd, Nashville",11/30/2022,323328,20221130-1206243,N,Mary Lee,"256 River Rd, Nashville, TN",0.84,URBAN,5,4,2003
+765,89-30-4-198.00,Single Family,"223 Main St, Nashville",11/05/2015,442442,20151105-8688629,Y,John Smith,"776 Hill St, Nashville, TN",1.41,URBAN,3,2,2013
+766,54-66-1-234.00,Townhouse,"142 Maple Dr, Nashville",06/11/2021,371946,20210611-6222310,N,Ravi Kumar,"998 Lake View, Nashville, TN",0.25,URBAN,2,4,1981
+767,83-94-2-481.00,Townhouse,"773 Main St, Nashville",11/10/2019,492625,20191110-7259826,Y,John Smith,"920 River Rd, Nashville, TN",0.39,URBAN,3,2,1994
+768,72-66-8-978.00,Duplex,"893 Oak Ave, Nashville",05/11/2010,425972,20100511-6295545,N,Anita Rao,"119 Hill St, Nashville, TN",0.46,SUBURBAN,2,1,1989
+769,54-33-9-438.00,Condo,"753 Main St, Nashville",11/29/2013,249412,20131129-5839291,Y,Ravi Kumar,"766 Hill St, Nashville, TN",1.46,SUBURBAN,1,2,1987
+770,96-25-1-649.00,Duplex,"802 Pine Rd, Nashville",04/15/2010,142991,20100415-8938373,N,Anita Rao,"456 Hill St, Nashville, TN",1.17,URBAN,2,3,1982
+771,58-79-5-101.00,Duplex,"158 Pine Rd, Nashville",07/03/2016,410175,20160703-8905620,N,Ravi Kumar,"988 Hill St, Nashville, TN",1.44,SUBURBAN,4,1,1994
+772,50-73-3-952.00,Single Family,"651 Pine Rd, Nashville",07/13/2019,116582,20190713-1518754,Y,Anita Rao,"589 Lake View, Nashville, TN",0.91,URBAN,2,3,1980
+773,60-95-1-386.00,Single Family,"790 Pine Rd, Nashville",10/30/2015,285258,20151030-8693574,N,John Smith,"634 Lake View, Nashville, TN",1.32,SUBURBAN,2,1,1987
+774,50-91-1-210.00,Duplex,"999 Pine Rd, Nashville",06/03/2010,497521,20100603-7425497,N,Mary Lee,"508 Hill St, Nashville, TN",0.11,SUBURBAN,3,4,1990
+775,62-19-6-470.00,Condo,"733 Main St, Nashville",05/15/2020,172159,20200515-2616145,N,Mary Lee,"847 River Rd, Nashville, TN",0.46,URBAN,5,1,2019
+776,54-48-7-892.00,Single Family,"223 Pine Rd, Nashville",09/20/2012,449703,20120920-5015068,Y,Anita Rao,"455 Lake View, Nashville, TN",0.97,URBAN,3,4,1993
+777,91-36-5-187.00,Townhouse,"674 Maple Dr, Nashville",04/25/2017,208630,20170425-9748962,N,Mary Lee,"667 Hill St, Nashville, TN",1.32,SUBURBAN,4,4,1999
+778,87-80-7-741.00,Single Family,"529 Main St, Nashville",06/20/2013,176206,20130620-7544635,Y,Ravi Kumar,"893 Hill St, Nashville, TN",1.23,URBAN,2,1,1989
+779,54-13-8-240.00,Duplex,"797 Maple Dr, Nashville",10/04/2010,134146,20101004-4187714,Y,John Smith,"734 River Rd, Nashville, TN",1.28,SUBURBAN,1,3,1997
+780,79-84-3-709.00,Condo,"988 Oak Ave, Nashville",03/21/2015,436075,20150321-1067968,N,Mary Lee,"868 River Rd, Nashville, TN",1.24,URBAN,2,1,2011
+781,69-57-9-547.00,Single Family,"909 Pine Rd, Nashville",06/08/2013,320090,20130608-5733524,Y,Mary Lee,"555 Lake View, Nashville, TN",1.13,URBAN,1,2,1999
+782,91-25-9-822.00,Townhouse,"622 Main St, Nashville",09/15/2014,160885,20140915-7965115,N,Anita Rao,"461 Lake View, Nashville, TN",0.5,URBAN,3,4,1987
+783,60-65-3-497.00,Townhouse,"211 Oak Ave, Nashville",11/04/2011,608154,20111104-6370058,N,Ravi Kumar,"158 River Rd, Nashville, TN",0.63,SUBURBAN,1,3,2014
+784,54-48-4-702.00,Condo,"931 Oak Ave, Nashville",08/07/2019,269110,20190807-3940470,N,John Smith,"275 Lake View, Nashville, TN",1.24,URBAN,4,4,1994
+785,90-41-9-154.00,Duplex,"311 Maple Dr, Nashville",12/15/2015,452745,20151215-4111267,Y,Mary Lee,"832 Lake View, Nashville, TN",0.8,SUBURBAN,2,2,2005
+786,58-31-2-830.00,Duplex,"811 Main St, Nashville",10/26/2017,318469,20171026-5931220,Y,Anita Rao,"534 River Rd, Nashville, TN",0.64,URBAN,2,1,1985
+787,64-89-6-941.00,Townhouse,"777 Maple Dr, Nashville",01/08/2016,423986,20160108-2484605,N,Mary Lee,"170 Hill St, Nashville, TN",1.31,SUBURBAN,4,4,1980
+788,52-13-0-101.00,Condo,"242 Pine Rd, Nashville",08/04/2014,369694,20140804-3458293,N,Anita Rao,"527 Hill St, Nashville, TN",0.35,SUBURBAN,3,1,1983
+789,69-26-9-339.00,Duplex,"386 Pine Rd, Nashville",06/13/2015,591192,20150613-6287942,N,Mary Lee,"421 Hill St, Nashville, TN",0.13,SUBURBAN,4,2,1999
+790,53-36-8-675.00,Condo,"847 Maple Dr, Nashville",01/24/2014,501618,20140124-1303355,N,Ravi Kumar,"277 Lake View, Nashville, TN",0.42,SUBURBAN,3,2,2009
+791,97-56-6-518.00,Duplex,"321 Oak Ave, Nashville",01/01/2016,379368,20160101-7410320,N,Ravi Kumar,"455 Hill St, Nashville, TN",0.25,URBAN,1,3,1996
+792,87-71-1-524.00,Duplex,"541 Maple Dr, Nashville",09/27/2019,604928,20190927-2492884,N,Ravi Kumar,"583 River Rd, Nashville, TN",1.0,URBAN,2,3,1999
+793,63-22-7-659.00,Townhouse,"974 Oak Ave, Nashville",05/31/2015,228079,20150531-8989722,N,Mary Lee,"333 Hill St, Nashville, TN",0.82,URBAN,1,1,1997
+794,53-99-6-372.00,Townhouse,"999 Pine Rd, Nashville",06/03/2015,272792,20150603-8093880,N,Anita Rao,"585 Lake View, Nashville, TN",0.42,URBAN,5,3,1995
+795,86-51-4-279.00,Duplex,"203 Pine Rd, Nashville",03/03/2017,194668,20170303-9251517,Y,John Smith,"224 Hill St, Nashville, TN",0.17,URBAN,5,4,1980
+796,62-43-1-188.00,Condo,"991 Oak Ave, Nashville",12/27/2013,170543,20131227-7169237,Y,Ravi Kumar,"743 River Rd, Nashville, TN",0.42,URBAN,3,3,1983
+797,85-33-9-609.00,Townhouse,"104 Pine Rd, Nashville",02/11/2012,402676,20120211-2719798,N,Anita Rao,"792 River Rd, Nashville, TN",0.25,URBAN,4,3,2003
+798,85-17-8-778.00,Single Family,"224 Oak Ave, Nashville",10/06/2016,198176,20161006-9210664,Y,Mary Lee,"902 River Rd, Nashville, TN",0.15,URBAN,1,1,1991
+799,50-77-4-980.00,Condo,"945 Pine Rd, Nashville",08/12/2013,185562,20130812-8086995,N,Anita Rao,"422 Lake View, Nashville, TN",1.43,SUBURBAN,5,2,1999
+800,51-44-4-233.00,Condo,"328 Maple Dr, Nashville",07/21/2018,208936,20180721-4622371,Y,John Smith,"589 Lake View, Nashville, TN",0.12,SUBURBAN,1,3,2000
+801,73-29-5-550.00,Townhouse,"512 Main St, Nashville",02/25/2015,247682,20150225-6004889,N,Anita Rao,"401 Lake View, Nashville, TN",1.24,URBAN,3,2,1993
+802,75-17-5-735.00,Single Family,"598 Main St, Nashville",03/31/2016,550053,20160331-6601115,N,Ravi Kumar,"568 Hill St, Nashville, TN",1.2,URBAN,1,2,2020
+803,97-82-9-953.00,Single Family,"160 Main St, Nashville",06/07/2016,345469,20160607-7661772,Y,Ravi Kumar,"316 River Rd, Nashville, TN",0.54,SUBURBAN,1,2,1989
+804,77-87-3-914.00,Townhouse,"247 Main St, Nashville",11/19/2010,266398,20101119-4148629,Y,Ravi Kumar,"165 Lake View, Nashville, TN",0.63,SUBURBAN,5,4,1982
+805,95-86-3-442.00,Townhouse,"268 Main St, Nashville",07/05/2021,82825,20210705-4997358,Y,John Smith,"353 Hill St, Nashville, TN",0.12,URBAN,5,1,2021
+806,87-13-4-798.00,Townhouse,"461 Main St, Nashville",07/09/2022,536937,20220709-6620448,Y,Mary Lee,"537 Hill St, Nashville, TN",0.26,SUBURBAN,4,4,1993
+807,72-60-9-252.00,Single Family,"255 Maple Dr, Nashville",06/16/2012,512884,20120616-5605398,N,Mary Lee,"957 Hill St, Nashville, TN",0.36,URBAN,4,4,2016
+808,94-90-3-753.00,Duplex,"654 Main St, Nashville",01/05/2014,608682,20140105-2361376,Y,Anita Rao,"486 Lake View, Nashville, TN",1.06,SUBURBAN,3,1,2013
+809,74-32-6-553.00,Duplex,"670 Oak Ave, Nashville",05/22/2013,88013,20130522-7573387,Y,John Smith,"435 River Rd, Nashville, TN",0.81,SUBURBAN,1,2,2012
+810,58-60-1-925.00,Townhouse,"360 Main St, Nashville",12/10/2013,535328,20131210-5527341,N,Mary Lee,"737 River Rd, Nashville, TN",0.67,URBAN,5,2,1989
+811,69-31-7-337.00,Townhouse,"790 Maple Dr, Nashville",10/01/2022,284719,20221001-5947220,Y,John Smith,"885 Lake View, Nashville, TN",1.14,URBAN,1,1,2013
+812,68-20-5-128.00,Townhouse,"988 Maple Dr, Nashville",12/05/2017,606979,20171205-4138632,Y,John Smith,"872 Hill St, Nashville, TN",0.87,URBAN,5,2,1986
+813,55-48-9-961.00,Condo,"812 Main St, Nashville",01/29/2011,556841,20110129-9044580,N,Ravi Kumar,"330 River Rd, Nashville, TN",1.08,SUBURBAN,3,2,1992
+814,57-65-4-102.00,Condo,"403 Maple Dr, Nashville",07/15/2013,394622,20130715-8643455,Y,Mary Lee,"809 Hill St, Nashville, TN",0.39,URBAN,5,3,1995
+815,71-67-9-408.00,Single Family,"381 Pine Rd, Nashville",09/08/2016,449698,20160908-5119098,Y,John Smith,"572 River Rd, Nashville, TN",0.18,URBAN,5,1,2013
+816,65-39-8-406.00,Condo,"242 Pine Rd, Nashville",03/06/2016,207895,20160306-7899315,N,Anita Rao,"606 Hill St, Nashville, TN",0.47,URBAN,3,3,2010
+817,50-28-2-513.00,Duplex,"200 Oak Ave, Nashville",06/03/2012,261165,20120603-8169339,Y,Anita Rao,"396 Hill St, Nashville, TN",0.18,URBAN,5,3,1996
+818,64-49-0-877.00,Condo,"223 Maple Dr, Nashville",01/17/2019,332217,20190117-8239200,Y,Mary Lee,"110 Hill St, Nashville, TN",0.58,SUBURBAN,2,2,1992
+819,72-72-9-743.00,Townhouse,"138 Maple Dr, Nashville",05/19/2015,265806,20150519-1548475,Y,Mary Lee,"258 River Rd, Nashville, TN",0.54,URBAN,2,2,2010
+820,81-77-3-244.00,Townhouse,"481 Maple Dr, Nashville",10/01/2021,327977,20211001-7275972,N,Ravi Kumar,"845 Lake View, Nashville, TN",0.81,SUBURBAN,1,4,1988
+821,68-87-7-491.00,Townhouse,"490 Oak Ave, Nashville",07/12/2022,333018,20220712-7572168,Y,John Smith,"782 Lake View, Nashville, TN",1.09,SUBURBAN,1,3,2002
+822,76-78-7-244.00,Condo,"371 Oak Ave, Nashville",10/07/2022,525252,20221007-7465801,N,John Smith,"825 River Rd, Nashville, TN",0.42,SUBURBAN,4,4,2004
+823,56-67-1-165.00,Condo,"451 Oak Ave, Nashville",01/14/2017,352440,20170114-7060151,N,Ravi Kumar,"945 River Rd, Nashville, TN",1.5,SUBURBAN,4,1,2006
+824,80-99-7-665.00,Condo,"597 Oak Ave, Nashville",12/20/2014,570782,20141220-3373746,Y,Anita Rao,"199 River Rd, Nashville, TN",1.33,SUBURBAN,2,2,1989
+825,96-57-6-641.00,Condo,"456 Pine Rd, Nashville",06/08/2017,180497,20170608-9532558,N,Anita Rao,"499 Lake View, Nashville, TN",1.34,SUBURBAN,5,3,2000
+826,93-76-3-213.00,Condo,"370 Pine Rd, Nashville",04/14/2021,273625,20210414-9300150,N,Mary Lee,"850 Hill St, Nashville, TN",1.03,URBAN,3,3,1986
+827,53-35-8-974.00,Condo,"462 Maple Dr, Nashville",07/15/2015,282488,20150715-4576963,N,John Smith,"200 Lake View, Nashville, TN",1.15,SUBURBAN,4,3,1991
+828,76-15-8-482.00,Duplex,"336 Pine Rd, Nashville",12/15/2020,473880,20201215-8624186,N,Ravi Kumar,"328 River Rd, Nashville, TN",0.94,URBAN,1,2,1989
+829,70-31-3-721.00,Townhouse,"288 Oak Ave, Nashville",08/06/2017,336192,20170806-9716838,Y,Mary Lee,"197 Hill St, Nashville, TN",1.48,URBAN,3,4,2014
+830,97-87-1-764.00,Duplex,"510 Main St, Nashville",05/25/2019,392018,20190525-6934817,N,Mary Lee,"681 River Rd, Nashville, TN",1.38,SUBURBAN,2,1,1995
+831,76-45-0-549.00,Condo,"801 Maple Dr, Nashville",08/21/2012,251655,20120821-3940402,N,Anita Rao,"724 Lake View, Nashville, TN",0.69,SUBURBAN,5,1,1991
+832,71-74-5-697.00,Townhouse,"191 Maple Dr, Nashville",05/03/2018,162489,20180503-5528490,Y,Mary Lee,"644 Hill St, Nashville, TN",1.2,URBAN,1,2,2002
+833,69-14-6-482.00,Townhouse,"118 Maple Dr, Nashville",02/14/2011,188485,20110214-2649477,Y,John Smith,"541 Hill St, Nashville, TN",0.07,URBAN,1,4,2004
+834,83-45-2-222.00,Townhouse,"526 Pine Rd, Nashville",12/15/2011,254189,20111215-2931043,Y,Mary Lee,"181 River Rd, Nashville, TN",0.39,SUBURBAN,5,1,2008
+835,83-31-9-654.00,Single Family,"228 Oak Ave, Nashville",10/28/2016,252950,20161028-4683433,Y,Mary Lee,"405 River Rd, Nashville, TN",1.24,SUBURBAN,5,3,2000
+836,70-24-1-982.00,Townhouse,"137 Maple Dr, Nashville",04/06/2011,541792,20110406-9201787,Y,John Smith,"271 River Rd, Nashville, TN",1.16,SUBURBAN,2,4,2015
+837,81-13-4-614.00,Townhouse,"955 Maple Dr, Nashville",01/17/2021,376647,20210117-7944863,N,Ravi Kumar,"125 Hill St, Nashville, TN",0.14,URBAN,5,3,1995
+838,97-94-9-909.00,Condo,"159 Main St, Nashville",09/11/2022,285839,20220911-1454269,Y,Mary Lee,"505 Hill St, Nashville, TN",1.16,URBAN,3,3,1995
+839,72-36-9-367.00,Duplex,"556 Oak Ave, Nashville",10/16/2017,298389,20171016-5556015,N,John Smith,"485 River Rd, Nashville, TN",1.12,URBAN,5,2,1982
+840,51-50-5-698.00,Townhouse,"751 Main St, Nashville",07/02/2020,127758,20200702-3693754,N,Ravi Kumar,"399 Hill St, Nashville, TN",1.34,SUBURBAN,5,2,2015
+841,94-19-1-330.00,Single Family,"450 Pine Rd, Nashville",06/01/2010,95219,20100601-6600369,Y,Ravi Kumar,"617 Lake View, Nashville, TN",0.1,SUBURBAN,1,3,1998
+842,73-52-2-434.00,Duplex,"596 Oak Ave, Nashville",05/08/2018,441452,20180508-3698203,N,Mary Lee,"669 River Rd, Nashville, TN",1.38,URBAN,4,2,1985
+843,57-84-8-853.00,Condo,"991 Oak Ave, Nashville",06/22/2015,317640,20150622-8663267,Y,Anita Rao,"180 River Rd, Nashville, TN",0.91,URBAN,5,4,1986
+844,66-45-1-329.00,Townhouse,"281 Oak Ave, Nashville",11/14/2021,360000,20211114-7100211,N,Ravi Kumar,"883 Lake View, Nashville, TN",1.08,SUBURBAN,5,4,1985
+845,96-84-8-422.00,Condo,"695 Pine Rd, Nashville",10/07/2022,477001,20221007-3700877,Y,Ravi Kumar,"280 Lake View, Nashville, TN",0.36,URBAN,4,4,1988
+846,83-47-8-625.00,Townhouse,"756 Pine Rd, Nashville",05/01/2014,571058,20140501-1758732,Y,John Smith,"521 Hill St, Nashville, TN",1.25,URBAN,2,1,2011
+847,85-44-4-466.00,Duplex,"955 Main St, Nashville",04/03/2017,399181,20170403-2254380,Y,Ravi Kumar,"706 River Rd, Nashville, TN",0.35,SUBURBAN,5,1,1989
+848,64-34-9-519.00,Duplex,"468 Pine Rd, Nashville",02/20/2019,263736,20190220-9654922,Y,Mary Lee,"617 Lake View, Nashville, TN",1.28,SUBURBAN,3,2,2002
+849,66-41-8-731.00,Townhouse,"882 Maple Dr, Nashville",10/03/2014,469653,20141003-9789933,N,John Smith,"512 Lake View, Nashville, TN",0.43,SUBURBAN,2,1,1991
+850,83-18-4-922.00,Duplex,"431 Maple Dr, Nashville",04/12/2023,549283,20230412-6502514,Y,Ravi Kumar,"741 Hill St, Nashville, TN",0.09,URBAN,2,3,1990
+851,84-63-9-164.00,Single Family,"565 Pine Rd, Nashville",05/06/2019,601789,20190506-8711703,N,Ravi Kumar,"571 Hill St, Nashville, TN",1.15,SUBURBAN,5,1,2008
+852,67-71-9-150.00,Duplex,"873 Main St, Nashville",11/13/2014,634389,20141113-1605778,Y,Ravi Kumar,"614 Lake View, Nashville, TN",0.93,URBAN,1,4,2016
+853,67-86-3-174.00,Townhouse,"986 Maple Dr, Nashville",06/30/2011,499498,20110630-3450128,Y,Mary Lee,"643 Lake View, Nashville, TN",0.43,SUBURBAN,4,1,1991
+854,74-15-9-302.00,Single Family,"712 Main St, Nashville",03/22/2011,252783,20110322-4608141,Y,Anita Rao,"734 River Rd, Nashville, TN",0.06,URBAN,3,4,2005
+855,65-21-2-762.00,Single Family,"399 Maple Dr, Nashville",03/01/2010,643208,20100301-4418320,Y,Mary Lee,"955 River Rd, Nashville, TN",1.01,URBAN,3,3,1991
+856,80-18-6-555.00,Duplex,"140 Maple Dr, Nashville",11/15/2021,132847,20211115-1593196,N,Mary Lee,"353 River Rd, Nashville, TN",0.61,SUBURBAN,2,1,2019
+857,55-64-7-830.00,Single Family,"569 Oak Ave, Nashville",11/26/2022,109099,20221126-1644280,N,Mary Lee,"391 River Rd, Nashville, TN",0.58,URBAN,4,2,2002
+858,73-88-5-317.00,Condo,"898 Pine Rd, Nashville",07/20/2014,97716,20140720-7858376,Y,Mary Lee,"829 Lake View, Nashville, TN",0.62,SUBURBAN,1,3,2018
+859,98-80-8-830.00,Condo,"882 Oak Ave, Nashville",10/16/2019,427953,20191016-2579140,N,John Smith,"209 Hill St, Nashville, TN",0.78,SUBURBAN,3,1,2016
+860,75-46-3-744.00,Duplex,"365 Maple Dr, Nashville",04/30/2021,316620,20210430-9765740,Y,Ravi Kumar,"650 Hill St, Nashville, TN",0.53,SUBURBAN,2,2,1990
+861,93-47-5-996.00,Condo,"390 Maple Dr, Nashville",08/07/2016,399184,20160807-3130704,N,Mary Lee,"651 Lake View, Nashville, TN",0.69,URBAN,3,3,1987
+862,76-31-1-666.00,Duplex,"800 Main St, Nashville",02/25/2011,97335,20110225-5263277,Y,Ravi Kumar,"864 Hill St, Nashville, TN",0.7,SUBURBAN,3,4,1982
+863,88-85-2-633.00,Duplex,"139 Maple Dr, Nashville",03/25/2018,585709,20180325-2450214,N,Mary Lee,"236 River Rd, Nashville, TN",0.83,SUBURBAN,2,3,1996
+864,79-26-8-487.00,Duplex,"467 Pine Rd, Nashville",05/14/2022,634688,20220514-2159464,N,Anita Rao,"795 Hill St, Nashville, TN",1.45,SUBURBAN,1,4,2007
+865,89-73-3-437.00,Single Family,"971 Main St, Nashville",12/17/2018,535582,20181217-9967538,Y,Mary Lee,"211 Lake View, Nashville, TN",1.03,URBAN,3,4,2010
+866,63-73-5-737.00,Single Family,"407 Pine Rd, Nashville",08/04/2023,491886,20230804-5009431,Y,John Smith,"801 Hill St, Nashville, TN",1.32,URBAN,4,4,1995
+867,57-47-8-182.00,Duplex,"432 Main St, Nashville",10/11/2016,505864,20161011-8374754,Y,Mary Lee,"631 River Rd, Nashville, TN",0.56,SUBURBAN,5,1,1993
+868,60-46-6-197.00,Townhouse,"212 Maple Dr, Nashville",04/16/2020,635892,20200416-5500520,N,Mary Lee,"887 Lake View, Nashville, TN",1.0,URBAN,2,2,2021
+869,83-62-1-673.00,Townhouse,"615 Main St, Nashville",06/01/2011,526398,20110601-6404408,Y,Anita Rao,"798 River Rd, Nashville, TN",0.66,SUBURBAN,1,4,2008
+870,53-59-5-601.00,Single Family,"753 Main St, Nashville",04/16/2014,303179,20140416-6113779,Y,Anita Rao,"579 Lake View, Nashville, TN",0.63,SUBURBAN,3,2,2015
+871,85-11-3-905.00,Duplex,"475 Oak Ave, Nashville",06/29/2017,467260,20170629-1166269,Y,John Smith,"654 Hill St, Nashville, TN",0.84,URBAN,2,1,2010
+872,94-82-5-377.00,Condo,"854 Pine Rd, Nashville",08/16/2015,514892,20150816-5353012,Y,John Smith,"620 River Rd, Nashville, TN",0.47,SUBURBAN,1,4,1996
+873,67-92-9-353.00,Condo,"277 Oak Ave, Nashville",03/30/2015,126714,20150330-8447689,N,Mary Lee,"993 Hill St, Nashville, TN",0.34,SUBURBAN,3,4,2000
+874,61-28-0-678.00,Townhouse,"790 Oak Ave, Nashville",02/20/2013,649650,20130220-8977550,N,Anita Rao,"920 Hill St, Nashville, TN",1.38,URBAN,1,3,1999
+875,89-86-0-478.00,Townhouse,"298 Oak Ave, Nashville",04/28/2019,392102,20190428-4320508,N,Anita Rao,"571 Hill St, Nashville, TN",0.86,SUBURBAN,3,2,1987
+876,67-34-1-255.00,Townhouse,"541 Maple Dr, Nashville",01/16/2017,177114,20170116-2682790,N,Ravi Kumar,"343 Hill St, Nashville, TN",1.37,URBAN,5,2,2016
+877,90-60-8-160.00,Townhouse,"685 Pine Rd, Nashville",11/29/2012,557799,20121129-8185420,N,Anita Rao,"594 River Rd, Nashville, TN",0.77,URBAN,5,2,1984
+878,72-47-2-181.00,Townhouse,"966 Oak Ave, Nashville",03/04/2015,484052,20150304-7124859,Y,Mary Lee,"933 Lake View, Nashville, TN",1.04,SUBURBAN,3,3,1985
+879,90-92-7-251.00,Single Family,"735 Pine Rd, Nashville",07/26/2010,389680,20100726-3013418,Y,Anita Rao,"638 Hill St, Nashville, TN",0.88,URBAN,2,4,1981
+880,78-47-3-281.00,Duplex,"969 Pine Rd, Nashville",11/01/2022,242368,20221101-9023838,N,Mary Lee,"664 Hill St, Nashville, TN",0.79,SUBURBAN,5,1,1993
+881,94-13-6-942.00,Townhouse,"555 Pine Rd, Nashville",10/10/2022,451711,20221010-9410013,N,Ravi Kumar,"786 River Rd, Nashville, TN",1.03,URBAN,1,4,1985
+882,70-88-3-359.00,Townhouse,"487 Main St, Nashville",01/04/2016,157458,20160104-6399427,N,John Smith,"241 Hill St, Nashville, TN",1.48,SUBURBAN,1,3,2018
+883,59-63-5-406.00,Duplex,"611 Main St, Nashville",07/02/2011,310685,20110702-4906282,N,Mary Lee,"141 Hill St, Nashville, TN",1.09,SUBURBAN,3,2,1986
+884,98-30-9-588.00,Single Family,"980 Oak Ave, Nashville",05/24/2013,536106,20130524-7226285,Y,Ravi Kumar,"380 Hill St, Nashville, TN",1.11,URBAN,2,4,1988
+885,98-84-4-349.00,Condo,"948 Pine Rd, Nashville",07/23/2015,438014,20150723-6686278,Y,Mary Lee,"283 Hill St, Nashville, TN",1.3,SUBURBAN,1,3,2020
+886,79-59-5-373.00,Condo,"427 Main St, Nashville",07/29/2014,215890,20140729-9810410,Y,Anita Rao,"787 River Rd, Nashville, TN",0.58,URBAN,5,4,1998
+887,88-98-1-516.00,Condo,"358 Main St, Nashville",08/10/2012,534998,20120810-9882785,Y,Mary Lee,"432 Hill St, Nashville, TN",1.0,URBAN,2,3,1985
+888,52-86-5-534.00,Condo,"538 Pine Rd, Nashville",10/03/2019,584325,20191003-6282799,N,John Smith,"499 Lake View, Nashville, TN",0.24,URBAN,2,1,1983
+889,60-33-9-943.00,Condo,"636 Oak Ave, Nashville",07/25/2013,373542,20130725-1561153,Y,John Smith,"747 Hill St, Nashville, TN",1.25,URBAN,5,4,2010
+890,84-31-6-456.00,Duplex,"577 Main St, Nashville",08/15/2018,526610,20180815-9106512,Y,Ravi Kumar,"134 River Rd, Nashville, TN",1.14,SUBURBAN,4,2,1981
+891,93-83-4-850.00,Single Family,"132 Maple Dr, Nashville",06/27/2021,172578,20210627-7569298,Y,Anita Rao,"463 Hill St, Nashville, TN",1.08,SUBURBAN,3,4,2007
+892,68-20-4-701.00,Condo,"876 Pine Rd, Nashville",01/23/2010,450893,20100123-7061103,N,John Smith,"312 Lake View, Nashville, TN",1.31,URBAN,3,1,2015
+893,72-37-9-675.00,Condo,"183 Main St, Nashville",08/24/2010,481006,20100824-9469656,N,Anita Rao,"788 River Rd, Nashville, TN",0.92,URBAN,1,1,2019
+894,59-47-6-155.00,Condo,"361 Maple Dr, Nashville",05/29/2014,459167,20140529-3541649,N,Anita Rao,"235 Hill St, Nashville, TN",0.59,URBAN,5,2,2013
+895,81-94-0-699.00,Single Family,"169 Maple Dr, Nashville",07/12/2020,356797,20200712-7558186,N,John Smith,"872 Hill St, Nashville, TN",1.39,URBAN,4,1,2011
+896,86-55-4-491.00,Duplex,"909 Oak Ave, Nashville",01/20/2010,275350,20100120-5307952,Y,John Smith,"998 River Rd, Nashville, TN",0.86,URBAN,2,1,1999
+897,73-28-5-331.00,Condo,"532 Oak Ave, Nashville",07/18/2012,376655,20120718-2474445,N,John Smith,"982 Lake View, Nashville, TN",0.81,SUBURBAN,4,4,1996
+898,74-71-5-743.00,Duplex,"269 Pine Rd, Nashville",03/22/2015,378306,20150322-8949191,Y,John Smith,"466 Hill St, Nashville, TN",0.85,URBAN,3,2,2010
+899,77-51-2-914.00,Duplex,"357 Maple Dr, Nashville",03/28/2015,126718,20150328-9899248,N,Anita Rao,"435 River Rd, Nashville, TN",0.84,URBAN,1,1,2016
+900,56-23-0-431.00,Condo,"825 Main St, Nashville",06/17/2019,418104,20190617-9230532,Y,Anita Rao,"475 Hill St, Nashville, TN",1.27,URBAN,1,2,2014
+901,64-75-3-859.00,Duplex,"301 Pine Rd, Nashville",01/27/2017,291697,20170127-6641059,N,Anita Rao,"452 River Rd, Nashville, TN",0.21,URBAN,2,1,2006
+902,60-72-1-191.00,Single Family,"342 Main St, Nashville",03/08/2017,182840,20170308-3902323,N,Ravi Kumar,"402 Hill St, Nashville, TN",0.46,URBAN,3,3,1982
+903,99-25-0-781.00,Condo,"644 Pine Rd, Nashville",02/07/2018,564972,20180207-2704030,N,Anita Rao,"116 Hill St, Nashville, TN",0.41,URBAN,3,2,1996
+904,87-74-5-890.00,Condo,"811 Oak Ave, Nashville",04/16/2019,550806,20190416-8160541,Y,Anita Rao,"265 River Rd, Nashville, TN",0.16,URBAN,5,4,1984
+905,75-28-2-307.00,Townhouse,"915 Oak Ave, Nashville",02/22/2022,423742,20220222-4722172,N,John Smith,"221 River Rd, Nashville, TN",1.4,URBAN,4,1,2014
+906,50-17-6-103.00,Townhouse,"216 Maple Dr, Nashville",06/27/2023,424099,20230627-6147033,N,John Smith,"914 River Rd, Nashville, TN",1.38,SUBURBAN,3,2,1981
+907,83-19-3-808.00,Single Family,"609 Pine Rd, Nashville",10/05/2013,353840,20131005-9682408,N,Mary Lee,"794 Lake View, Nashville, TN",0.99,SUBURBAN,2,3,1999
+908,85-96-1-966.00,Duplex,"369 Oak Ave, Nashville",11/02/2012,424402,20121102-7281299,N,Anita Rao,"985 River Rd, Nashville, TN",1.09,SUBURBAN,2,2,2020
+909,64-53-4-184.00,Townhouse,"317 Pine Rd, Nashville",06/25/2018,144584,20180625-5561924,Y,Ravi Kumar,"110 Lake View, Nashville, TN",0.84,URBAN,3,1,2021
+910,95-60-3-871.00,Townhouse,"620 Maple Dr, Nashville",09/02/2021,98313,20210902-3818529,N,John Smith,"834 Hill St, Nashville, TN",0.61,SUBURBAN,3,4,2007
+911,76-82-9-714.00,Condo,"429 Maple Dr, Nashville",08/13/2018,515981,20180813-9926959,Y,John Smith,"829 Lake View, Nashville, TN",1.49,URBAN,3,4,1984
+912,60-71-8-875.00,Single Family,"905 Main St, Nashville",05/15/2013,261059,20130515-1194331,Y,Mary Lee,"967 Hill St, Nashville, TN",1.28,URBAN,4,1,1997
+913,69-83-3-153.00,Townhouse,"643 Oak Ave, Nashville",01/10/2020,635584,20200110-3747413,Y,Ravi Kumar,"609 River Rd, Nashville, TN",0.22,SUBURBAN,4,3,1996
+914,90-32-8-923.00,Condo,"429 Oak Ave, Nashville",08/04/2014,407048,20140804-5262428,Y,Ravi Kumar,"436 Lake View, Nashville, TN",1.2,URBAN,5,2,1984
+915,93-86-0-757.00,Townhouse,"570 Pine Rd, Nashville",03/25/2020,383799,20200325-3156562,N,John Smith,"884 Hill St, Nashville, TN",0.54,SUBURBAN,3,1,2009
+916,85-40-7-179.00,Townhouse,"478 Pine Rd, Nashville",07/27/2010,135769,20100727-7404122,N,Mary Lee,"377 Lake View, Nashville, TN",0.75,URBAN,5,3,2001
+917,80-84-4-447.00,Condo,"290 Main St, Nashville",02/15/2020,130319,20200215-5434772,N,Ravi Kumar,"307 Hill St, Nashville, TN",1.18,SUBURBAN,5,2,1984
+918,56-31-3-282.00,Duplex,"313 Oak Ave, Nashville",09/04/2018,408047,20180904-6678596,Y,Ravi Kumar,"518 Hill St, Nashville, TN",1.37,URBAN,2,4,1990
+919,61-99-2-968.00,Single Family,"480 Maple Dr, Nashville",11/16/2013,267709,20131116-7564843,Y,John Smith,"727 River Rd, Nashville, TN",1.1,URBAN,1,3,2017
+920,57-71-8-593.00,Single Family,"768 Oak Ave, Nashville",09/04/2015,562062,20150904-5784887,Y,Mary Lee,"180 Lake View, Nashville, TN",0.98,URBAN,2,4,2002
+921,98-64-4-144.00,Townhouse,"788 Pine Rd, Nashville",10/19/2012,512071,20121019-1852143,Y,Ravi Kumar,"267 River Rd, Nashville, TN",0.66,URBAN,4,2,2002
+922,78-79-3-596.00,Single Family,"257 Oak Ave, Nashville",10/13/2011,513012,20111013-7242719,N,Anita Rao,"824 Hill St, Nashville, TN",0.46,SUBURBAN,5,1,2010
+923,71-27-3-148.00,Duplex,"932 Maple Dr, Nashville",04/02/2014,224240,20140402-2175204,N,John Smith,"246 Lake View, Nashville, TN",0.43,SUBURBAN,4,1,2012
+924,96-89-2-270.00,Condo,"625 Maple Dr, Nashville",01/08/2011,269956,20110108-3278070,N,Anita Rao,"338 Hill St, Nashville, TN",0.42,URBAN,3,1,2002
+925,77-71-7-301.00,Duplex,"272 Maple Dr, Nashville",08/03/2023,264312,20230803-6602422,N,Ravi Kumar,"668 Hill St, Nashville, TN",1.17,SUBURBAN,3,4,2017
+926,82-67-5-318.00,Duplex,"462 Maple Dr, Nashville",05/30/2023,263921,20230530-1520263,N,Ravi Kumar,"133 Lake View, Nashville, TN",0.37,URBAN,2,1,2007
+927,57-64-3-243.00,Townhouse,"339 Maple Dr, Nashville",08/30/2014,308049,20140830-6076745,N,Ravi Kumar,"177 Hill St, Nashville, TN",0.77,URBAN,2,1,1991
+928,50-58-5-853.00,Single Family,"697 Maple Dr, Nashville",06/30/2023,597411,20230630-3386431,N,Mary Lee,"428 River Rd, Nashville, TN",0.74,URBAN,1,3,2022
+929,85-81-4-576.00,Single Family,"925 Pine Rd, Nashville",12/22/2014,611753,20141222-3056512,N,Anita Rao,"984 Hill St, Nashville, TN",0.16,SUBURBAN,5,1,1984
+930,80-41-0-521.00,Condo,"669 Pine Rd, Nashville",12/23/2021,571561,20211223-7020627,Y,Ravi Kumar,"836 Lake View, Nashville, TN",0.99,URBAN,5,4,1980
+931,96-20-7-943.00,Condo,"450 Pine Rd, Nashville",01/15/2023,645236,20230115-1691291,Y,Ravi Kumar,"248 Hill St, Nashville, TN",1.01,URBAN,4,4,1995
+932,81-43-4-774.00,Single Family,"805 Pine Rd, Nashville",03/07/2014,229947,20140307-4874271,N,John Smith,"585 Lake View, Nashville, TN",0.22,URBAN,3,1,1983
+933,51-88-3-429.00,Single Family,"574 Main St, Nashville",08/18/2014,93434,20140818-5700562,Y,Mary Lee,"133 Hill St, Nashville, TN",0.43,SUBURBAN,4,1,1993
+934,59-88-3-410.00,Condo,"100 Oak Ave, Nashville",04/06/2017,249060,20170406-4859928,N,Ravi Kumar,"255 Hill St, Nashville, TN",0.06,URBAN,5,1,1988
+935,96-99-1-801.00,Condo,"310 Oak Ave, Nashville",05/10/2016,604018,20160510-6581221,N,Ravi Kumar,"961 River Rd, Nashville, TN",0.73,URBAN,5,1,1988
+936,99-12-0-673.00,Condo,"755 Oak Ave, Nashville",08/09/2015,612929,20150809-4205011,N,Ravi Kumar,"288 River Rd, Nashville, TN",1.07,SUBURBAN,1,4,1988
+937,93-35-9-158.00,Duplex,"604 Maple Dr, Nashville",05/11/2017,555785,20170511-8240856,N,Mary Lee,"252 Lake View, Nashville, TN",1.41,SUBURBAN,3,3,1982
+938,60-44-9-452.00,Duplex,"959 Pine Rd, Nashville",10/07/2022,623366,20221007-6508101,Y,Ravi Kumar,"892 Lake View, Nashville, TN",0.21,URBAN,3,4,1999
+939,90-27-9-466.00,Condo,"692 Main St, Nashville",09/11/2012,149367,20120911-9776150,Y,Anita Rao,"340 Lake View, Nashville, TN",0.87,SUBURBAN,3,3,2015
+940,81-40-4-915.00,Townhouse,"886 Oak Ave, Nashville",01/01/2011,445980,20110101-3094120,Y,Anita Rao,"208 River Rd, Nashville, TN",0.55,URBAN,5,4,2011
+941,87-21-5-872.00,Condo,"820 Pine Rd, Nashville",01/21/2016,592504,20160121-6341572,N,John Smith,"484 Lake View, Nashville, TN",1.21,URBAN,4,4,1982
+942,62-16-4-588.00,Condo,"771 Oak Ave, Nashville",08/24/2011,163617,20110824-2684039,N,Mary Lee,"142 Lake View, Nashville, TN",1.24,URBAN,1,2,1987
+943,60-78-1-317.00,Single Family,"543 Pine Rd, Nashville",08/05/2017,396468,20170805-3825965,N,Mary Lee,"748 Hill St, Nashville, TN",0.94,SUBURBAN,1,1,2003
+944,99-88-6-994.00,Duplex,"239 Main St, Nashville",04/26/2015,263030,20150426-4395223,N,Mary Lee,"934 Hill St, Nashville, TN",0.69,URBAN,2,4,1995
+945,64-91-5-632.00,Condo,"814 Pine Rd, Nashville",04/22/2016,568551,20160422-2081631,Y,Mary Lee,"826 River Rd, Nashville, TN",1.04,URBAN,5,1,2006
+946,58-76-4-888.00,Single Family,"745 Pine Rd, Nashville",11/23/2013,569828,20131123-4842706,Y,Anita Rao,"179 Lake View, Nashville, TN",0.13,URBAN,2,1,2022
+947,92-44-8-717.00,Single Family,"169 Main St, Nashville",11/06/2022,285060,20221106-1542555,N,Anita Rao,"611 Hill St, Nashville, TN",0.45,SUBURBAN,3,1,2020
+948,62-75-9-171.00,Duplex,"747 Main St, Nashville",01/06/2010,208659,20100106-5781553,N,John Smith,"457 River Rd, Nashville, TN",0.61,URBAN,1,1,1996
+949,87-13-3-616.00,Duplex,"399 Maple Dr, Nashville",05/07/2011,525198,20110507-8461819,N,John Smith,"340 River Rd, Nashville, TN",0.38,URBAN,5,1,2022
+950,97-60-3-229.00,Duplex,"610 Oak Ave, Nashville",01/19/2019,220579,20190119-4115801,Y,Mary Lee,"761 Lake View, Nashville, TN",0.27,URBAN,1,4,1983
+951,86-55-0-820.00,Duplex,"322 Pine Rd, Nashville",12/10/2017,235999,20171210-7671073,N,John Smith,"893 River Rd, Nashville, TN",0.19,URBAN,5,4,1995
+952,91-29-3-769.00,Single Family,"795 Oak Ave, Nashville",04/05/2023,305291,20230405-7643260,Y,Anita Rao,"259 Lake View, Nashville, TN",1.4,URBAN,1,2,2020
+953,60-47-4-119.00,Duplex,"539 Pine Rd, Nashville",06/02/2013,256865,20130602-9966029,N,Anita Rao,"253 Lake View, Nashville, TN",1.41,URBAN,3,4,2003
+954,84-58-3-259.00,Condo,"577 Pine Rd, Nashville",04/05/2013,80395,20130405-1385654,N,Ravi Kumar,"574 Lake View, Nashville, TN",1.42,URBAN,3,3,1998
+955,98-40-2-702.00,Single Family,"267 Pine Rd, Nashville",05/07/2012,505690,20120507-9394549,Y,John Smith,"954 Lake View, Nashville, TN",0.23,SUBURBAN,1,4,1992
+956,66-88-8-535.00,Duplex,"834 Pine Rd, Nashville",04/20/2010,372245,20100420-4863975,Y,Ravi Kumar,"643 Hill St, Nashville, TN",0.85,SUBURBAN,1,3,1987
+957,67-56-9-679.00,Townhouse,"934 Maple Dr, Nashville",02/13/2013,442273,20130213-9427121,Y,John Smith,"478 Hill St, Nashville, TN",0.08,URBAN,1,3,2002
+958,70-51-5-494.00,Townhouse,"793 Oak Ave, Nashville",10/17/2018,119965,20181017-4470227,N,John Smith,"873 River Rd, Nashville, TN",0.08,SUBURBAN,1,2,1996
+959,94-89-5-504.00,Townhouse,"792 Maple Dr, Nashville",01/15/2011,576809,20110115-7573794,Y,Mary Lee,"756 Lake View, Nashville, TN",0.05,URBAN,5,1,2018
+960,64-26-4-387.00,Condo,"355 Main St, Nashville",05/30/2022,153797,20220530-5598134,Y,Ravi Kumar,"598 River Rd, Nashville, TN",0.37,URBAN,3,2,1995
+961,68-56-0-755.00,Condo,"599 Maple Dr, Nashville",06/15/2015,96122,20150615-3114450,N,John Smith,"687 River Rd, Nashville, TN",0.82,SUBURBAN,4,4,2002
+962,90-74-8-508.00,Single Family,"267 Oak Ave, Nashville",07/26/2010,567910,20100726-8378245,Y,John Smith,"784 Hill St, Nashville, TN",1.11,URBAN,2,2,2004
+963,53-71-0-958.00,Duplex,"259 Pine Rd, Nashville",06/16/2014,511388,20140616-6693310,N,Anita Rao,"480 Lake View, Nashville, TN",0.16,SUBURBAN,1,3,2014
+964,96-96-6-900.00,Condo,"960 Maple Dr, Nashville",02/08/2018,594880,20180208-5926868,Y,Mary Lee,"871 Hill St, Nashville, TN",0.69,URBAN,3,1,2020
+965,84-62-8-223.00,Condo,"609 Maple Dr, Nashville",12/17/2020,571910,20201217-1876366,Y,Mary Lee,"198 Lake View, Nashville, TN",1.26,SUBURBAN,2,3,1995
+966,95-28-6-907.00,Single Family,"768 Main St, Nashville",11/04/2022,559428,20221104-8952965,N,John Smith,"945 River Rd, Nashville, TN",0.08,URBAN,4,2,2022
+967,89-80-9-821.00,Condo,"362 Pine Rd, Nashville",09/04/2016,351137,20160904-9300746,N,Ravi Kumar,"287 Hill St, Nashville, TN",0.23,URBAN,2,2,2018
+968,63-24-7-370.00,Condo,"762 Maple Dr, Nashville",08/25/2012,557812,20120825-4949537,N,Anita Rao,"160 Lake View, Nashville, TN",0.24,SUBURBAN,3,4,2021
+969,97-76-9-659.00,Duplex,"360 Pine Rd, Nashville",11/20/2013,165120,20131120-7125060,N,Ravi Kumar,"692 River Rd, Nashville, TN",0.48,URBAN,2,1,2001
+970,51-88-3-353.00,Single Family,"868 Pine Rd, Nashville",11/04/2020,278543,20201104-4227922,N,Ravi Kumar,"732 Lake View, Nashville, TN",1.36,URBAN,5,4,1987
+971,58-94-0-725.00,Single Family,"900 Maple Dr, Nashville",05/21/2014,359249,20140521-4299421,Y,John Smith,"131 Lake View, Nashville, TN",1.48,URBAN,1,3,2018
+972,50-85-6-222.00,Duplex,"220 Maple Dr, Nashville",06/28/2015,230195,20150628-2944755,N,Mary Lee,"152 Lake View, Nashville, TN",0.68,SUBURBAN,5,3,2004
+973,70-60-0-630.00,Condo,"135 Oak Ave, Nashville",02/12/2014,424871,20140212-4935103,N,John Smith,"278 Lake View, Nashville, TN",0.19,URBAN,5,2,1980
+974,96-41-6-628.00,Single Family,"552 Pine Rd, Nashville",03/27/2012,218426,20120327-8496821,Y,Mary Lee,"313 River Rd, Nashville, TN",0.68,SUBURBAN,2,4,1994
+975,62-31-0-552.00,Single Family,"816 Pine Rd, Nashville",12/29/2013,274260,20131229-6031810,N,Mary Lee,"306 River Rd, Nashville, TN",1.34,URBAN,1,1,1989
+976,75-61-9-759.00,Duplex,"312 Oak Ave, Nashville",08/22/2020,606455,20200822-3167674,Y,John Smith,"111 River Rd, Nashville, TN",1.09,URBAN,3,3,1998
+977,67-62-0-640.00,Single Family,"175 Oak Ave, Nashville",08/31/2012,213270,20120831-6010698,Y,John Smith,"499 River Rd, Nashville, TN",0.73,SUBURBAN,3,1,2009
+978,97-56-4-949.00,Single Family,"957 Main St, Nashville",01/25/2019,322040,20190125-6977429,Y,Anita Rao,"954 Lake View, Nashville, TN",1.32,URBAN,1,3,2002
+979,69-35-9-908.00,Single Family,"862 Main St, Nashville",09/12/2010,280291,20100912-3434225,Y,Mary Lee,"945 River Rd, Nashville, TN",0.31,URBAN,1,2,1981
+980,75-43-9-954.00,Condo,"236 Pine Rd, Nashville",09/06/2022,179563,20220906-6514893,Y,Anita Rao,"338 River Rd, Nashville, TN",1.13,URBAN,1,2,2007
+981,83-65-0-739.00,Townhouse,"147 Maple Dr, Nashville",08/18/2021,414553,20210818-9208416,Y,Anita Rao,"958 Lake View, Nashville, TN",0.81,URBAN,3,4,1985
+982,84-30-5-968.00,Townhouse,"159 Maple Dr, Nashville",01/22/2012,226474,20120122-2165617,Y,Mary Lee,"198 Lake View, Nashville, TN",0.52,URBAN,1,2,2021
+983,51-84-3-343.00,Condo,"996 Main St, Nashville",03/22/2017,547444,20170322-1363645,N,Ravi Kumar,"732 River Rd, Nashville, TN",1.28,SUBURBAN,1,4,2002
+984,66-17-8-771.00,Townhouse,"344 Pine Rd, Nashville",04/04/2017,178837,20170404-6119762,N,Mary Lee,"679 River Rd, Nashville, TN",1.48,URBAN,1,4,1995
+985,51-70-9-851.00,Condo,"501 Main St, Nashville",11/10/2020,545970,20201110-7440737,Y,Anita Rao,"993 Hill St, Nashville, TN",1.03,SUBURBAN,1,4,2015
+986,71-29-7-916.00,Duplex,"204 Main St, Nashville",02/04/2012,578141,20120204-4389463,Y,Anita Rao,"866 River Rd, Nashville, TN",0.84,URBAN,5,3,2015
+987,78-26-8-306.00,Single Family,"305 Main St, Nashville",01/10/2021,228766,20210110-7320970,N,Anita Rao,"112 Hill St, Nashville, TN",1.24,SUBURBAN,5,1,1987
+988,51-50-9-168.00,Single Family,"944 Oak Ave, Nashville",03/01/2010,258425,20100301-6930984,N,John Smith,"548 Lake View, Nashville, TN",0.32,SUBURBAN,1,2,2019
+989,50-52-5-703.00,Single Family,"318 Pine Rd, Nashville",06/19/2022,395459,20220619-4281715,Y,John Smith,"577 Hill St, Nashville, TN",1.2,SUBURBAN,1,3,1980
+990,65-97-6-898.00,Duplex,"731 Oak Ave, Nashville",11/30/2022,531413,20221130-4464563,N,John Smith,"634 Hill St, Nashville, TN",0.84,URBAN,4,3,1987
+991,85-47-6-467.00,Single Family,"945 Oak Ave, Nashville",12/12/2010,283322,20101212-9348771,Y,Anita Rao,"790 Hill St, Nashville, TN",0.57,SUBURBAN,5,3,1988
+992,56-92-1-926.00,Townhouse,"784 Pine Rd, Nashville",03/15/2013,459151,20130315-4802929,Y,Ravi Kumar,"412 Hill St, Nashville, TN",1.11,URBAN,2,2,1984
+993,83-39-0-324.00,Duplex,"497 Main St, Nashville",02/21/2012,553461,20120221-1880321,Y,John Smith,"560 River Rd, Nashville, TN",0.26,SUBURBAN,3,2,2011
+994,94-75-6-515.00,Single Family,"152 Maple Dr, Nashville",05/05/2018,568389,20180505-6512515,Y,Ravi Kumar,"348 Lake View, Nashville, TN",0.51,URBAN,2,2,1997
+995,50-84-6-797.00,Duplex,"961 Main St, Nashville",04/11/2019,223161,20190411-3988788,Y,Ravi Kumar,"555 River Rd, Nashville, TN",0.1,SUBURBAN,1,2,2005
+996,67-90-7-112.00,Townhouse,"116 Oak Ave, Nashville",09/19/2012,186329,20120919-7618205,Y,Anita Rao,"468 River Rd, Nashville, TN",0.78,URBAN,1,2,1990
+997,85-46-1-191.00,Townhouse,"907 Oak Ave, Nashville",10/29/2010,371627,20101029-8946992,N,Mary Lee,"741 Lake View, Nashville, TN",0.79,URBAN,4,2,2015
+998,88-24-7-673.00,Single Family,"647 Oak Ave, Nashville",07/21/2017,443307,20170721-3236401,N,Mary Lee,"386 Lake View, Nashville, TN",0.72,URBAN,4,4,1999
+999,96-84-7-867.00,Condo,"289 Oak Ave, Nashville",06/07/2010,246249,20100607-1144033,N,Ravi Kumar,"937 Hill St, Nashville, TN",0.2,SUBURBAN,5,1,2010
+1000,61-31-1-884.00,Condo,"166 Maple Dr, Nashville",09/08/2013,97822,20130908-4721698,N,Mary Lee,"363 River Rd, Nashville, TN",1.05,SUBURBAN,4,1,2021
